@@ -32,17 +32,8 @@
   "hero": {
     "heroLede": "Gisteren eren. Vandaag verwelkomen. Morgen creëren.",
     "heroLetterP": "Een plek om uw verdriet anders neer te leggen, te eren wat telde, en uw handen te laten spreken wanneer het hart overloopt.",
-    "s1": "Begeleiding bij rouw en levensovergangen",
-    "s2": "Coaching",
-    "s3": "Creatieve en deelateliers",
-    "s4": "Rituelen",
-    "s5": "Voorwerpen “Petits fils de mémoire”",
-    "servicesLabel": "Wat ik aanbied",
-    "heroPlace": "Begeleiding en ateliers in Brussel, bij mij, bij u thuis of elders",
-    "heroBtn": "Een kennismakingssessie boeken",
-    "heroNext": "De begeleiding ontdekken",
-    "heroAteliers": "De ateliers ontdekken",
-    "heroBoutique": "De winkel “Petits fils de mémoire” ontdekken"
+    "ledeLines": "<span>Gisteren eren.</span> <span>Vandaag verwelkomen.</span> <span>Morgen creëren.</span>",
+    "handsA": "Foto: twee handen die tegen elkaar rusten"
   },
   "nathalie": {
     "secTitle": "Luisteren en maken.",
@@ -79,6 +70,7 @@
     "title": "Hier ga je niet alleen doorheen, en niet in één keer.",
     "intro1": "Elke rouw is uniek, en de begeleiding ook. We beginnen met een kennismakingssessie en tekenen daarna samen het vervolg uit: het ritme, de duur en de middelen die bij u passen. Het traject dat bij u past.",
     "intro2": "Ik blijf aan uw zijde zolang als nodig is. Tussen twee afspraken vergezelt een klein ritueel of een zin die kracht geeft u.",
+    "place": "Begeleiding en ateliers in Brussel, bij mij, bij u thuis of elders.",
     "firstTag": "Om te beginnen",
     "firstTitle": "De kennismakingssessie",
     "accFirstMetaDt": {

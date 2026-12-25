@@ -16,22 +16,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&amp;family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&amp;display=swap">
-<link rel="stylesheet" href="styles/base.css?v=20261225v48">
-<link rel="stylesheet" href="styles/thread.css?v=20261225v48">
-<link rel="stylesheet" href="styles/chrome.css?v=20261225v48">
-<link rel="stylesheet" href="styles/hero.css?v=20261225v48">
-<link rel="stylesheet" href="styles/nathalie.css?v=20261225v48">
-<link rel="stylesheet" href="styles/piliers.css?v=20261225v48">
-<link rel="stylesheet" href="styles/accompagnement.css?v=20261225v48">
-<link rel="stylesheet" href="styles/souhaits.css?v=20261225v48">
-<link rel="stylesheet" href="styles/ateliers.css?v=20261225v48">
-<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225v48">
-<link rel="stylesheet" href="styles/rituels.css?v=20261225v48">
-<link rel="stylesheet" href="styles/catalogue.css?v=20261225v48">
-<link rel="stylesheet" href="styles/boutique.css?v=20261225v48">
-<link rel="stylesheet" href="styles/contact.css?v=20261225v48">
-<link rel="stylesheet" href="styles/footer.css?v=20261225v48">
-<link rel="stylesheet" href="styles/type.css?v=20261225v48">
+<link rel="stylesheet" href="styles/base.css?v=20261225v50">
+<link rel="stylesheet" href="styles/thread.css?v=20261225v50">
+<link rel="stylesheet" href="styles/chrome.css?v=20261225v50">
+<link rel="stylesheet" href="styles/hero.css?v=20261225v50">
+<link rel="stylesheet" href="styles/nathalie.css?v=20261225v50">
+<link rel="stylesheet" href="styles/piliers.css?v=20261225v50">
+<link rel="stylesheet" href="styles/accompagnement.css?v=20261225v50">
+<link rel="stylesheet" href="styles/souhaits.css?v=20261225v50">
+<link rel="stylesheet" href="styles/ateliers.css?v=20261225v50">
+<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225v50">
+<link rel="stylesheet" href="styles/rituels.css?v=20261225v50">
+<link rel="stylesheet" href="styles/catalogue.css?v=20261225v50">
+<link rel="stylesheet" href="styles/boutique.css?v=20261225v50">
+<link rel="stylesheet" href="styles/contact.css?v=20261225v50">
+<link rel="stylesheet" href="styles/footer.css?v=20261225v50">
+<link rel="stylesheet" href="styles/type.css?v=20261225v50">
 </head>
 <body>
 <header class="site-bar" data-site-bar>
@@ -83,28 +83,21 @@
   <!-- The name, exactly as written: never transformed, never translated -->
   <h1 id="hero-title" class="hero-title" translate="no" data-fade>Fil de vie</h1>
 
-  <p data-i18n="hero.heroLede" class="hero-lede" data-fade>Honorer hier. Accueillir aujourd’hui. Créer demain.</p>
+  <p data-i18n-html="hero.ledeLines" class="hero-lede" data-fade><span>Honorer hier.</span> <span>Accueillir aujourd’hui.</span> <span>Créer demain.</span></p>
 
   <div class="hero-letter" data-fade>
     <p data-i18n="hero.heroLetterP">Un espace pour déposer sa peine autrement, honorer ce qui a compté, et laisser ses mains parler quand le cœur déborde.</p>
-    <ul class="hero-services" data-i18n-attr="aria-label:hero.servicesLabel" aria-label="Ce que je propose">
-      <li data-i18n="hero.s1">Accompagnement du deuil et des transitions de vie</li>
-      <li data-i18n="hero.s2">Coaching</li>
-      <li data-i18n="hero.s3">Ateliers créatifs et de partage</li>
-      <li data-i18n="hero.s4">Rituels</li>
-      <li data-i18n="hero.s5">Objets « Petits fils de mémoire »</li>
-    </ul>
   </div>
 
   <div class="hero-foot" data-fade>
-    <p data-i18n="hero.heroPlace" class="hero-place">Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs</p>
     <div class="hero-actions">
-      <a data-i18n="hero.heroNext" class="go" href="#accompagnement">Découvrir l'accompagnement</a>
-      <a data-i18n="hero.heroAteliers" class="go" href="#ateliers">Découvrir les ateliers</a>
-      <a data-i18n="hero.heroBtn" class="go" href="#reserver">Réserver une séance découverte</a>
-      <a data-i18n="hero.heroBoutique" class="go" href="#boutique">Découvrir la boutique « Petits fils de mémoire »</a>
+      <a data-i18n="nav.support" class="go" href="#accompagnement">L'accompagnement</a>
+      <a data-i18n="nav.workshops" class="go" href="#ateliers">Les ateliers</a>
+      <a data-i18n="boutique.label" class="go" href="#boutique">La boutique « Petits fils de mémoire »</a>
     </div>
   </div>
+
+  <div class="hero-hands" data-slot="photo" role="img" data-fade data-i18n-attr="aria-label:hero.handsA" aria-label="Photo : deux mains posées l&#x27;une contre l&#x27;autre"><img src="assets/photos/mains-fil.jpg" alt="" width="1200" height="1439" decoding="async"></div>
 </section>
 <!-- /ws:hero -->
 
@@ -207,6 +200,7 @@
     <h2 data-i18n="accompagnement.title" id="accompagnement-title" class="acc-title">On ne traverse pas ça seul, ni en une fois.</h2>
     <p data-i18n="accompagnement.intro1" class="acc-intro">Chaque deuil est singulier, et l'accompagnement l'est aussi. Nous commençons par une séance découverte, puis nous dessinons la suite ensemble : le rythme, la durée et les outils qui vous conviennent. Le trajet qui vous convient.</p>
     <p data-i18n="accompagnement.intro2" class="acc-intro acc-intro-2">Je reste à vos côtés aussi longtemps que nécessaire. Entre deux rendez-vous, un petit rituel ou une phrase ressource vous accompagne.</p>
+    <p data-i18n="accompagnement.place" class="acc-intro acc-intro-2">Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs.</p>
   </header>
 
   <!-- The séance découverte: the first door -->
@@ -836,14 +830,14 @@
     <li><a data-i18n="nav.book" class="cb-write" href="#reserver">Prendre contact</a></li>
   </ul>
 </aside>
-<script src="scripts/i18n.js?v=20261225v48"></script>
-<script src="scripts/site.js?v=20261225v48"></script>
-<script src="scripts/thread.js?v=20261225v48"></script>
-<script src="scripts/heart.js?v=20261225v48"></script>
-<script src="scripts/ateliers.js?v=20261225v48"></script>
-<script src="scripts/shop.js?v=20261225v48"></script>
-<script src="scripts/contact-ritual.js?v=20261225v48"></script>
-<script src="scripts/contact.js?v=20261225v48"></script>
-<script src="scripts/footer.js?v=20261225v48"></script>
+<script src="scripts/i18n.js?v=20261225v50"></script>
+<script src="scripts/site.js?v=20261225v50"></script>
+<script src="scripts/thread.js?v=20261225v50"></script>
+<script src="scripts/heart.js?v=20261225v50"></script>
+<script src="scripts/ateliers.js?v=20261225v50"></script>
+<script src="scripts/shop.js?v=20261225v50"></script>
+<script src="scripts/contact-ritual.js?v=20261225v50"></script>
+<script src="scripts/contact.js?v=20261225v50"></script>
+<script src="scripts/footer.js?v=20261225v50"></script>
 </body>
 </html>

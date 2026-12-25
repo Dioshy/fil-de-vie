@@ -32,17 +32,8 @@
   "hero": {
     "heroLede": "Honour yesterday. Welcome today. Create tomorrow.",
     "heroLetterP": "A space to set down your grief differently, honour what mattered, and let your hands speak when your heart overflows.",
-    "s1": "Support through grief and life transitions",
-    "s2": "Coaching",
-    "s3": "Creative and sharing workshops",
-    "s4": "Rituals",
-    "s5": "“Petits fils de mémoire” keepsakes",
-    "servicesLabel": "What I offer",
-    "heroPlace": "Support and workshops in Brussels, at my place, at yours or elsewhere",
-    "heroBtn": "Book an introductory session",
-    "heroNext": "Discover the support",
-    "heroAteliers": "Discover the workshops",
-    "heroBoutique": "Discover the “Petits fils de mémoire” shop"
+    "ledeLines": "<span>Honour yesterday.</span> <span>Welcome today.</span> <span>Create tomorrow.</span>",
+    "handsA": "Photo: two hands resting against each other"
   },
   "nathalie": {
     "secTitle": "Listening, and making.",
@@ -79,6 +70,7 @@
     "title": "You don't get through this alone, nor all at once.",
     "intro1": "Every grief is unique, and so is the support. We begin with an introductory session, then we sketch out what follows together: the pace, the length and the tools that suit you. The path that suits you.",
     "intro2": "I stay by your side for as long as needed. Between two meetings, a small ritual or a phrase to lean on goes with you.",
+    "place": "Support and workshops in Brussels, at my place, at yours or elsewhere.",
     "firstTag": "To begin",
     "firstTitle": "The introductory session",
     "accFirstMetaDt": {
