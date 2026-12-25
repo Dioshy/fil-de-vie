@@ -91,15 +91,15 @@
 #boutique .bq-name {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: var(--step-1);
-  line-height: 1.15;
+  font-size: var(--t-minor);
+  line-height: var(--lh-minor);
   text-decoration: underline 1px transparent;
   text-underline-offset: .2em;
   transition: text-decoration-color var(--dur-1) var(--ease-out);
 }
 #boutique .bq-item a:hover .bq-name,
 #boutique .bq-item a:focus-visible .bq-name { text-decoration-color: var(--line); }
-#boutique .bq-meta { font-size: .9375rem; color: var(--muted); }
+#boutique .bq-meta { font-size: var(--t-small); color: var(--muted); }
 #boutique .bq-price { font-weight: 300; color: var(--ink); font-variant-numeric: tabular-nums; }
 #boutique .bq-hand {
   margin-top: var(--space-3);

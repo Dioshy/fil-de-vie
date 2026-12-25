@@ -176,9 +176,10 @@
   font-family: var(--font-display);
   font-style: normal;
   font-weight: 400;
-  font-size: clamp(1.625rem, 1.15rem + 2.1vw, 3rem);
-  line-height: 1.08;
+  font-size: var(--t-sub);
+  line-height: var(--lh-sub);
   letter-spacing: -0.01em;
+  color: var(--accent);
   text-wrap: balance;
 }
 #hero .hero-letter {
@@ -188,8 +189,8 @@
   margin-top: var(--space-4);
   font-family: var(--font-body);
   font-weight: 300;
-  font-size: var(--step-0);
-  line-height: 1.65;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
   text-wrap: pretty;
 }
 #hero .hero-aside {

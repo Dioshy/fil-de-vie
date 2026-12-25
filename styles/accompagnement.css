@@ -38,8 +38,8 @@
 #accompagnement .acc-title {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: var(--step-4);
-  line-height: 1.04;
+  font-size: var(--t-title);
+  line-height: var(--lh-title);
   letter-spacing: -0.01em;
   max-width: 16ch;
 }
@@ -47,8 +47,8 @@
 #accompagnement .acc-body p {
   font-family: var(--font-body);
   font-weight: 300;
-  font-size: 1.125rem;
-  line-height: 1.62;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
   max-width: 52ch;
 }
 #accompagnement .acc-intro { margin-top: var(--space-4); }
@@ -87,10 +87,10 @@
 #accompagnement .acc-body { grid-column: 2; min-width: 0; }
 #accompagnement .acc-when {
   font-family: var(--font-display);
-  font-style: normal;
+  font-style: italic;
   font-weight: 400;
-  font-size: var(--step-2);
-  line-height: 1.16;
+  font-size: var(--t-item);
+  line-height: var(--lh-item);
   letter-spacing: -0.01em;
   color: var(--muted);
   margin-bottom: var(--space-2);
@@ -115,7 +115,7 @@
   font-family: var(--font-body);
   font-style: italic;
   font-weight: 300;
-  font-size: max(.875rem, var(--step--1));
+  font-size: var(--t-small);
   color: color-mix(in srgb, var(--ink) 80%, var(--surface));
 }
 
@@ -125,8 +125,8 @@
   font-family: var(--font-display);
   font-style: italic;
   font-weight: 400;
-  font-size: var(--step-4);
-  line-height: 1.05;
+  font-size: var(--t-sub);
+  line-height: var(--lh-sub);
   letter-spacing: -0.01em;
   max-width: 14ch;
 }
@@ -134,8 +134,8 @@
   margin-top: var(--space-3);
   font-family: var(--font-body);
   font-weight: 300;
-  font-size: 1.125rem;
-  line-height: 1.6;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
   color: var(--muted);
 }
 #accompagnement .acc-next {
@@ -147,7 +147,7 @@
   border-top: 1px solid var(--line);
   font-family: var(--font-body);
   font-weight: 400;
-  font-size: max(.9375rem, var(--step--1));
+  font-size: var(--t-small);
   color: var(--muted);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -233,15 +233,15 @@
 #accompagnement .acc-sub {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: var(--step-3, 2.25rem);
-  line-height: 1.08;
+  font-size: var(--t-sub);
+  line-height: var(--lh-sub);
   margin: var(--space-1) 0 var(--space-3);
 }
 #accompagnement > .acc-sub { margin-top: var(--space-6); scroll-margin-top: calc(var(--bar-h, 4rem) + var(--space-3)); }
 #accompagnement .acc-first-meta { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-4); margin-bottom: var(--space-3); }
 #accompagnement .acc-first-meta dt { font-size: .8125rem; color: var(--muted); }
-#accompagnement .acc-first-meta dd { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 1.375rem; }
-#accompagnement .acc-first > p:not(.acc-first-tag) { font-weight: 300; font-size: 1.0625rem; line-height: 1.62; max-width: 52ch; }
+#accompagnement .acc-first-meta dd { margin: 0; font-family: var(--font-display); font-style: italic; font-size: var(--t-minor); }
+#accompagnement .acc-first > p:not(.acc-first-tag) { font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); max-width: 52ch; }
 #accompagnement .acc-first-btn {
   display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: var(--space-3); padding: 0 1.1rem;
   background: var(--accent); color: var(--bg); font: 500 .9375rem var(--font-body); text-decoration: none;
@@ -255,14 +255,14 @@
 #accompagnement .acc-more-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); counter-reset: more; }
 #accompagnement .acc-more-list li { border-top: 1px solid var(--line); padding-top: var(--space-2); max-width: 40ch; }
 #accompagnement .acc-more-pilier { font: 500 .75rem var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-#accompagnement .acc-more-list h4 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 1.5rem; line-height: 1.15; color: var(--accent); margin: .25rem 0 .5rem; }
-#accompagnement .acc-more-list p { font-weight: 300; font-size: 1.0625rem; line-height: 1.58; }
+#accompagnement .acc-more-list h4 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--t-item); line-height: var(--lh-item); color: var(--accent); margin: .25rem 0 .5rem; }
+#accompagnement .acc-more-list p { font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
 
 /* Un cadre clair */
 #accompagnement .acc-frame { margin-top: clamp(4rem, 10vh, 7rem); padding-top: var(--space-3); border-top: 1px solid var(--line); scroll-margin-top: calc(var(--bar-h, 4rem) + var(--space-3)); }
-#accompagnement .acc-frame-p { max-width: 56ch; margin: 0 0 var(--space-3); font-weight: 300; font-size: 1.125rem; line-height: 1.6; }
+#accompagnement .acc-frame-p { max-width: 56ch; margin: 0 0 var(--space-3); font-weight: 300; font-size: var(--t-body); line-height: var(--lh-body); }
 #accompagnement .acc-frame ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; max-width: 56ch; }
-#accompagnement .acc-frame li { position: relative; padding-left: 1.1rem; font-weight: 300; font-size: 1.0625rem; line-height: 1.55; }
+#accompagnement .acc-frame li { position: relative; padding-left: 1.1rem; font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
 #accompagnement .acc-frame li::before { content: ""; position: absolute; left: 0; top: .7em; width: .4rem; height: .4rem; border-radius: 50%; background: var(--accent); }
 @media (min-width: 64rem) {
   #accompagnement .acc-first { grid-column: 3 / 9; }

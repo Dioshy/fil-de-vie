@@ -20,6 +20,23 @@
   --step-4: clamp(2.4rem, 1.5rem + 4.4vw, 5rem);
   --step-5: clamp(3rem, 1.2rem + 8.6vw, 8.5rem);
 
+  /* The type scale: one size per role, used by every section.
+     Display face (Instrument Serif), always weight 400:
+       title - section titles, upright, red
+       sub   - titles inside a section, upright, red
+       item  - names of pillars, rituals, workshops, steps: italic, red;
+               also quotes (italic, ink) and asides (upright, muted)
+       minor - product names and small display marks
+     Body face (Hanken Grotesk), weight 300:
+       body  - running text; card - text in cards and lists; small - captions, meta */
+  --t-title: var(--step-4);   --lh-title: 1.04;
+  --t-sub: var(--step-3);     --lh-sub: 1.06;
+  --t-item: var(--step-2);    --lh-item: 1.15;  --lh-quote: 1.22;
+  --t-minor: var(--step-1);   --lh-minor: 1.2;
+  --t-body: 1.125rem;         --lh-body: 1.65;
+  --t-card: 1.0625rem;        --lh-card: 1.6;
+  --t-small: max(.875rem, var(--step--1)); --lh-small: 1.55;
+
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -228,18 +245,18 @@ html.js [data-fade-after].is-waiting { opacity: 0; }
   font-family: var(--font-body);
   font-style: normal;
   font-weight: 500;
-  font-size: .8125rem;
+  font-size: .9375rem;
   line-height: 1.4;
-  letter-spacing: .12em;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--accent);
 }
 .sec-label { margin-bottom: var(--space-3); }
 .sec-title {
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: var(--step-4);
-  line-height: 1.04;
+  font-size: var(--t-title);
+  line-height: var(--lh-title);
   letter-spacing: -0.01em;
   max-width: 18ch;
 }
@@ -247,8 +264,8 @@ html.js [data-fade-after].is-waiting { opacity: 0; }
 .sec-intro {
   margin-top: var(--space-4);
   font-weight: 300;
-  font-size: 1.125rem;
-  line-height: 1.65;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
   max-width: 52ch;
 }
 

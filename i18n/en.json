@@ -357,7 +357,7 @@
     "ctThanksLabel": "Message sent",
     "ctAgain": "Write another note",
     "ctNoteP1": "I reply myself, within three days.",
-    "ctNoteP2": "Prefer to write from your own e-mail? <a href=\"mailto:nathalie@fildevie.fr\" data-contact-email data-fill>nathalie@fildevie.fr</a>. If writing is too much, just leave a first name and a number: I'll call you back.",
+    "ctNoteP2": "Prefer to write from your own e-mail? <a href=\"mailto:nath.fildevie@gmail.com\" data-contact-email data-fill>nath.fildevie@gmail.com</a>. If writing is too much, just leave a first name and a number: I'll call you back.",
     "contactBarLabel": "Contact Nathalie",
     "error": {
       "both": "I need at least a first name and a way to reply to you.",

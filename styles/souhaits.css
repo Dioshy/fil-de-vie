@@ -9,8 +9,8 @@
 #souhaits .sw-said {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: var(--step-2);
-  line-height: 1.15;
+  font-size: var(--t-item);
+  line-height: var(--lh-quote);
   letter-spacing: -0.01em;
 }
 #souhaits .sw-made {
@@ -18,8 +18,8 @@
   margin-top: var(--space-2);
   padding-left: var(--space-3);
   font-weight: 300;
-  font-size: 1.0625rem;
-  line-height: 1.6;
+  font-size: var(--t-card);
+  line-height: var(--lh-card);
   color: var(--muted);
 }
 /* A short green stitch leads from the words to the piece */
@@ -51,26 +51,28 @@
 #souhaits .sw-further-title {
   font-family: var(--font-display);
   font-style: normal;
-  font-size: var(--step-3);
-  line-height: 1.05;
+  font-size: var(--t-sub);
+  line-height: var(--lh-sub);
 }
 #souhaits .sw-further p {
   margin-top: var(--space-3);
   font-weight: 300;
-  font-size: 1.125rem;
-  line-height: 1.65;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
 }
 #souhaits .sw-further .sw-aside {
   font-family: var(--font-display);
   font-style: normal;
-  font-size: var(--step-1);
+  font-weight: 400;
+  font-size: var(--t-item);
+  line-height: var(--lh-item);
   color: var(--muted);
 }
 
 #souhaits .sw-law {
   margin-top: clamp(4rem, 10vh, 6rem);
   max-width: 60ch;
-  font-size: max(.875rem, var(--step--1));
+  font-size: var(--t-small);
   line-height: 1.6;
   color: var(--muted);
 }

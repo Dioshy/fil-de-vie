@@ -66,15 +66,15 @@
 #ateliers .at-work h3 { font-style: italic; }
 #ateliers .at-title {
   margin-top: var(--space-2);
-  font-size: clamp(2.5rem, 1.4rem + 4.2vw, 5rem);
-  line-height: 1;
+  font-size: var(--t-title);
+  line-height: var(--lh-title);
 }
 #ateliers .at-intro,
 #ateliers .at-note p {
   margin-top: var(--space-3);
   font-weight: 300;
-  font-size: 1.125rem;
-  line-height: 1.65;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
 }
 
 /* The bench: the page's one row, denser and smaller, bleeding off the right edge */
@@ -150,8 +150,8 @@
 #ateliers .at-work h3 {
   width: fit-content;
   margin-top: var(--space-3);
-  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
-  line-height: 1.1;
+  font-size: var(--t-item);
+  line-height: var(--lh-item);
   /* The underline is drawn as a background, so growing it never moves the text */
   padding-bottom: .1em;
   background: linear-gradient(var(--accent-2), var(--accent-2)) no-repeat left bottom / 0% 1px;
@@ -161,7 +161,7 @@
   #ateliers .at-work:hover .at-photo::after { opacity: 1; }
   #ateliers .at-work:hover h3 { background-size: 100% 1px; }
 }
-#ateliers .at-work p { margin-top: var(--space-2); font-weight: 300; font-size: 1rem; line-height: 1.6; }
+#ateliers .at-work p { margin-top: var(--space-2); font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
 #ateliers .at-meta {
   display: grid;
   grid-template-columns: minmax(6rem, auto) 1fr;
@@ -170,8 +170,8 @@
   margin: var(--space-3) 0 0;
   padding-top: var(--space-2);
   border-top: 1px solid var(--line);
-  font-size: .875rem;
-  line-height: 1.45;
+  font-size: var(--t-small);
+  line-height: var(--lh-small);
 }
 #ateliers .at-meta div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
 /* Narrow row (phones): each label sits above its detail */
@@ -207,7 +207,7 @@ html.js #ateliers .at-nav { display: flex; gap: var(--space-4); margin-top: var(
   transition: color var(--dur-1) var(--ease-out), text-decoration-color var(--dur-1) var(--ease-out), opacity var(--dur-1) var(--ease-out);
 }
 #ateliers .at-ask {
-  font-size: .9375rem;
+  font-size: var(--t-small);
   color: var(--muted);
   text-decoration-color: transparent;
 }
@@ -216,7 +216,7 @@ html.js #ateliers .at-nav { display: flex; gap: var(--space-4); margin-top: var(
 
 /* The row's scroll cue: full-size, underlined, clearly a control */
 #ateliers .at-step {
-  font-size: 1rem;
+  font-size: var(--t-card);
   color: var(--ink);
   text-decoration-color: currentColor;
 }
@@ -237,8 +237,8 @@ html.js #ateliers .at-nav { display: flex; gap: var(--space-4); margin-top: var(
   padding-left: var(--space-3);
   border-left: 1px solid var(--accent-2);
 }
-#ateliers .at-note h3 { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem); line-height: 1.08; }
-#ateliers .at-note .at-when { margin-top: var(--space-2); font-size: .9375rem; font-weight: 400; color: var(--accent-2); }
+#ateliers .at-note h3 { font-size: var(--t-sub); line-height: var(--lh-sub); }
+#ateliers .at-note .at-when { margin-top: var(--space-2); font-size: var(--t-small); font-weight: 400; color: var(--accent-2); }
 #ateliers .at-ask { margin-top: var(--space-2); }
 
 @media (min-width: 64rem) {
@@ -271,9 +271,9 @@ html.js #ateliers .at-nav { display: flex; gap: var(--space-4); margin-top: var(
   margin-top: var(--space-5);
 }
 #ateliers .at-kind { border-top: 1px solid var(--line); padding-top: var(--space-2); max-width: 44ch; }
-#ateliers .at-kind h3 { font-family: var(--font-display); font-weight: 400; font-size: var(--step-2, 1.75rem); line-height: 1.1; margin-bottom: var(--space-1); }
-#ateliers .at-kind p { font-weight: 300; font-size: 1.0625rem; line-height: 1.6; }
-#ateliers .at-formats { grid-column: 1 / -1; font-size: .9375rem; color: var(--muted); }
+#ateliers .at-kind h3 { font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: var(--t-item); line-height: var(--lh-item); margin-bottom: var(--space-1); }
+#ateliers .at-kind p { font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
+#ateliers .at-formats { grid-column: 1 / -1; font-size: var(--t-small); color: var(--muted); }
 @media (min-width: 64rem) {
   #ateliers .at-kinds { grid-column: 3 / 11; grid-template-columns: 1fr 1fr; column-gap: var(--cols-gap); }
 }

@@ -9,7 +9,7 @@
   });
 
   const OFFLINE_SETTINGS = {
-    contactEmail: "nathalie@fildevie.fr",
+    contactEmail: "nath.fildevie@gmail.com",
     shopIntro: "",
     paymentNote: "",   // the shop page words these two itself (checkout.offlinePayment / offlinePickup), in the visitor's language
     pickupEnabled: true,
@@ -97,7 +97,9 @@
 
   window.FDV.watchFades();
   document.addEventListener("fildevie:locale-changed", () => window.FDV.setContactEmail());
-  window.i18n.ready.then(() => window.FDV.setContactEmail());
+  // The admin loads this file without i18n.js (it stays French only)
+  if (window.i18n) window.i18n.ready.then(() => window.FDV.setContactEmail());
+  else window.FDV.setContactEmail();
 })();
 
 /* The top bar: a menu on phones, a hairline once the page has scrolled, and the section you are in */
