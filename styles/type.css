@@ -1,7 +1,7 @@
 /* The one model for text, loaded last, the same on every page.
    Titles: Instrument Serif, upright, red (section, sub-title, item: three sizes).
    Text:   Hanken Grotesk 400, one size, one colour. Bold is the only emphasis.
-   Quotes: Instrument Serif italic, and nothing else is italic.
+   Quotes: the same as the text, in italic, and nothing else is italic (but the name Fil de vie and the signature).
    Links to go further: .go, plain underlined words, never a box.
    Width:  the text fills the page; long letters run in two columns on wide screens. */
 
@@ -120,3 +120,25 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* The end of "Qui je suis" is running text like the rest, not a quote */
 #nathalie .nat-quote { margin-top: 1.1em; font-family: var(--font-body); font-style: normal; font-weight: 400; font-size: var(--t-body); line-height: var(--lh-body); letter-spacing: 0; }
 #nathalie .nat-quote .nat-quote-lead { margin-bottom: 0; }
+/* ---- Quotes ---- the text's own font, size and colour, in italic. Everywhere, never the title font. */
+#piliers .pil-manifeste, #piliers .pil-manifeste p,
+#accompagnement #souhaits .sw-said,
+#ateliers .at-keep .at-keep-bond,
+#footer .ft-close p,
+.cat-band .cat-band-q,
+#contact .ct-thanks-text, #contact .ct-status[data-tone="ok"] {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  letter-spacing: 0;
+  color: var(--ink);
+}
+#piliers .pil-manifeste, #piliers .pil-text + .pil-manifeste { margin-top: 1.1em; }
+#piliers .pil-manifeste + .pil-text { margin-top: var(--space-4); }
+#ateliers .at-keep .at-keep-bond { margin-top: 0; }
+#contact .ct-thanks-text { max-width: 44ch; }
+/* Names in the shop are titles: upright, like the others */
+.c-name, .piece-name, .cart-title, .done-title, .added-title, .cart-line .l-name, #boutique .bq-name { font-style: normal; }
+.piece-made { font: 400 var(--t-body)/var(--lh-body) var(--font-body); color: var(--ink); }
