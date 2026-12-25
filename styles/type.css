@@ -212,3 +212,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 }
 /* The drop at the end of the knot (logo, finished object): the thread's red outline only, no colour inside */
 .logo-drop, #accompagnement .acc-knot .acc-piece-drop { fill: none; stroke: var(--accent); }
+#souhaits .sw-last path.draws { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); }
+#souhaits .sw-last path.draws.is-drawn { stroke-dashoffset: 0; transition: stroke-dashoffset 2200ms var(--ease-in-out); }
+#accompagnement .acc-step:nth-child(n) .acc-body { padding-left: 0; }
