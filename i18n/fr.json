@@ -7,9 +7,9 @@
       "ogDescription": "Honorer hier. Accueillir aujourd'hui. Créer demain."
     },
     "shop": {
-      "title": "La boutique · Fil de vie",
-      "description": "Les petits fils de mémoire : des articles de douceur et de réconfort, faits main, pour poursuivre le travail de mémoire chez soi.",
-      "ogTitle": "La boutique · Fil de vie"
+      "title": "La boutique « Petits fils de mémoire » · Fil de vie",
+      "description": "« Petits fils de mémoire » : des articles de douceur et de réconfort, faits main, pour poursuivre le travail de mémoire chez soi.",
+      "ogTitle": "La boutique « Petits fils de mémoire » · Fil de vie"
     },
     "legal": {
       "title": "Confidentialité et mentions légales · Fil de vie",
@@ -27,7 +27,7 @@
     "shop": "La boutique",
     "book": "Prendre contact",
     "languageLabel": "Langue",
-    "shopLong": "La boutique <small translate=\"no\">Petits fils de mémoire</small>",
+    "shopLong": "La boutique <small translate=\"no\">« Petits fils de mémoire »</small>",
     "contact": "Contact"
   },
   "hero": {
@@ -43,7 +43,7 @@
     "heroBtn": "Réserver une séance découverte",
     "heroNext": "Découvrir l'accompagnement",
     "heroAteliers": "Découvrir les ateliers",
-    "heroBoutique": "Découvrir la boutique des petits fils de mémoire"
+    "heroBoutique": "Découvrir la boutique « Petits fils de mémoire »"
   },
   "nathalie": {
     "secTitle": "L'écoute et la création.",
@@ -253,10 +253,10 @@
     "note2": "Chaque rituel est librement choisi et adapté aux convictions et à la sensibilité de chacun."
   },
   "boutique": {
-    "label": "La boutique · Les petits fils de mémoire",
+    "label": "La boutique « Petits fils de mémoire »",
     "secTitle": "Small comforts for heavy hearts",
-    "secIntro": "Les petits fils de mémoire : des articles de douceur et de réconfort, faits main, pour poursuivre le travail de mémoire chez soi, chacun accompagné d'une carte expliquant sa symbolique.",
-    "bqMore": "Voir toutes les pièces de la boutique",
+    "secIntro": "« Petits fils de mémoire » : des articles de douceur et de réconfort, faits main, pour poursuivre le travail de mémoire chez soi, chacun accompagné d'une carte expliquant sa symbolique.",
+    "bqMore": "Voir toutes les pièces de la boutique « Petits fils de mémoire »",
     "catLabel": "Les articles, par matière",
     "soon": "Descriptions et prix à venir. Un article vous fait envie ? Écrivez-moi.",
     "papier": "Papier",
@@ -518,7 +518,7 @@
     "c2h": "Hébergement du site",
     "c2": "Railway Corporation, 548 Market St, Suite 68956, San Francisco, California 94104, États-Unis. Le site et ses données sont hébergés dans la région d'Amsterdam.",
     "c3h": "Propriété intellectuelle",
-    "c3": "Les textes, photos, illustrations, créations et visuels de ce site (y compris la collection « Les petits fils de mémoire ») sont protégés. Ils ne peuvent être reproduits ou utilisés sans mon accord écrit. Crédits photo et conception du site : Captisanima, Dorian Nicolas ; certaines photos proviennent d'Unsplash.",
+    "c3": "Les textes, photos, illustrations, créations et visuels de ce site (y compris la collection « Petits fils de mémoire ») sont protégés. Ils ne peuvent être reproduits ou utilisés sans mon accord écrit. Crédits photo et conception du site : Captisanima, Dorian Nicolas ; certaines photos proviennent d'Unsplash.",
     "c4h": "Nature de l'accompagnement",
     "c4": "Fil de vie propose du coaching, des ateliers créatifs et des rituels symboliques. Ces services ne remplacent ni une thérapie, ni un suivi médical ou psychologique, et ne donnent lieu à aucun diagnostic.",
     "c5h": "Droit applicable",

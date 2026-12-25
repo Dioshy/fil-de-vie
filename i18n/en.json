@@ -7,9 +7,9 @@
       "ogDescription": "Honour yesterday. Welcome today. Create tomorrow."
     },
     "shop": {
-      "title": "The shop · Fil de vie",
-      "description": "Les petits fils de mémoire: gentle, comforting handmade items to carry on the work of memory at home.",
-      "ogTitle": "The shop · Fil de vie"
+      "title": "The shop “Petits fils de mémoire” · Fil de vie",
+      "description": "“Petits fils de mémoire”: gentle, comforting handmade items to carry on the work of memory at home.",
+      "ogTitle": "The shop “Petits fils de mémoire” · Fil de vie"
     },
     "legal": {
       "title": "Privacy and legal notice · Fil de vie",
@@ -27,7 +27,7 @@
     "shop": "The shop",
     "book": "Get in touch",
     "languageLabel": "Language",
-    "shopLong": "The shop <small translate=\"no\">Petits fils de mémoire</small>",
+    "shopLong": "The shop <small translate=\"no\">“Petits fils de mémoire”</small>",
     "contact": "Contact"
   },
   "hero": {
@@ -43,7 +43,7 @@
     "heroBtn": "Book an introductory session",
     "heroNext": "Discover the support",
     "heroAteliers": "Discover the workshops",
-    "heroBoutique": "Discover the petits fils de mémoire shop"
+    "heroBoutique": "Discover the “Petits fils de mémoire” shop"
   },
   "nathalie": {
     "secTitle": "Listening, and making.",
@@ -253,10 +253,10 @@
     "note2": "Each ritual is freely chosen and adapted to everyone's beliefs and sensibility."
   },
   "boutique": {
-    "label": "The shop · Les petits fils de mémoire",
+    "label": "The shop “Petits fils de mémoire”",
     "secTitle": "Small comforts for heavy hearts",
-    "secIntro": "Les petits fils de mémoire: gentle, comforting handmade items to carry on the work of memory at home, each with a card explaining its symbolism.",
-    "bqMore": "See all the pieces in the shop",
+    "secIntro": "“Petits fils de mémoire”: gentle, comforting handmade items to carry on the work of memory at home, each with a card explaining its symbolism.",
+    "bqMore": "See all the pieces in the “Petits fils de mémoire” shop",
     "catLabel": "The items, by material",
     "soon": "Descriptions and prices coming soon. Is there something you'd like? Write to me.",
     "papier": "Paper",
@@ -518,7 +518,7 @@
     "c2h": "Hosting",
     "c2": "Railway Corporation, 548 Market St, Suite 68956, San Francisco, California 94104, United States. The site and its data are hosted in the Amsterdam region.",
     "c3h": "Intellectual property",
-    "c3": "The texts, photos, illustrations, creations and visuals on this site (including the “Les petits fils de mémoire” collection) are protected. They may not be reproduced or used without my written agreement. Photo credits and site design: Captisanima, Dorian Nicolas; some photos come from Unsplash.",
+    "c3": "The texts, photos, illustrations, creations and visuals on this site (including the “Petits fils de mémoire” collection) are protected. They may not be reproduced or used without my written agreement. Photo credits and site design: Captisanima, Dorian Nicolas; some photos come from Unsplash.",
     "c4h": "Nature of the support",
     "c4": "Fil de vie offers coaching, creative workshops and symbolic rituals. These services replace neither therapy nor medical or psychological care, and give rise to no diagnosis.",
     "c5h": "Applicable law",
