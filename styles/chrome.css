@@ -120,14 +120,13 @@ body { padding-bottom: var(--cb-h); }
   font: 500 .8125rem var(--font-body);
   letter-spacing: .06em;
   color: var(--muted);
-  text-decoration: none;
-  border-bottom: 2px solid transparent;
-  background-clip: content-box;
+  text-decoration: underline 1px transparent;
+  text-underline-offset: .5em;
 }
 .lang-switch a + a::before { content: "·"; position: absolute; margin-left: -.55rem; color: var(--line); }
 .lang-switch a { position: relative; }
 .lang-switch a:hover { color: var(--ink); }
-.lang-switch a[aria-current="true"] { color: var(--accent); font-weight: 700; border-bottom-color: currentColor; }
+.lang-switch a[aria-current="true"] { color: var(--accent); font-weight: 700; text-decoration-color: currentColor; }
 .lang-switch a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; color: var(--ink); }
 
 /* The shop's basket sits in the bar, next to the menu; its icon only appears on narrow phones, where the word is hidden */
@@ -234,25 +233,7 @@ h1, h2, h3 { color: var(--accent); }
 .sec-title em { color: color-mix(in srgb, var(--accent) 72%, var(--bg)); }
 #accompagnement .acc-when { color: var(--accent) !important; }
 
-/* Réserver: the last link in the bar is a button */
-.site-nav a.site-nav-cta {
-  padding: 0 1rem;
-  background: var(--accent);
-  color: var(--bg);
-  font-weight: 500;
-  text-decoration: none;
-}
-.site-nav a.site-nav-cta:hover,
-.site-nav a.site-nav-cta:focus-visible { background: color-mix(in srgb, var(--accent) 84%, var(--ink)); color: var(--bg); }
-.site-nav a.site-nav-cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-/* In the contact section the button is where the reader is: a fine ring round it, as the other links get their underline */
-.site-nav a.site-nav-cta.is-here { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px var(--accent); }
-@media (max-width: 63.99rem) {
-  html.js .site-nav a.site-nav-cta { margin-top: var(--space-2); justify-content: center; }
-}
 
-/* The shop's name in the bar, with the collection under it */
-.site-nav a.site-nav-shop { flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1.15; }
-.site-nav-shop small { font-family: var(--font-display); font-style: italic; font-size: .8125rem; white-space: nowrap; }
+/* The menu on one line */
 @media (min-width: 64rem) { .site-nav { flex-wrap: nowrap; align-items: center; } .site-nav a { white-space: nowrap; } }
-@media (min-width: 64rem) and (max-width: 78rem) { .site-nav { gap: 0 .8rem; } .site-nav a { font-size: .8125rem; } .site-nav a.site-nav-cta { padding: 0 .7rem; } .site-nav-shop small { font-size: .75rem; } .site-bar { gap: .75rem; } }
+@media (min-width: 64rem) and (max-width: 78rem) { .site-nav { gap: 0 .8rem; } .site-nav a { font-size: .8125rem; } .site-bar { gap: .75rem; } }
