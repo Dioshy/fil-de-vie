@@ -1,3 +1,4 @@
+:root { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -9 24 18' fill='none' stroke='%239e3b2e' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.5 -6 C 4 -5, 0 5, -5 5 C -10.5 5, -10.5 -5, -5 -5 C 0 -5, 4 5, 9.5 6'/%3E%3C/svg%3E"); }
 /* The one model for text, loaded last, the same on every page.
    Titles: Instrument Serif, upright, red (section, sub-title, item: three sizes).
    Text:   Hanken Grotesk 400, one size, one colour. Bold is the only emphasis.
@@ -140,7 +141,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 .piece-made { font: 400 var(--t-body)/var(--lh-body) var(--font-body); color: var(--ink); }
 
 /* ---- Examples ---- the same box everywhere: a slightly darker paper, smaller and tighter text,
-   and for each example the little red knot of the thread */
+   and for each example a small red mark: a loop of thread that crosses and opens to the right */
 .ex { padding: var(--space-3); background: color-mix(in srgb, var(--surface) 80%, var(--bg)); }
 #accompagnement .ex .ex-t, #ateliers .ex .ex-t, #rituels .ex .ex-t { margin: 0 0 .6rem; font: 700 1rem/1.45 var(--font-body); color: var(--ink); }
 .ex ul { max-width: none; margin: 0 !important; }
@@ -150,8 +151,8 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   font: 400 1rem/1.45 var(--font-body); color: var(--ink); break-inside: avoid;
 }
 #accompagnement .ex li::before, #ateliers .ex .at-list li::before, #rituels .ex .rit-ex li::before {
-  content: ""; position: absolute; left: 0; top: .3rem; width: .85rem; height: 1.25rem;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -21 28 42' fill='none' stroke='%239e3b2e' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 -19 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 19'/%3E%3C/svg%3E") center / contain no-repeat;
+  content: ""; position: absolute; left: 0; top: .62rem; width: .8rem; height: .6rem;
+  background: var(--mark) center / contain no-repeat;
 }
 #rituels .ex { margin-bottom: var(--space-3); }
 #ateliers .ex { margin-top: var(--space-3); }
@@ -164,14 +165,24 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 .thread-rule path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; }
 #souhaits { margin-top: 0; }
 
-/* The wishes: the words first, the picture under them (or beside, on the right), there to support them */
-#souhaits .sw-wish { grid-template-columns: 1fr; grid-template-rows: 1fr auto; gap: var(--space-2); }
-#souhaits .sw-photo { width: 10rem; }
-#souhaits .sw-further { display: grid; gap: var(--space-3); }
-@media (min-width: 40rem) { #souhaits .sw-further { grid-template-columns: minmax(0, 1fr) 10rem; gap: var(--space-5); } }
-#accompagnement #souhaits .sw-further .sw-made + p { margin-top: var(--space-2); }
-#accompagnement > .thread-rule { grid-column: 2; margin-block: var(--space-6) 0; }
-#accompagnement > .thread-rule + .acc-sub { margin-top: var(--space-5); }
-@media (min-width: 64rem) { #accompagnement > .thread-rule { grid-column: 3 / -1; } }
-/* The same little knot, between two ideas in a sentence */
-.nd { display: inline-block; width: .85rem; height: 1.25rem; margin: 0 .15rem; vertical-align: -.25rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -21 28 42' fill='none' stroke='%239e3b2e' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 -19 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 19'/%3E%3C/svg%3E") center / contain no-repeat; }
+/* The wishes: one box each. What they said, a small picture, then what we make of it */
+#souhaits .sw-list { gap: var(--space-3); grid-auto-rows: 1fr; }
+#accompagnement #souhaits .sw-wish {
+  display: flex; flex-direction: column; gap: var(--space-2); align-items: flex-start;
+  max-width: none; padding: var(--space-3);
+  background: color-mix(in srgb, var(--surface) 80%, var(--bg));
+}
+#accompagnement #souhaits .sw-wish:nth-child(2) { background: color-mix(in srgb, var(--accent-2) 11%, var(--bg)); }
+#accompagnement #souhaits .sw-wish:nth-child(3), #accompagnement #souhaits .sw-further { background: color-mix(in srgb, #e0a35f 15%, var(--bg)); }
+#accompagnement #souhaits .sw-wish > *, #accompagnement #souhaits .sw-tale p { margin: 0; }
+#souhaits .sw-photo { width: 6.5rem; aspect-ratio: 1; flex: none; }
+#souhaits .sw-ideas li { position: relative; padding: .22rem 0 .22rem 1.5rem; font: 400 1rem/1.5 var(--font-body); }
+#souhaits .sw-ideas li::before { content: ""; position: absolute; left: 0; top: .67rem; width: .8rem; height: .6rem; background: var(--mark) center / contain no-repeat; }
+#accompagnement #souhaits .sw-tale { display: grid; gap: .75rem; }
+@media (max-width: 63.99rem) { #souhaits .sw-list { grid-auto-rows: auto; } }
+@media (min-width: 40rem) {
+  #accompagnement #souhaits .sw-further { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); align-items: start; }
+  #souhaits .sw-further .sw-said { grid-column: 1 / -1; }
+}
+@media (min-width: 64rem) { #souhaits .sw-list:first-child { column-gap: var(--space-3); } }
+@media (min-width: 64rem) { #souhaits .sw-list .sw-said { min-height: calc(2em * var(--lh-body)); } }
