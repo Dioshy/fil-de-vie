@@ -170,7 +170,7 @@
     };
     const sizeOf = (a, narrow) => {
       const v = narrow && a.dataset.threadKnotSizeNarrow ? +a.dataset.threadKnotSizeNarrow : +a.dataset.threadKnotSize || 48;
-      return Math.min(70, Math.max(40, v));
+      return Math.min(70, Math.max(24, v));
     };
     const gRange = (g) => ({ i0: g.p0 * SUB, i1: g.p1 * SUB });
     const lvOf = (a) => lvl.get(a) || 0;
