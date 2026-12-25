@@ -32,17 +32,8 @@
   "hero": {
     "heroLede": "Honorer hier. Accueillir aujourd’hui. Créer demain.",
     "heroLetterP": "Un espace pour déposer sa peine autrement, honorer ce qui a compté, et laisser ses mains parler quand le cœur déborde.",
-    "s1": "Accompagnement du deuil et des transitions de vie",
-    "s2": "Coaching",
-    "s3": "Ateliers créatifs et de partage",
-    "s4": "Rituels",
-    "s5": "Objets « Petits fils de mémoire »",
-    "servicesLabel": "Ce que je propose",
-    "heroPlace": "Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs",
-    "heroBtn": "Réserver une séance découverte",
-    "heroNext": "Découvrir l'accompagnement",
-    "heroAteliers": "Découvrir les ateliers",
-    "heroBoutique": "Découvrir la boutique « Petits fils de mémoire »"
+    "ledeLines": "<span>Honorer hier.</span> <span>Accueillir aujourd’hui.</span> <span>Créer demain.</span>",
+    "handsA": "Photo : deux mains posées l'une contre l'autre"
   },
   "nathalie": {
     "secTitle": "L'écoute et la création.",
@@ -79,6 +70,7 @@
     "title": "On ne traverse pas ça seul, ni en une fois.",
     "intro1": "Chaque deuil est singulier, et l'accompagnement l'est aussi. Nous commençons par une séance découverte, puis nous dessinons la suite ensemble : le rythme, la durée et les outils qui vous conviennent. Le trajet qui vous convient.",
     "intro2": "Je reste à vos côtés aussi longtemps que nécessaire. Entre deux rendez-vous, un petit rituel ou une phrase ressource vous accompagne.",
+    "place": "Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs.",
     "firstTag": "Pour commencer",
     "firstTitle": "La séance découverte",
     "accFirstMetaDt": {
