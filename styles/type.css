@@ -321,7 +321,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-text::after { content: ""; display: block; clear: both; }
 #nathalie .nat-me { width: min(100%, 17rem); margin: 0 auto var(--space-3); }
 #nathalie .nat-me img {
-  position: static; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+  position: static; display: block; width: 100%; height: auto; 
   -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
