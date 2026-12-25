@@ -220,8 +220,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* "Le lien continue, autrement.": on its own line, against the thread */
 #ateliers .at-keep .at-keep-bond.branch { margin-top: var(--space-4); }
 @media (min-width: 64rem) { #ateliers .at-keep .at-keep-bond.branch { column-span: all; } }
-/* The creations: a thread leads to them; smaller pictures, all the same size, titles on one line */
-#ateliers .at-kinds > .thread-rule { grid-column: 1 / -1; margin-block: var(--space-4) 0; }
+/* The creations: smaller pictures, all the same size, titles on one line */
 #ateliers .at-bench { margin-top: var(--space-5); }
 #ateliers .at-work { flex-basis: min(78cqi, 19rem); margin-top: 0; }
 #ateliers .at-work .at-photo { width: 13.5rem; max-width: 100%; aspect-ratio: 4 / 5; }
