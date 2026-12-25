@@ -142,3 +142,23 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* Names in the shop are titles: upright, like the others */
 .c-name, .piece-name, .cart-title, .done-title, .added-title, .cart-line .l-name, #boutique .bq-name { font-style: normal; }
 .piece-made { font: 400 var(--t-body)/var(--lh-body) var(--font-body); color: var(--ink); }
+
+/* ---- Examples ---- the same box everywhere: a slightly darker paper, smaller and tighter text,
+   and for each example the little red knot of the thread */
+.ex { padding: var(--space-3); background: color-mix(in srgb, var(--surface) 80%, var(--bg)); }
+#accompagnement .ex .ex-t, #ateliers .ex .ex-t, #rituels .ex .ex-t { margin: 0 0 .6rem; font: 700 1rem/1.45 var(--font-body); color: var(--ink); }
+.ex ul { max-width: none; margin: 0 !important; }
+#accompagnement .ex .acc-ideas { gap: 0; }
+#accompagnement .ex li, #ateliers .ex .at-list li, #rituels .ex .rit-ex li {
+  position: relative; padding: .22rem 0 .22rem 1.5rem; border: 0;
+  font: 400 1rem/1.45 var(--font-body); color: var(--ink); break-inside: avoid;
+}
+#accompagnement .ex li::before, #ateliers .ex .at-list li::before, #rituels .ex .rit-ex li::before {
+  content: ""; position: absolute; left: 0; top: .3rem; width: .85rem; height: 1.25rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -21 28 42' fill='none' stroke='%239e3b2e' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 -19 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 19'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+#rituels .ex { margin-bottom: var(--space-3); }
+#ateliers .ex { margin-top: var(--space-3); }
+@media (min-width: 64rem) { #accompagnement .acc-egs { align-self: start; } }
+#ateliers .at-kinds > * { min-width: 0; }
+@media (max-width: 39.99rem) { #ateliers .at-list-2 { columns: 1; } .ex { padding: var(--space-2); } }
