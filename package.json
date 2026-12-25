@@ -1,0 +1,13 @@
+{
+  "name": "fil-de-vie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fil de vie: the site, its shop and Nathalie's admin.",
+  "scripts": {
+    "start": "node server.js",
+    "test:i18n": "node scripts/check-i18n.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

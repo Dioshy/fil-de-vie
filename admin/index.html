@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>L'atelier · Fil de vie</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&amp;family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="/styles/base.css">
+<link rel="stylesheet" href="/styles/boutique.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="adm">
+
+<!-- Signing in -->
+<main class="login" id="login" hidden>
+  <form class="login-card" id="login-form">
+    <p class="login-mark" translate="no">Fil de vie</p>
+    <h1 class="login-title">L'atelier de Nathalie</h1>
+    <label for="pw">Mot de passe</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" required>
+    <button class="a-btn a-btn-ink" type="submit">Entrer</button>
+    <p class="login-err" role="alert"></p>
+    <p class="login-help">Au tout premier lancement, le mot de passe s'affiche dans la fenêtre où le site a démarré. Vous pourrez ensuite le changer dans Réglages.</p>
+  </form>
+</main>
+
+<!-- The workshop -->
+<div class="app" id="app" hidden>
+  <header class="top">
+    <a class="top-mark" href="/" target="_blank" rel="noopener"><span translate="no">Fil de vie</span> <small>voir le site ↗</small></a>
+    <nav class="tabs" aria-label="Parties de l'atelier">
+      <a href="#pieces" data-tab="pieces">Pièces</a>
+      <a href="#commandes" data-tab="commandes">Commandes <span class="badge" data-badge="orders" hidden></span></a>
+      <a href="#messages" data-tab="messages">Messages <span class="badge" data-badge="messages" hidden></span></a>
+      <a href="#reglages" data-tab="reglages">Réglages</a>
+    </nav>
+    <button class="a-link" type="button" id="logout">Se déconnecter</button>
+  </header>
+
+  <!-- Pieces: the list -->
+  <section class="view" data-view="pieces" hidden>
+    <div class="view-head">
+      <h1>Vos pièces</h1>
+      <a class="a-btn a-btn-ink" href="#piece/new">+ Nouvelle pièce</a>
+    </div>
+    <div class="toolbar">
+      <label class="search"><span class="visually-hidden">Chercher une pièce</span><input type="search" id="p-search" placeholder="Chercher une pièce…"></label>
+      <label><span class="visually-hidden">Montrer</span>
+        <select id="p-filter">
+          <option value="">Toutes les pièces</option>
+          <option value="published">En ligne</option>
+          <option value="draft">Brouillons</option>
+          <option value="out">Épuisées</option>
+          <option value="featured">Mises en avant</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">L'ordre ici est l'ordre dans la boutique. Les pièces «&nbsp;mises en avant&nbsp;» apparaissent aussi sur la page d'accueil (les trois premières).</p>
+    <ul class="plist" id="plist"></ul>
+    <p class="empty" id="p-empty" hidden>Aucune pièce ne correspond.</p>
+  </section>
+
+  <!-- Pieces: one piece, edited -->
+  <section class="view" data-view="piece" hidden>
+    <form class="editor" id="editor" novalidate>
+      <div class="ed-main">
+        <div class="view-head">
+          <a class="a-link" href="#pieces">← Toutes les pièces</a>
+          <h1 id="ed-title">Nouvelle pièce</h1>
+        </div>
+
+        <fieldset class="card">
+          <legend>L'essentiel</legend>
+          <label class="f">Nom de la pièce <input name="name" required maxlength="120" placeholder="Pendentif goutte, verre ambre"></label>
+          <div class="f-row">
+            <label class="f">Famille
+              <input name="category" list="cats" maxlength="60" placeholder="Bijoux, Verre et cuivre…">
+              <datalist id="cats"></datalist>
+            </label>
+            <label class="f">Prix (€) <input name="price" inputmode="decimal" placeholder="38,00" autocomplete="off"></label>
+          </div>
+          <label class="f">Description
+            <textarea name="description" rows="6" maxlength="5000" placeholder="Ce qu'elle est, comment elle est faite, ce qu'elle raconte. Une ligne vide fait un nouveau paragraphe."></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset class="card">
+          <legend>Photos</legend>
+          <p class="hint">La première photo est celle qu'on voit dans la boutique. Glissez des photos ici ou choisissez-les ; elles sont allégées avant l'envoi.</p>
+          <ul class="photos" id="photos"></ul>
+          <label class="drop" id="drop">
+            <input type="file" id="files" accept="image/jpeg,image/png,image/webp" multiple>
+            <span><b>Ajouter des photos</b> ou les déposer ici</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="card">
+          <legend>Détails</legend>
+          <p class="hint">Ce qui s'affiche sous la description : matière, dimensions, entretien… Ajoutez tout ce que vous voulez.</p>
+          <ul class="details" id="details"></ul>
+          <div class="chips" id="chips"></div>
+          <button class="a-btn" type="button" id="add-detail">+ Ajouter une ligne</button>
+        </fieldset>
+
+        <fieldset class="card">
+          <legend>Disponibilité</legend>
+          <div class="seg" role="radiogroup" aria-label="Type de pièce">
+            <label><input type="radio" name="unique" value="1"> Pièce unique</label>
+            <label><input type="radio" name="unique" value="0"> Petite série</label>
+          </div>
+          <label class="f f-stock">Combien en stock <input name="stock" type="number" min="0" max="9999" inputmode="numeric"></label>
+          <label class="check"><input type="checkbox" name="sold"> Déjà vendue (elle reste visible, marquée «&nbsp;partie&nbsp;»)</label>
+          <label class="check"><input type="checkbox" name="published"> En ligne dans la boutique</label>
+          <label class="check"><input type="checkbox" name="featured"> Mise en avant sur la page d'accueil</label>
+        </fieldset>
+      </div>
+
+      <aside class="ed-side">
+        <p class="side-label">Aperçu dans la boutique</p>
+        <div class="preview" id="preview"></div>
+      </aside>
+
+      <div class="savebar">
+        <p class="dirty" id="dirty" aria-live="polite"></p>
+        <button class="a-btn a-danger" type="button" id="ed-delete">Supprimer</button>
+        <a class="a-btn" href="#pieces">Annuler</a>
+        <button class="a-btn a-btn-ink" type="submit" id="ed-save">Enregistrer</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Orders -->
+  <section class="view" data-view="commandes" hidden>
+    <div class="view-head"><h1>Commandes</h1></div>
+    <div class="toolbar">
+      <label><span class="visually-hidden">Montrer</span>
+        <select id="o-filter">
+          <option value="open">À traiter</option>
+          <option value="">Toutes</option>
+          <option value="nouvelle">Nouvelles</option>
+          <option value="confirmee">Confirmées</option>
+          <option value="payee">Payées</option>
+          <option value="expediee">Envoyées ou remises</option>
+          <option value="annulee">Annulées</option>
+        </select>
+      </label>
+    </div>
+    <p class="hint">Une commande n'est pas payée en ligne : écrivez à la personne pour confirmer, puis avancez le statut. Annuler une commande remet les pièces en stock.</p>
+    <ul class="olist" id="olist"></ul>
+    <p class="empty" id="o-empty" hidden>Rien à traiter pour l'instant.</p>
+  </section>
+
+  <!-- Messages -->
+  <section class="view" data-view="messages" hidden>
+    <div class="view-head"><h1>Messages</h1></div>
+    <p class="hint">Les mots laissés depuis «&nbsp;Écrire à Nathalie&nbsp;». Ouvrir un message le marque comme lu.</p>
+    <ul class="mlist" id="mlist"></ul>
+    <p class="empty" id="m-empty" hidden>Pas de message pour l'instant.</p>
+  </section>
+
+  <!-- Settings -->
+  <section class="view" data-view="reglages" hidden>
+    <div class="view-head"><h1>Réglages</h1></div>
+    <form class="card settings" id="settings">
+      <label class="f">Adresse e-mail affichée sur le site <input name="contactEmail" type="email" maxlength="200"></label>
+      <label class="f">Texte d'introduction de la boutique <textarea name="shopIntro" rows="3" maxlength="1000"></textarea></label>
+      <label class="f">Comment on vous règle <span class="opt">(affiché avant l'envoi d'une commande)</span><textarea name="paymentNote" rows="3" maxlength="1000"></textarea></label>
+      <label class="check"><input type="checkbox" name="pickupEnabled"> Proposer le retrait à l'atelier</label>
+      <label class="f">Précision pour le retrait <input name="pickupNote" maxlength="200"></label>
+      <label class="check"><input type="checkbox" name="shippingEnabled"> Proposer l'envoi par la poste</label>
+      <label class="f f-short">Frais d'envoi (€) <input name="shippingFee" inputmode="decimal"></label>
+      <div><button class="a-btn a-btn-ink" type="submit">Enregistrer les réglages</button></div>
+    </form>
+
+    <form class="card settings" id="password">
+      <h2>Mot de passe</h2>
+      <p class="hint" id="pw-locked" hidden>Le mot de passe est fixé par l'hébergement du site (variable ADMIN_PASSWORD) : changez-le là-bas.</p>
+      <label class="f">Mot de passe actuel <input name="current" type="password" autocomplete="current-password"></label>
+      <label class="f">Nouveau mot de passe <span class="opt">(10 caractères au moins ; une petite phrase, c'est très bien)</span><input name="next" type="password" autocomplete="new-password" minlength="10"></label>
+      <div><button class="a-btn" type="submit">Changer le mot de passe</button></div>
+    </form>
+  </section>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="/scripts/site.js"></script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

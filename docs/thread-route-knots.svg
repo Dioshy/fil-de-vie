@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" fill="none" stroke="#9e3b2e" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui, sans-serif" font-size="11">
+  <!-- Reference for docs/thread-route.md, section 3: the two knot glyphs the line ties, at their real sizes.
+       Unit glyphs, travelling downward, origin at the knot centre, legs vertical at (0,-28) and (0,28).
+       Each one is drawn here as stroke 2.6 px at the given size, between two plain stretches of line. -->
+  <rect width="720" height="300" fill="#f1ede6" stroke="none"/>
+  <defs>
+    <path id="overhand" d="M0 -28 C 0 -19, -12 -17, -12 -6 C -12 6, 4 11, 10 4 C 15 -2, 11 -14, 1 -13 C -7 -12, -8 -3, -3 3 C 0 8, 0 15, 0 28"/>
+    <path id="figure8" d="M0 -28 C 0 -20, 13 -21, 13 -12 C 13 -3, -13 -2, -13 8 C -13 18, 13 18, 13 8 C 13 -2, -12 -4, -12 -12 C -12 -20, -2 -20, 0 -12 C 2 -2, 0 12, 0 28"/>
+  </defs>
+  <!-- k = S / body width (overhand body 24.2 units wide, figure-eight 26); stroke = 2.6 / k so it renders at 2.6 px -->
+  <g transform="translate(80 140) scale(1.653)" stroke-width="1.573"><path d="M0 -80 V -28"/><use href="#overhand"/><path d="M0 28 V 80"/></g>
+  <g transform="translate(220 140) scale(1.818)" stroke-width="1.430"><path d="M0 -70 V -28"/><use href="#overhand"/><path d="M0 28 V 70"/></g>
+  <g transform="translate(360 140) scale(1.983)" stroke-width="1.311"><path d="M0 -60 V -28"/><use href="#overhand"/><path d="M0 28 V 60"/></g>
+  <g transform="translate(520 140) scale(1.769)" stroke-width="1.470"><path d="M0 -62 V -28"/><use href="#figure8"/><path d="M0 28 V 62"/></g>
+  <g transform="translate(650 140) scale(2.000)" stroke-width="1.300"><path d="M0 -60 V -28"/><use href="#figure8"/><path d="M0 28 V 60"/></g>
+  <g fill="#5b5048" stroke="none" text-anchor="middle">
+    <text x="80" y="285">overhand 40 (K4, K5)</text>
+    <text x="220" y="285">overhand 44 (K1)</text>
+    <text x="360" y="285">overhand 48 (K2)</text>
+    <text x="520" y="285">fig.-8 46 (K3 min)</text>
+    <text x="650" y="285">fig.-8 52 (K3 max)</text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+.DS_Store
+.dioshy/workshop/view/
+.dioshy/workshop/directions/
+.dioshy/workshop/history/
+.dioshy/workshop/takes/
+# What the server stores: products, orders, messages, photos, the admin password
+data/
+node_modules/

@@ -1,0 +1,7 @@
+# Not uploaded to Railway: stored data lives on the volume, test evidence and workshop notes stay local
+data/
+probe/
+.dioshy/
+docs/
+node_modules/
+.DS_Store
