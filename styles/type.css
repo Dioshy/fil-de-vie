@@ -237,6 +237,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #ateliers .at-work .at-meta :is(dt, dd) { font-size: .9375rem; line-height: 1.4; color: var(--ink); }
 /* "Ce qui reste": room for the heart between the two titles, then the sewn label as a wide band */
 #ce-qui-reste .cqr-tie { height: clamp(11.5rem, 24vh, 15rem); }
-#ce-qui-reste .cqr-photo { grid-column: 2 / -1; justify-self: stretch; width: auto; aspect-ratio: 2 / 1; margin-top: clamp(3rem, 9vh, 6rem); }
-@media (min-width: 48rem) { #ce-qui-reste .cqr-photo { aspect-ratio: 3 / 1; } }
+#ce-qui-reste .cqr-photo { grid-column: 2 / -1; justify-self: stretch; width: auto; aspect-ratio: 5 / 2; margin-top: clamp(3rem, 9vh, 6rem); }
+@media (min-width: 48rem) { #ce-qui-reste .cqr-photo { aspect-ratio: 18 / 5; justify-self: center; width: min(100%, 52rem); } }
 @media (min-width: 64rem) { #ce-qui-reste .cqr-photo { grid-column: 3 / -1; } }
