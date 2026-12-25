@@ -6,6 +6,5 @@ The others come from Unsplash, under the Unsplash License:
 
 | File | Used for | Photographer | Source |
 |---|---|---|---|
-| fenetre.jpg | Ce qui reste | Kamilla Isalieva | https://unsplash.com/photos/PvKkmB55Ktw |
 
 `mains-posees.jpg` and `coeur-galets.jpg` were already on the site without a recorded source.
