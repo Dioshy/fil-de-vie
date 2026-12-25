@@ -180,7 +180,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #souhaits .sw-ideas li::before { content: ""; position: absolute; left: 0; top: .67rem; width: .8rem; height: .6rem; background: var(--mark) center / contain no-repeat; }
 @media (max-width: 63.99rem) { #souhaits .sw-list { grid-auto-rows: auto; } }
 @media (min-width: 64rem) { #souhaits .sw-list:first-child { column-gap: var(--space-3); } }
-@media (min-width: 64rem) { #souhaits .sw-list .sw-said { min-height: calc(2em * var(--lh-body)); } }
 /* The journey wish: only the wish and its picture are in the box; the rest is told outside it, a little to the right */
 #accompagnement #souhaits .sw-further.sw-wish { flex-direction: row; align-items: center; gap: var(--space-3); width: fit-content; max-width: 100%; padding-right: var(--space-5); background: color-mix(in srgb, var(--accent) 8%, var(--bg)); }
 #accompagnement #souhaits .sw-further p { margin: 0; }
@@ -191,4 +190,19 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   #accompagnement #souhaits .sw-further { padding: var(--space-2); gap: var(--space-2); }
   #souhaits .sw-further .sw-photo { width: 5rem; }
   #accompagnement #souhaits .sw-tale { padding-left: var(--space-2); }
+}
+/* The wishes' pictures: centred, their edges melting into the box */
+#souhaits .sw-photo {
+  background: none;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent), linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent), linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+  mask-composite: intersect;
+}
+#accompagnement #souhaits .sw-list .sw-photo { width: 9rem; align-self: center; justify-self: center; }
+#accompagnement #souhaits .sw-further .sw-photo { width: 7.5rem; }
+/* Wide: words, pictures and ideas each share a line across the three boxes */
+@media (min-width: 64rem) {
+  #souhaits .sw-list:first-child { grid-template-rows: auto auto 1fr; grid-auto-rows: auto; }
+  #accompagnement #souhaits .sw-list .sw-wish { display: grid; grid-row: span 3; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; row-gap: var(--space-2); align-items: start; }
 }
