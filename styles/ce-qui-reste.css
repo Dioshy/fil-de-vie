@@ -170,3 +170,5 @@ html.js #ce-qui-reste .cqr-tie { --cqr-knot-x: 44%; }
   line-height: var(--lh-item);
   color: var(--accent);
 }
+/* V5: the section holds the two lines and the photo only */
+#ce-qui-reste { padding-bottom: clamp(3rem, 10vh, 6rem); }

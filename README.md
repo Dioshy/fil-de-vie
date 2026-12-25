@@ -25,11 +25,11 @@ npm start          # Node 18 or later
 
 ## Where things are
 
-- `index.html`, `boutique.html`: the pages. `admin/`: the admin space.
+- `index.html`, `boutique.html`, `confidentialite.html` (privacy and legal notice): the pages. `admin/`: the admin space.
 - `styles/`: `base.css` (colours, fonts, spacing) and one file per section. `shop.css` is for the shop.
 - `scripts/thread.js`: the red thread that runs through the whole page from section to section. It is drawn from the `data-thread` markers.
 - `scripts/boutique.js`, `scripts/shop.js`: the shop, and the home page's preview of it.
-- `seed/products.json`: the three example pieces put in on the first start. Replace them from the admin.
+- `seed/products.json`: pieces put in on the first start (none: Nathalie adds them from the admin). The list of articles by material on both pages is in the HTML (`.cat`).
 - Elements marked `data-fill` hold stand-in text (address, legal notices, some wording) to replace with the real facts.
 
 ## Data and backups

@@ -251,3 +251,7 @@
 
 /* the hands reach up to the top edge: keep the fingertips in the wide crop */
 #contact .ct-photo img { object-position: 50% 0; }
+#contact .ct-label { grid-column: 2; grid-row: 3; margin: var(--space-5) 0 0; }
+#contact .ct-label + .ct-title { grid-row: 4; margin-top: var(--space-2); font-size: var(--t-sub); line-height: var(--lh-sub); max-width: 24ch; }
+#contact .ct-letter { grid-row: 5; } #contact .ct-form { grid-row: 6; } #contact .ct-note { grid-row: 7; }
+@media (min-width: 64rem) { #contact .ct-label { grid-column: 3 / 9; } }

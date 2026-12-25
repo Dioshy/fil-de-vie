@@ -1,0 +1,13 @@
+/* Confidentialité et mentions légales: the same letter, quieter */
+.legal-page #legal { padding-top: var(--space-5); }
+.legal-text { max-width: 62ch; }
+.legal-text h2 { margin-top: var(--space-5); font-size: var(--t-sub); line-height: var(--lh-sub); }
+.legal-text h3 { margin-top: var(--space-4); font-style: italic; font-size: var(--t-minor); line-height: var(--lh-minor); }
+.legal-text p, .legal-text li { margin-top: var(--space-2); font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
+.legal-text h3 + p { margin-top: var(--space-1); }
+.legal-text li { padding-left: var(--space-2); border-left: 1px solid var(--line); }
+.legal-text strong { font-weight: 500; }
+.legal-text a { text-underline-offset: .3em; }
+.legal-text mark { padding: 0 .2em; background: color-mix(in srgb, #e0a35f 40%, transparent); color: inherit; }
+.legal-text .legal-date { font-size: var(--t-small); color: var(--muted); }
+@media (min-width: 64rem) { .legal-page .legal-text { grid-column: 3 / 10; } }

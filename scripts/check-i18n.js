@@ -9,7 +9,7 @@ const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
 const LOCALES = ["fr", "en", "nl"];
-const PAGES = ["index.html", "boutique.html"];
+const PAGES = ["index.html", "boutique.html", "confidentialite.html"];
 
 const flatten = (obj, prefix = "", out = {}) => {
   for (const [k, v] of Object.entries(obj)) {

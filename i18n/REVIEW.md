@@ -1,5 +1,7 @@
 # Strings for a native speaker to check
 
+**Updated 25 December 2026:** most of the home page was rewritten from Nathalie's V5 document, so the tables below partly describe older wording. All the new EN and NL text, the legal page included, still needs a native reader.
+
 The English (`en.json`) and Belgian Dutch (`nl.json`, nl-BE, formal *u*) texts were written to carry the meaning and the gentle, no-pressure tone of the French source, not to follow it word for word. They have **not** been reviewed by a native speaker. This list says where a second pair of eyes matters most.
 
 Two things stay in French by design, so they are not in this list:

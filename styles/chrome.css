@@ -250,3 +250,9 @@ h1, h2, h3 { color: var(--accent); }
 @media (max-width: 63.99rem) {
   html.js .site-nav a.site-nav-cta { margin-top: var(--space-2); justify-content: center; }
 }
+
+/* The shop's name in the bar, with the collection under it */
+.site-nav a.site-nav-shop { flex-direction: column; align-items: flex-start; justify-content: center; line-height: 1.15; }
+.site-nav-shop small { font-family: var(--font-display); font-style: italic; font-size: .8125rem; white-space: nowrap; }
+@media (min-width: 64rem) { .site-nav { flex-wrap: nowrap; align-items: center; } .site-nav a { white-space: nowrap; } }
+@media (min-width: 64rem) and (max-width: 78rem) { .site-nav { gap: 0 .8rem; } .site-nav a { font-size: .8125rem; } .site-nav a.site-nav-cta { padding: 0 .7rem; } .site-nav-shop small { font-size: .75rem; } .site-bar { gap: .75rem; } }

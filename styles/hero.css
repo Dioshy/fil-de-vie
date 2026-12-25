@@ -269,3 +269,14 @@
 #hero .hero-btn:hover,
 #hero .hero-btn:focus-visible { background: color-mix(in srgb, var(--accent) 84%, var(--ink)); }
 #hero .hero-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* What Nathalie offers, in one quiet line of small capitals */
+#hero .hero-services { display: flex; flex-wrap: wrap; gap: .3rem .6rem; margin-top: var(--space-3); font-weight: 500; font-size: .8125rem; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+#hero .hero-services li:not(:last-child)::after { content: "•"; margin-left: .6rem; color: var(--accent); }
+/* The text is longer now: less air above the name and before the buttons, so the ways in show on the first screen */
+#hero { grid-template-rows: auto minmax(2vh, 5vh) auto auto auto 0 auto; }
+#hero .hero-lede { max-width: 34ch; margin-top: var(--space-2); }
+#hero .hero-letter { margin-top: var(--space-3); }
+#hero .hero-services { margin-top: var(--space-2); }
+#hero .hero-foot { margin-top: var(--space-3); }
+@media (min-width: 64rem) { #hero .hero-letter, #hero .hero-foot { grid-column: 3 / 10; } #hero .hero-foot { max-width: 60ch; } }

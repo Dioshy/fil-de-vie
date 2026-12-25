@@ -513,7 +513,7 @@ const TYPES = {
   ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json",
 };
 // Only these are ever sent. data/, server.js, the workshop notes and dotfiles stay private.
-const PUBLIC_FILES = new Set(["/index.html", "/boutique.html", "/favicon.svg", "/robots.txt"]);
+const PUBLIC_FILES = new Set(["/index.html", "/boutique.html", "/confidentialite.html", "/favicon.svg", "/robots.txt"]);
 const PUBLIC_DIRS = ["/styles/", "/scripts/", "/i18n/", "/assets/", "/admin/"];
 const ADMIN_CSP = "default-src 'self'; img-src 'self' blob: data:; style-src 'self' https://fonts.googleapis.com; " +
   "font-src https://fonts.gstatic.com; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
