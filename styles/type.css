@@ -225,4 +225,14 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #ateliers .at-bench { margin-top: var(--space-5); }
 #ateliers .at-work { flex-basis: min(78cqi, 19rem); margin-top: 0; }
 #ateliers .at-work .at-photo { width: 13.5rem; max-width: 100%; aspect-ratio: 4 / 5; }
-#ateliers .at-meta, #ateliers .at-meta div { grid-template-columns: 1fr; } #ateliers .at-meta { row-gap: .6rem; } #ateliers .at-meta dt, #ateliers .at-meta dd { font-size: 1rem !important; line-height: 1.45 !important; }
+/* The card under each creation: the same box as the examples, a little smaller still */
+#ateliers .at-work .at-meta {
+  display: block; margin-top: var(--space-3); padding: var(--space-2); border: 0;
+  background: color-mix(in srgb, var(--surface) 80%, var(--bg));
+}
+#ateliers .at-work .at-meta div { display: block; position: relative; padding: .22rem 0 .22rem 1.4rem; }
+#ateliers .at-work .at-meta div::before {
+  content: ""; position: absolute; left: 0; top: .56rem; width: .75rem; height: .56rem;
+  background: var(--mark) center / contain no-repeat;
+}
+#ateliers .at-work .at-meta :is(dt, dd) { font-size: .9375rem; line-height: 1.4; color: var(--ink); }
