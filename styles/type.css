@@ -185,11 +185,11 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #accompagnement #souhaits .sw-further p { margin: 0; }
 #accompagnement #souhaits .sw-further .sw-said + p { margin-top: .4rem; }
 #accompagnement #souhaits .sw-tale { margin-top: var(--space-4); padding-left: var(--space-5); }
-#accompagnement #souhaits .sw-last { position: relative; width: fit-content; max-width: 100%; margin-top: var(--space-5); padding: 0 6.5rem 1.1rem 0; }
-#accompagnement #souhaits .sw-last p { margin: 0; font-weight: 700; }
-#souhaits .sw-last svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; overflow: visible; pointer-events: none; }
-#souhaits .sw-last path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-@media (max-width: 39.99rem) { #accompagnement #souhaits .sw-last { padding-right: 3.2rem; } }
+.sw-last.branch, .at-keep-bond.branch { position: relative; width: fit-content; max-width: 100%; margin-top: var(--space-5); padding: 0 6.5rem 1.1rem 0; }
+#accompagnement #souhaits .sw-last p, #ateliers .at-keep .at-keep-bond p { margin: 0; font-weight: 700; }
+.branch svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; overflow: visible; pointer-events: none; }
+.branch path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+@media (max-width: 39.99rem) { .sw-last.branch, .at-keep-bond.branch { padding-right: 3.2rem; } }
 @media (max-width: 39.99rem) {
   #accompagnement #souhaits .sw-further { padding: var(--space-2); gap: var(--space-2); }
   #souhaits .sw-further .sw-photo { width: 5rem; }
@@ -212,8 +212,17 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 }
 /* The drop at the end of the knot (logo, finished object): the thread's red outline only, no colour inside */
 .logo-drop, #accompagnement .acc-knot .acc-piece-drop { fill: none; stroke: var(--accent); }
-#souhaits .sw-last path.draws { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); }
-#souhaits .sw-last path.draws.is-drawn { stroke-dashoffset: 0; transition: stroke-dashoffset 2200ms var(--ease-in-out); }
+.branch path.draws { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); }
+.branch path.draws.is-drawn { stroke-dashoffset: 0; transition: stroke-dashoffset 2200ms var(--ease-in-out); }
 #accompagnement .acc-step:nth-child(n) .acc-body { padding-left: 0; }
 #ateliers .at-kind p + p:not(.at-kind-sub) { margin-top: 1em; } #ateliers .at-kind .at-kind-sub + p { margin-top: 0; }
 #ateliers .at-kind .ex + p.at-formats.at-formats { margin-top: .6rem; font-size: 1rem; line-height: 1.45; }
+/* "Le lien continue, autrement.": on its own line, against the thread */
+#ateliers .at-keep .at-keep-bond.branch { margin-top: var(--space-4); }
+@media (min-width: 64rem) { #ateliers .at-keep .at-keep-bond.branch { column-span: all; } }
+/* The creations: a thread leads to them; smaller pictures, all the same size, titles on one line */
+#ateliers .at-kinds > .thread-rule { grid-column: 1 / -1; margin-block: var(--space-4) 0; }
+#ateliers .at-bench { margin-top: var(--space-5); }
+#ateliers .at-work { flex-basis: min(78cqi, 19rem); margin-top: 0; }
+#ateliers .at-work .at-photo { width: 13.5rem; max-width: 100%; aspect-ratio: 4 / 5; }
+#ateliers .at-meta, #ateliers .at-meta div { grid-template-columns: 1fr; } #ateliers .at-meta { row-gap: .6rem; } #ateliers .at-meta dt, #ateliers .at-meta dd { font-size: 1rem !important; line-height: 1.45 !important; }
