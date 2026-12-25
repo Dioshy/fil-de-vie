@@ -1,11 +1,12 @@
-/* The heart under "L'objet reste petit": its line branches off the thread that runs down the page.
+/* The sentences underlined by the thread (.branch): "L'objet reste petit" ends in a heart,
+   "Le lien continue, autrement" in a knot. Each line branches off the thread that runs down the page.
    The branch point is read from the real thread, so it stays joined at every width and in every language.
    The line then draws itself once, when the thread has come down to it. Without script the heart is simply there. */
 (() => {
-  const box = document.querySelector(".sw-last");
-  const heart = box && box.querySelector("path");
   const thread = document.querySelector(".page-thread .thread-line");
-  if (!heart || !thread) return;
+  if (!thread) return;
+  document.querySelectorAll(".branch").forEach((box) => {
+  const heart = box.querySelector("path");
   const svg = heart.ownerSVGElement;
   const REST = heart.getAttribute("d").replace(/^M2 47/, "");
   const WIDTH = 460; // the heart's own drawing width (its viewBox)
@@ -56,4 +57,5 @@
     io.disconnect();
   }, { rootMargin: "0px 0px -42% 0px" });
   io.observe(svg);
+  });
 })();
