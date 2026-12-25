@@ -188,7 +188,7 @@
   max-width: 52ch;
   margin-top: var(--space-4);
   font-family: var(--font-body);
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--t-body);
   line-height: var(--lh-body);
   text-wrap: pretty;
@@ -215,7 +215,7 @@
 
 @media (min-width: 64rem) {
   #hero {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-columns: var(--grid);
     column-gap: var(--cols-gap);
     grid-template-rows: auto minmax(10vh, 16vh) auto auto auto clamp(6rem, 14vh, 10rem) auto;
   }

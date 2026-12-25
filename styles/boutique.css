@@ -100,7 +100,7 @@
 #boutique .bq-item a:hover .bq-name,
 #boutique .bq-item a:focus-visible .bq-name { text-decoration-color: var(--line); }
 #boutique .bq-meta { font-size: var(--t-small); color: var(--muted); }
-#boutique .bq-price { font-weight: 300; color: var(--ink); font-variant-numeric: tabular-nums; }
+#boutique .bq-price { font-weight: 400; color: var(--ink); font-variant-numeric: tabular-nums; }
 #boutique .bq-hand {
   margin-top: var(--space-3);
   font-family: var(--font-display); font-style: italic; font-size: var(--step-1); color: var(--muted);

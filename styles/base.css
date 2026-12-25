@@ -34,8 +34,12 @@
   --t-item: var(--step-2);    --lh-item: 1.15;  --lh-quote: 1.22;
   --t-minor: var(--step-1);   --lh-minor: 1.2;
   --t-body: 1.125rem;         --lh-body: 1.65;
-  --t-card: 1.0625rem;        --lh-card: 1.6;
+  --t-card: 1.125rem;        --lh-card: 1.65;
   --t-small: max(.875rem, var(--step--1)); --lh-small: 1.55;
+
+  /* From 64rem: an empty sliver, the thread's narrow column, then ten wide columns for the content (3 to 12) */
+  --rail: 3.25rem;
+  --grid: 0 var(--rail) repeat(10, minmax(0, 1fr));
 
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -142,7 +146,7 @@ button { font: inherit; color: inherit; }
   pointer-events: none;
 }
 @media (min-width: 64rem) {
-  .rail-probe { left: calc(var(--gutter) + 1.5 * (100% - 2 * var(--gutter) - 11 * var(--cols-gap)) / 12 + var(--cols-gap)); }
+  .rail-probe { left: calc(var(--gutter) + var(--cols-gap) + var(--rail) / 2); }
 }
 
 .page-thread {
@@ -263,7 +267,7 @@ html.js [data-fade-after].is-waiting { opacity: 0; }
 .sec-title em { display: block; font-style: italic; color: var(--muted); }
 .sec-intro {
   margin-top: var(--space-4);
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--t-body);
   line-height: var(--lh-body);
   max-width: 52ch;
@@ -284,13 +288,13 @@ html.js [data-fade-after].is-waiting { opacity: 0; }
 
 @media (min-width: 64rem) {
   .sec {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-columns: var(--grid);
     column-gap: var(--cols-gap);
   }
   .sec > * { grid-column: 3 / 9; }
   .sec > .knot { grid-column: 2; }
   .sec > .sec-head { grid-column: 3 / 10; }
-  .rail-thread { left: calc(var(--gutter) + var(--col) + var(--cols-gap)); width: var(--col); }
+  .rail-thread { left: calc(var(--gutter) + var(--cols-gap)); width: var(--rail); }
 }
 
 .visually-hidden {

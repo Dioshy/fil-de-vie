@@ -15,22 +15,23 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&amp;family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;display=swap">
-<link rel="stylesheet" href="styles/base.css?v=20261225v5">
-<link rel="stylesheet" href="styles/thread.css?v=20261225v5">
-<link rel="stylesheet" href="styles/chrome.css?v=20261225v5">
-<link rel="stylesheet" href="styles/hero.css?v=20261225v5">
-<link rel="stylesheet" href="styles/nathalie.css?v=20261225v5">
-<link rel="stylesheet" href="styles/piliers.css?v=20261225v5">
-<link rel="stylesheet" href="styles/accompagnement.css?v=20261225v5">
-<link rel="stylesheet" href="styles/souhaits.css?v=20261225v5">
-<link rel="stylesheet" href="styles/ateliers.css?v=20261225v5">
-<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225v5">
-<link rel="stylesheet" href="styles/rituels.css?v=20261225v5">
-<link rel="stylesheet" href="styles/catalogue.css?v=20261225v5">
-<link rel="stylesheet" href="styles/boutique.css?v=20261225v5">
-<link rel="stylesheet" href="styles/contact.css?v=20261225v5">
-<link rel="stylesheet" href="styles/footer.css?v=20261225v5">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&amp;family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500&amp;display=swap">
+<link rel="stylesheet" href="styles/base.css?v=20261225v6">
+<link rel="stylesheet" href="styles/thread.css?v=20261225v6">
+<link rel="stylesheet" href="styles/chrome.css?v=20261225v6">
+<link rel="stylesheet" href="styles/hero.css?v=20261225v6">
+<link rel="stylesheet" href="styles/nathalie.css?v=20261225v6">
+<link rel="stylesheet" href="styles/piliers.css?v=20261225v6">
+<link rel="stylesheet" href="styles/accompagnement.css?v=20261225v6">
+<link rel="stylesheet" href="styles/souhaits.css?v=20261225v6">
+<link rel="stylesheet" href="styles/ateliers.css?v=20261225v6">
+<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225v6">
+<link rel="stylesheet" href="styles/rituels.css?v=20261225v6">
+<link rel="stylesheet" href="styles/catalogue.css?v=20261225v6">
+<link rel="stylesheet" href="styles/boutique.css?v=20261225v6">
+<link rel="stylesheet" href="styles/contact.css?v=20261225v6">
+<link rel="stylesheet" href="styles/footer.css?v=20261225v6">
+<link rel="stylesheet" href="styles/type.css?v=20261225v6">
 </head>
 <body>
 <header class="site-bar" data-site-bar>
@@ -99,10 +100,10 @@
   <div class="hero-foot" data-fade>
     <p data-i18n="hero.heroPlace" class="hero-place">Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs</p>
     <div class="hero-actions">
-      <a data-i18n="hero.heroBtn" class="hero-btn" href="#reserver">Réserver une séance découverte</a>
-      <a data-i18n="hero.heroNext" class="hero-next" href="#accompagnement">Découvrir l'accompagnement</a>
-      <a data-i18n="hero.heroAteliers" class="hero-next" href="#ateliers">Découvrir les ateliers</a>
-      <a data-i18n="hero.heroBoutique" class="hero-next" href="#boutique">Découvrir la boutique des petits fils de mémoire</a>
+      <a data-i18n="hero.heroNext" class="go" href="#accompagnement">Découvrir l'accompagnement</a>
+      <a data-i18n="hero.heroAteliers" class="go" href="#ateliers">Découvrir les ateliers</a>
+      <a data-i18n="hero.heroBtn" class="go" href="#reserver">Réserver une séance découverte</a>
+      <a data-i18n="hero.heroBoutique" class="go" href="#boutique">Découvrir la boutique des petits fils de mémoire</a>
     </div>
   </div>
 </section>
@@ -220,7 +221,7 @@
       <div><dt data-i18n="accompagnement.accFirstMetaDt.tarif">Tarif</dt><dd data-i18n="accompagnement.firstTarif">60 €</dd></div>
       <div><dt data-i18n="accompagnement.accFirstMetaDt.ou">Où</dt><dd data-i18n="accompagnement.firstOu">À Bruxelles, chez moi ou chez vous</dd></div>
     </dl>
-    <a data-i18n="accompagnement.firstBtn" class="acc-first-btn" href="#reserver">Prendre contact pour une séance découverte</a>
+    <a data-i18n="accompagnement.firstBtn" class="go" href="#reserver">Prendre contact pour une séance découverte</a>
   </div>
 
   <div class="acc-more" id="accompagnements" data-fade>
@@ -243,9 +244,9 @@
       </svg>
       <div class="acc-body" data-fade>
         <h4 data-i18n="accompagnement.w1" class="acc-when">Les premières semaines : (dé)-poser</h4>
-        <p data-i18n="accompagnement.s1a">On se rencontre, chez moi, chez vous ou ailleurs. Vous me parlez de lui, d'elle, de ce qui manque à table le soir, de ce qu'il ou elle disait vouloir faire « un jour ». Il n'y a rien à décider. Il n'y a pas à être fort. Simplement exprimer ce qui pèse, laisser la place aux souvenirs, à ce qui émerge, à vos besoins, sans conseils qu'on n'a pas demandés, ni chercher à aller mieux tout de suite.</p>
+        <div class="acc-two"><div><p data-i18n="accompagnement.s1a">On se rencontre, chez moi, chez vous ou ailleurs. Vous me parlez de lui, d'elle, de ce qui manque à table le soir, de ce qu'il ou elle disait vouloir faire « un jour ». Il n'y a rien à décider. Il n'y a pas à être fort. Simplement exprimer ce qui pèse, laisser la place aux souvenirs, à ce qui émerge, à vos besoins, sans conseils qu'on n'a pas demandés, ni chercher à aller mieux tout de suite.</p>
         <p data-i18n="accompagnement.s1b">Ensemble, nous identifions ce dont vous avez besoin, et nous construisons la suite.</p>
-        <p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
+        </div><div class="acc-egs"><p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
         <ul class="acc-ideas">
       <li data-i18n="accompagnement.s1i1">ancrer un souvenir</li>
       <li data-i18n="accompagnement.s1i2">trouver une phrase ressource à emporter chez soi</li>
@@ -253,7 +254,7 @@
       <li data-i18n="accompagnement.s1i4">écrire une lettre, à envoyer ou non, pour dire ce qui n'a pas été dit</li>
       <li data-i18n="accompagnement.s1i5">créer et ouvrir un petit carnet de deuil, où dessiner ou déposer les mots quand ils viennent</li>
       <li data-i18n="accompagnement.s1i6">dessiner, sans objectif esthétique</li>
-        </ul>
+        </ul></div></div>
       </div>
     </li>
     <li class="acc-step">
@@ -262,15 +263,15 @@
       </svg>
       <div class="acc-body" data-fade>
         <h4 data-i18n="accompagnement.w2" class="acc-when">Les premiers mois : (re-)trouver des repères</h4>
-        <p data-i18n="accompagnement.s2a">On se voit à votre rythme, une ou deux fois par mois, ou plus espacé, si vous préférez. L'accompagnement prend la forme qui vous convient : trouver des mots pour ce qui n'en a pas encore, retrouver quelques repères, tenir les jours où tout pèse plus lourd que prévu. Avec des ressources que nous trouvons, activons ou créons ensemble.</p>
-        <p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
+        <div class="acc-two"><div><p data-i18n="accompagnement.s2a">On se voit à votre rythme, une ou deux fois par mois, ou plus espacé, si vous préférez. L'accompagnement prend la forme qui vous convient : trouver des mots pour ce qui n'en a pas encore, retrouver quelques repères, tenir les jours où tout pèse plus lourd que prévu. Avec des ressources que nous trouvons, activons ou créons ensemble.</p>
+        </div><div class="acc-egs"><p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
         <ul class="acc-ideas">
       <li data-i18n="accompagnement.s2i1">un petit rituel du soir ou du matin, tout simple</li>
       <li data-i18n="accompagnement.s2i2">une boîte ou un coin mémoire, à personnaliser, pour garder les objets qui comptent</li>
       <li data-i18n="accompagnement.s2i3">un rituel de jardinage : planter une graine souvenir</li>
       <li data-i18n="accompagnement.s2i4">confectionner un tableau pêle-mêle ou un album souvenir</li>
       <li data-i18n="accompagnement.s2i5">se donner des repères sur le deuil, sans parcours type à suivre</li>
-        </ul>
+        </ul></div></div>
       </div>
     </li>
     <li class="acc-step">
@@ -279,8 +280,8 @@
       </svg>
       <div class="acc-body" data-fade>
         <h4 data-i18n="accompagnement.w3" class="acc-when">Les mois qui suivent : donner forme</h4>
-        <p data-i18n="accompagnement.s3a">On choisit ensemble comment vous souhaitez transformer votre peine, quelle forme vous voulez lui donner : un objet à fabriquer, un souhait à réaliser… Puis on travaille côte à côte, à deux, ou en petit groupe : le papier, le fil, le verre, la terre… Les mains occupées, on dépose, on crée, on transforme.</p>
-        <p data-i18n="accompagnement.s3eg" class="acc-eg">Quelques exemples :</p>
+        <div class="acc-two"><div><p data-i18n="accompagnement.s3a">On choisit ensemble comment vous souhaitez transformer votre peine, quelle forme vous voulez lui donner : un objet à fabriquer, un souhait à réaliser… Puis on travaille côte à côte, à deux, ou en petit groupe : le papier, le fil, le verre, la terre… Les mains occupées, on dépose, on crée, on transforme.</p>
+        </div><div class="acc-egs"><p data-i18n="accompagnement.s3eg" class="acc-eg">Quelques exemples :</p>
         <ul class="acc-ideas">
       <li data-i18n="accompagnement.s3i1">un carnet de deuil ou de souvenirs en reliure japonaise</li>
       <li data-i18n="accompagnement.s3i2">un petit vitrail à suspendre</li>
@@ -288,7 +289,7 @@
       <li data-i18n="accompagnement.s3i4">un album de souvenirs</li>
       <li data-i18n="accompagnement.s3i5">un autel hommage, à personnaliser</li>
       <li data-i18n="accompagnement.s3i6">la réalisation d'un souhait, d'un projet symbolique en lien avec la personne</li>
-        </ul>
+        </ul></div></div>
         <figure class="acc-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:accompagnement.photoLabel" aria-label="Deux paires de mains qui tressent ensemble les mêmes brins.">
           <img src="assets/photos/mains.jpg" alt="" loading="lazy" decoding="async">
           <figcaption data-i18n="accompagnement.photoCaption">Deux paires de mains, le même établi.</figcaption>
@@ -805,13 +806,13 @@
     <li><a data-i18n="nav.book" class="cb-write" href="#reserver">Prendre contact</a></li>
   </ul>
 </aside>
-<script src="scripts/i18n.js?v=20261225v5"></script>
-<script src="scripts/site.js?v=20261225v5"></script>
-<script src="scripts/thread.js?v=20261225v5"></script>
-<script src="scripts/ateliers.js?v=20261225v5"></script>
-<script src="scripts/shop.js?v=20261225v5"></script>
-<script src="scripts/contact-ritual.js?v=20261225v5"></script>
-<script src="scripts/contact.js?v=20261225v5"></script>
-<script src="scripts/footer.js?v=20261225v5"></script>
+<script src="scripts/i18n.js?v=20261225v6"></script>
+<script src="scripts/site.js?v=20261225v6"></script>
+<script src="scripts/thread.js?v=20261225v6"></script>
+<script src="scripts/ateliers.js?v=20261225v6"></script>
+<script src="scripts/shop.js?v=20261225v6"></script>
+<script src="scripts/contact-ritual.js?v=20261225v6"></script>
+<script src="scripts/contact.js?v=20261225v6"></script>
+<script src="scripts/footer.js?v=20261225v6"></script>
 </body>
 </html>
