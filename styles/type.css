@@ -271,3 +271,14 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   #boutique > .cat-build, .shop-cat > .cat-build { grid-column: 3 / -1; }
   .cat-knot { left: calc(-1 * (var(--cols-gap) + var(--rail) / 2)); }
 }
+/* The workshops all fit in the page: three to a row, the rest below; pictures, titles, words and boxes
+   each on the same line across a row */
+#ateliers .at-bench { margin-right: 0; }
+#ateliers .at-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--space-4); align-items: stretch; padding: 0; overflow: visible; }
+#ateliers .at-work { margin: 0; min-width: 0; }
+@media (min-width: 40rem) {
+  #ateliers .at-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0; }
+  #ateliers .at-work { display: grid; grid-row: span 4; grid-template-rows: subgrid; align-items: start; margin-bottom: var(--space-6); }
+  #ateliers .at-work--open > .at-open { grid-row: 1 / -1; }
+}
+@media (min-width: 64rem) { #ateliers .at-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
