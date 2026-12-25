@@ -261,27 +261,27 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   #rituels .rit-mosaic > .ex { grid-column: 2 / -1; grid-row: 1; }
   #rituels .rit-mosaic > :is(.rit-note, .rit-figure:not(.rit-heart)) { grid-row: 3; margin-top: var(--space-4); }
 }
-/* The shop by material: each material on its own row, tied to the thread by a small knot */
+/* The shop: first the pieces that have a picture, all the same size; then what is coming, a line per
+   material, each tied to the thread by a small knot */
 .cat-build { width: fit-content; max-width: 100%; margin-top: var(--space-4); padding: var(--space-2) var(--space-3); background: color-mix(in srgb, var(--surface) 80%, var(--bg)); font: 400 1rem/1.45 var(--font-body); color: var(--ink); }
-.cat { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
-.cat-g { position: relative; }
-.cat-knot { position: absolute; top: .1em; left: calc(-1 * (var(--space-2) + .875rem)); width: 1.75rem; height: 1.75rem; margin-left: -.875rem; overflow: visible; }
+#boutique .cat, .shop-page .cat { display: block; }
+.cat-t { margin: 0 0 var(--space-3); font: 400 var(--t-sub)/var(--lh-sub) var(--font-display); color: var(--accent); }
+.cat-made { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3) var(--space-2); margin: 0 0 var(--space-5); padding: 0; list-style: none; }
+.cat-made img { display: block; width: 100%; max-width: 8.5rem; aspect-ratio: 1; object-fit: cover; }
+.cat-made span { display: block; max-width: 11rem; margin-top: .5rem; font: 400 1rem/1.4 var(--font-body); color: var(--ink); }
+.cat .cat-g { position: relative; display: grid; gap: .2rem var(--space-3); align-items: baseline; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.cat .cat-g :is(h3, h4) { margin: 0; padding: 0; border: 0; font: 400 var(--t-item)/var(--lh-item) var(--font-display); color: var(--accent); }
+.cat .cat-g ul { margin: 0; padding: 0; columns: auto; list-style: none; }
+.cat .cat-g li { display: inline; padding: 0; border: 0; line-height: var(--lh-body); }
+.cat .cat-g li:not(:last-child)::after { content: "\2002·\2002"; color: var(--accent); font-weight: 700; }
+.cat-knot { position: absolute; top: .75rem; left: calc(-1 * (var(--space-2) + .875rem)); width: 1.75rem; height: 1.75rem; margin-left: -.875rem; overflow: visible; }
 .cat-knot path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; }
+@media (min-width: 40rem) { .cat-made { grid-template-columns: repeat(4, minmax(0, 1fr)); } .cat .cat-g { grid-template-columns: 12rem minmax(0, 1fr); } }
 @media (min-width: 64rem) {
-  #boutique > .cat-build, .shop-cat > .cat-build { grid-column: 3 / -1; }
+  #boutique > .cat-build { grid-column: 3 / -1; }
   .cat-knot { left: calc(-1 * (var(--cols-gap) + var(--rail) / 2)); }
 }
-/* The workshops all fit in the page: three to a row, the rest below; pictures, titles, words and boxes
-   each on the same line across a row */
-#ateliers .at-bench { margin-right: 0; }
-#ateliers .at-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5) var(--space-4); align-items: stretch; padding: 0; overflow: visible; }
-#ateliers .at-work { margin: 0; min-width: 0; }
-@media (min-width: 40rem) {
-  #ateliers .at-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 0; }
-  #ateliers .at-work { display: grid; grid-row: span 4; grid-template-rows: subgrid; align-items: start; margin-bottom: var(--space-6); }
-  #ateliers .at-work--open > .at-open { grid-row: 1 / -1; }
-}
-@media (min-width: 64rem) { #ateliers .at-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 80rem) { .cat-made { grid-template-columns: repeat(8, minmax(0, 1fr)); } .cat-made span { font-size: .9375rem; } }
 /* The opening: the name, three short lines, one sentence, three ways in, and the hands */
 #hero .hero-lede span { display: block; }
 #hero .hero-letter { margin-top: var(--space-4); max-width: 34rem; }
