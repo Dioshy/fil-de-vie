@@ -172,17 +172,23 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   max-width: none; padding: var(--space-3);
   background: color-mix(in srgb, var(--surface) 80%, var(--bg));
 }
-#accompagnement #souhaits .sw-wish:nth-child(2) { background: color-mix(in srgb, var(--accent-2) 11%, var(--bg)); }
-#accompagnement #souhaits .sw-wish:nth-child(3), #accompagnement #souhaits .sw-further { background: color-mix(in srgb, #e0a35f 15%, var(--bg)); }
+#accompagnement #souhaits .sw-list .sw-wish:nth-child(2) { background: color-mix(in srgb, var(--accent-2) 11%, var(--bg)); }
+#accompagnement #souhaits .sw-list .sw-wish:nth-child(3) { background: color-mix(in srgb, #e0a35f 15%, var(--bg)); }
 #accompagnement #souhaits .sw-wish > *, #accompagnement #souhaits .sw-tale p { margin: 0; }
 #souhaits .sw-photo { width: 6.5rem; aspect-ratio: 1; flex: none; }
 #souhaits .sw-ideas li { position: relative; padding: .22rem 0 .22rem 1.5rem; font: 400 1rem/1.5 var(--font-body); }
 #souhaits .sw-ideas li::before { content: ""; position: absolute; left: 0; top: .67rem; width: .8rem; height: .6rem; background: var(--mark) center / contain no-repeat; }
-#accompagnement #souhaits .sw-tale { display: grid; gap: .75rem; }
 @media (max-width: 63.99rem) { #souhaits .sw-list { grid-auto-rows: auto; } }
-@media (min-width: 40rem) {
-  #accompagnement #souhaits .sw-further { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); align-items: start; }
-  #souhaits .sw-further .sw-said { grid-column: 1 / -1; }
-}
 @media (min-width: 64rem) { #souhaits .sw-list:first-child { column-gap: var(--space-3); } }
 @media (min-width: 64rem) { #souhaits .sw-list .sw-said { min-height: calc(2em * var(--lh-body)); } }
+/* The journey wish: only the wish and its picture are in the box; the rest is told outside it, a little to the right */
+#accompagnement #souhaits .sw-further.sw-wish { flex-direction: row; align-items: center; gap: var(--space-3); width: fit-content; max-width: 100%; padding-right: var(--space-5); background: color-mix(in srgb, var(--accent) 8%, var(--bg)); }
+#accompagnement #souhaits .sw-further p { margin: 0; }
+#accompagnement #souhaits .sw-further .sw-said + p { margin-top: .4rem; }
+#accompagnement #souhaits .sw-tale { margin-top: var(--space-4); padding-left: var(--space-5); }
+#accompagnement #souhaits .sw-tale .sw-last { margin-top: var(--space-4); font-weight: 700; }
+@media (max-width: 39.99rem) {
+  #accompagnement #souhaits .sw-further { padding: var(--space-2); gap: var(--space-2); }
+  #souhaits .sw-further .sw-photo { width: 5rem; }
+  #accompagnement #souhaits .sw-tale { padding-left: var(--space-2); }
+}
