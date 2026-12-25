@@ -117,11 +117,8 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-quote { margin-top: 1.1em; font-family: var(--font-body); font-style: normal; font-weight: 400; font-size: var(--t-body); line-height: var(--lh-body); letter-spacing: 0; }
 #nathalie .nat-quote .nat-quote-lead { margin-bottom: 0; }
 /* ---- Quotes ---- the text's own font, size and colour, in italic. Everywhere, never the title font. */
-#piliers .pil-manifeste, #piliers .pil-manifeste p,
-#accompagnement #souhaits .sw-said,
 #ateliers .at-keep .at-keep-bond,
 #footer .ft-close p,
-.cat-band .cat-band-q,
 #contact .ct-thanks-text, #contact .ct-status[data-tone="ok"] {
   font-family: var(--font-body);
   font-style: italic;
@@ -131,8 +128,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   letter-spacing: 0;
   color: var(--ink);
 }
-#piliers .pil-manifeste, #piliers .pil-text + .pil-manifeste { margin-top: 1.1em; }
-#piliers .pil-manifeste + .pil-text { margin-top: var(--space-4); }
 #ateliers .at-keep .at-keep-bond { margin-top: 0; }
 #contact .ct-thanks-text { max-width: 44ch; }
 /* Names in the shop are titles: upright, like the others */
@@ -328,3 +323,32 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   mask-composite: intersect;
 }
 @media (min-width: 40rem) { #nathalie .nat-me { float: right; width: min(42%, 21rem); margin: -.5rem 0 var(--space-3) var(--space-4); } }
+/* Quotes: one handwriting everywhere, a softer brown, to the right, edged by a curve of the thread;
+   the text runs along it. The wishes keep their boxes and take the same hand */
+@font-face { font-family: "La Belle Aurore"; src: url("../assets/fonts/la-belle-aurore.woff2") format("woff2"); font-display: swap; }
+:root { --say: #85503f; --font-hand: "La Belle Aurore", "Segoe Script", cursive; }
+.says { display: flex; flex-direction: column; grid-column: 2; margin-top: var(--space-5); }
+.says > p { margin: 0 0 1.1em; font: 400 var(--t-body)/var(--lh-body) var(--font-body); color: var(--ink); max-width: none !important; }
+.say { position: relative; margin: 0 0 var(--space-3) var(--space-1); padding: .5rem 0 .5rem 1.9rem; }
+.say svg { position: absolute; left: 0; top: 0; width: 1.4rem; height: 100%; overflow: visible; }
+.say path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; }
+.say p, #accompagnement #souhaits .sw-said { font: 400 1.4rem/1.5 var(--font-hand) !important; letter-spacing: 0; color: var(--say) !important; max-width: none; text-wrap: pretty !important; }
+#accompagnement #souhaits .sw-said { font-size: 1.3rem !important; line-height: 1.4 !important; }
+.say-knot { display: block; width: 5.5rem; margin: var(--space-3) auto; overflow: visible; }
+.say-knot path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 39.99rem) { .says > :is(.say, .say-two) { order: 3; margin-bottom: 0; } }
+@media (min-width: 40rem) {
+  .says, .shop-page .cat-band { display: flow-root; }
+  .say, .say-two { float: right; width: min(27rem, 46%); }
+  .say {
+    margin: -.3rem 0 var(--space-2); padding: .9rem 0 .9rem 4rem;
+    shape-outside: polygon(1.7rem 0, .5rem 25%, .2rem 50%, .5rem 75%, 1.7rem 100%, 100% 100%, 100% 0); shape-margin: .5rem;
+  }
+  .say svg { left: 1.5rem; width: 1.6rem; }
+  .say p { font-size: 1.5rem !important; }
+  .say-two .say { float: none; width: auto; margin: 0; padding-block: .7rem; }
+  .say-two { margin-top: -.3rem; }
+  .say-knot { margin: var(--space-3) auto var(--space-3) calc(50% - .75rem); }
+}
+@media (min-width: 64rem) { .says { grid-column: 3 / -1; } }
+#piliers .says { margin-top: var(--space-6); }
