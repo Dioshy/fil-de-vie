@@ -215,3 +215,4 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #souhaits .sw-last path.draws { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); }
 #souhaits .sw-last path.draws.is-drawn { stroke-dashoffset: 0; transition: stroke-dashoffset 2200ms var(--ease-in-out); }
 #accompagnement .acc-step:nth-child(n) .acc-body { padding-left: 0; }
+#ateliers .at-kind p + p:not(.at-kind-sub) { margin-top: 1em; } #ateliers .at-kind .at-kind-sub + p { margin-top: 0; }
