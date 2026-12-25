@@ -105,7 +105,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   body.shop-page .site-bar { gap: .5rem; padding-inline: 1.5rem; }
   body.shop-page .site-nav { gap: 0 .55rem; }
   body.shop-page .site-nav a { font-size: .78rem; }
-  body.shop-page .site-nav a.site-nav-cta { padding: 0 .55rem; }
   body.shop-page .shop-cart-link { padding: 0 .25rem; font-size: .8125rem; }
   body.shop-page .lang-switch a { min-width: 1.6rem; padding: 0; }
   body.shop-page .logo-word { font-size: 1.4rem; }
