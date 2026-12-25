@@ -4,11 +4,11 @@
 <!-- Built in Dioshy's workshop. It rewrites the head and the order of the sections; edit inside a section's block, in styles/ and in scripts/ as you like. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.home.title">Fil de vie · Nathalie, accompagnement du deuil et ateliers de création</title>
-<meta name="description" content="Nathalie accompagne celles et ceux qui viennent de perdre un proche, et fabrique avec eux une petite pièce qui exauce son dernier souhait : verre et cuivre, sculpture, album, dessin. Plutôt qu'une urne de plus sur un meuble." data-i18n-attr="content:meta.home.description">
+<title data-i18n="meta.home.title">Fil de vie · Accompagnement du deuil, ateliers créatifs et rituels à Bruxelles</title>
+<meta name="description" content="Un espace pour déposer sa peine autrement, honorer ce qui a compté, et laisser ses mains parler quand le cœur déborde. Accompagnement du deuil et des transitions de vie, ateliers et rituels à Bruxelles." data-i18n-attr="content:meta.home.description">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fil de vie" data-i18n-attr="content:meta.home.ogTitle">
-<meta property="og:description" content="Après une perte, Nathalie marche à vos côtés et fabrique avec vous une petite pièce qui garde la personne près de vous." data-i18n-attr="content:meta.home.ogDescription">
+<meta property="og:description" content="Honorer hier. Accueillir aujourd&#x27;hui. Créer demain." data-i18n-attr="content:meta.home.ogDescription">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#f1eee8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -16,20 +16,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&amp;family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;display=swap">
-<link rel="stylesheet" href="styles/base.css?v=20261225f">
-<link rel="stylesheet" href="styles/thread.css?v=20261225f">
-<link rel="stylesheet" href="styles/chrome.css?v=20261225f">
-<link rel="stylesheet" href="styles/hero.css?v=20261225f">
-<link rel="stylesheet" href="styles/nathalie.css?v=20261225f">
-<link rel="stylesheet" href="styles/piliers.css?v=20261225f">
-<link rel="stylesheet" href="styles/accompagnement.css?v=20261225f">
-<link rel="stylesheet" href="styles/souhaits.css?v=20261225f">
-<link rel="stylesheet" href="styles/ateliers.css?v=20261225f">
-<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225f">
-<link rel="stylesheet" href="styles/rituels.css?v=20261225f">
-<link rel="stylesheet" href="styles/boutique.css?v=20261225f">
-<link rel="stylesheet" href="styles/contact.css?v=20261225f">
-<link rel="stylesheet" href="styles/footer.css?v=20261225f">
+<link rel="stylesheet" href="styles/base.css?v=20261225v5">
+<link rel="stylesheet" href="styles/thread.css?v=20261225v5">
+<link rel="stylesheet" href="styles/chrome.css?v=20261225v5">
+<link rel="stylesheet" href="styles/hero.css?v=20261225v5">
+<link rel="stylesheet" href="styles/nathalie.css?v=20261225v5">
+<link rel="stylesheet" href="styles/piliers.css?v=20261225v5">
+<link rel="stylesheet" href="styles/accompagnement.css?v=20261225v5">
+<link rel="stylesheet" href="styles/souhaits.css?v=20261225v5">
+<link rel="stylesheet" href="styles/ateliers.css?v=20261225v5">
+<link rel="stylesheet" href="styles/ce-qui-reste.css?v=20261225v5">
+<link rel="stylesheet" href="styles/rituels.css?v=20261225v5">
+<link rel="stylesheet" href="styles/catalogue.css?v=20261225v5">
+<link rel="stylesheet" href="styles/boutique.css?v=20261225v5">
+<link rel="stylesheet" href="styles/contact.css?v=20261225v5">
+<link rel="stylesheet" href="styles/footer.css?v=20261225v5">
 </head>
 <body>
 <header class="site-bar" data-site-bar>
@@ -56,8 +57,8 @@
       <li><a data-i18n="nav.support" href="#accompagnement">L'accompagnement</a></li>
       <li><a data-i18n="nav.workshops" href="#ateliers">Les ateliers</a></li>
       <li><a data-i18n="nav.rituals" href="#rituels">Les rituels</a></li>
-      <li><a data-i18n="nav.shop" href="#boutique">La boutique</a></li>
-      <li><a data-i18n="nav.book" class="site-nav-cta" href="#reserver">Réserver</a></li>
+      <li><a data-i18n-html="nav.shopLong" class="site-nav-shop" href="#boutique">La boutique <small translate="no">Petits fils de mémoire</small></a></li>
+      <li><a data-i18n="nav.book" class="site-nav-cta" href="#reserver">Prendre contact</a></li>
     </ul>
   </nav>
 </header>
@@ -85,15 +86,23 @@
   <p data-i18n="hero.heroLede" class="hero-lede" data-fade>Honorer hier. Accueillir aujourd’hui. Créer demain.</p>
 
   <div class="hero-letter" data-fade>
-    <p data-i18n="hero.heroLetterP">Un accompagnement du deuil par l’écoute et la création, à votre rythme.</p>
-    <p data-i18n="hero.heroAside" class="hero-aside">Rien à réparer. Rien à presser.</p>
+    <p data-i18n="hero.heroLetterP">Un espace pour déposer sa peine autrement, honorer ce qui a compté, et laisser ses mains parler quand le cœur déborde.</p>
+    <ul class="hero-services" data-i18n-attr="aria-label:hero.servicesLabel" aria-label="Ce que je propose">
+      <li data-i18n="hero.s1">Accompagnement du deuil et des transitions de vie</li>
+      <li data-i18n="hero.s2">Coaching</li>
+      <li data-i18n="hero.s3">Ateliers créatifs et de partage</li>
+      <li data-i18n="hero.s4">Rituels</li>
+      <li data-i18n="hero.s5">Objets « Petits fils de mémoire »</li>
+    </ul>
   </div>
 
   <div class="hero-foot" data-fade>
-    <p data-i18n="hero.heroPlace" class="hero-place" data-fill>Ateliers à Bruxelles, chez moi ou chez vous</p>
+    <p data-i18n="hero.heroPlace" class="hero-place">Accompagnement et ateliers à Bruxelles, chez moi, chez vous ou ailleurs</p>
     <div class="hero-actions">
       <a data-i18n="hero.heroBtn" class="hero-btn" href="#reserver">Réserver une séance découverte</a>
-      <a data-i18n="hero.heroNext" class="hero-next" href="#piliers">Découvrir l'accompagnement</a>
+      <a data-i18n="hero.heroNext" class="hero-next" href="#accompagnement">Découvrir l'accompagnement</a>
+      <a data-i18n="hero.heroAteliers" class="hero-next" href="#ateliers">Découvrir les ateliers</a>
+      <a data-i18n="hero.heroBoutique" class="hero-next" href="#boutique">Découvrir la boutique des petits fils de mémoire</a>
     </div>
   </div>
 </section>
@@ -114,34 +123,34 @@
   </header>
 
   <div class="nat-text" data-fade>
-    <p data-i18n="nathalie.natTextP1">Je m'appelle Nathalie Sibille. Coach certifiée, formée en linguistique et en psychologie appliquée, j'ai passé plus de trente ans dans les ressources humaines, à accompagner des personnes dans leurs parcours, leurs changements et leurs transitions au sein de l'entreprise.</p>
-    <p data-i18n="nathalie.natTextP2">J'ai également accompagné des jeunes dans le choix de leur voie d'études, des femmes en quête d'un meilleur équilibre de vie, et aussi, sans même m'en rendre compte, ma maman, mon pilier de vie, dans un terrible combat contre la maladie. Elle ne l'a pas gagné, malheureusement, et son décès m'a laissée désemparée, plus vide qu'une coquille. Est venu ensuite le tour de mon papa, qui n'attendait que de la rejoindre, et dont le souhait a été exaucé il y a quelques années.</p>
+    <p data-i18n="nathalie.p1">Je m'appelle Nathalie. Coach certifiée, formée en linguistique et en psychologie appliquée, j'ai passé plus de trente ans dans les ressources humaines à accompagner des personnes au fil de leur parcours : leurs changements, leurs virages, et ces transitions où l'on ne sait plus très bien qui l'on est.</p>
+    <p data-i18n="nathalie.p2">J'ai marché aux côtés de jeunes cherchant leur voie d'études, de femmes en quête de souffle et d'un meilleur équilibre. Et puis, sans le voir venir, et sans même m'en rendre compte, aux côtés de ma maman, mon pilier, dans un combat terrible contre la maladie. Elle ne l'a pas gagné, malheureusement, et son départ m'a laissée désemparée, plus vide qu'une coquille, avec un sentiment cruel d'injustice. Mon papa a « tenu » 5 ans sans elle ; il n'attendait qu'une chose : la rejoindre. Son « souhait » a été exaucé il y a quelques années…</p>
+    <p data-i18n="nathalie.p3">Mon parcours ne se résume pas à ces pertes, certes, mais elles l'ont creusé en profondeur, comme une eau qui, en s'écoulant, finit par sculpter la pierre. Elles m'ont appris à trier : ce qui compte vraiment du reste, du bruit. Elles m'ont ramenée au présent, ouverte au voyage, à la méditation, au yoga, à de nouveaux projets, et à l'envie de vivre plus pleinement, plus vrai.</p>
   </div>
 
   <div class="nat-why" data-fade>
-    <h3 data-i18n-html="nathalie.natWhyTitle" class="nat-hands-title">Pourquoi <span translate="no">Fil de vie</span></h3>
-    <p data-i18n="nathalie.natWhyP1">Perdre un être cher, faire le deuil d'une séparation ou de ce qui n'est plus est l'une des épreuves les plus difficiles qui soient. Elle bouleverse notre équilibre, notre identité et notre rapport au monde. Après les papiers, les meubles à vider et l'urne qu'on vous tend au funérarium, elle laisse un énorme vide et une immense solitude. Que rien ou presque ne pouvait combler.</p>
-    <p data-i18n-html="nathalie.natWhyP2">C'est de là qu'est né <span translate="no">Fil de vie</span>. J'ai voulu créer un espace où l'on n'a pas à faire ce chemin seul(e), à oublier ou à tenter de tourner la page. Je propose un espace pour déposer sa peine, accueillir ses émotions et trouver des façons personnelles et créatives de les transformer en quelque chose de porteur de sens, qui honore les liens et la mémoire de ce qui n'est plus, et le garde près de soi.</p>
+    <h3 data-i18n-html="nathalie.whyTitle" class="nat-hands-title"><span translate="no">Fil de vie</span></h3>
+    <p data-i18n="nathalie.why1">Perdre un être cher, faire le deuil d'une séparation ou de ce qui n'est plus : c'est l'une des épreuves les plus dures qui soient. Elle ébranle notre équilibre, notre identité, notre manière d'habiter le monde. Après les papiers, les meubles qu'on vide, l'urne qu'on nous tend au funérarium… il reste un vide immense, et une solitude que presque rien ne saurait combler.</p>
+    <p data-i18n-html="nathalie.why2">C'est de là qu'est venue l'envie de créer <span translate="no">Fil de vie</span>. Pour que personne n'ait à faire ce chemin seul. Un espace où déposer sa peine, accueillir ses émotions, et trouver des façons personnelles et créatives de les transformer en quelque chose qui porte du sens, qui honore les liens, la mémoire de ce qui n'est plus, et qui permet de le chérir.</p>
   </div>
 
-  <figure data-i18n-attr="aria-label:nathalie.natPhotoLabel" class="nat-photo" data-slot="photo" role="img" data-thread="around" data-thread-side="left" data-thread-clear="8" data-thread-min="768" data-thread-tie="overhand" data-thread-knot-size="48" data-thread-knot-size-narrow="40" data-thread-tie-narrow="rail"
-    aria-label="Photo en noir et blanc : deux mains qui se tiennent, une montre au poignet">
+  <figure class="nat-photo" data-slot="photo" role="img" data-thread="around" data-thread-side="left" data-thread-clear="8" data-thread-min="768" data-thread-tie="overhand" data-thread-knot-size="48" data-thread-knot-size-narrow="40" data-thread-tie-narrow="rail" data-i18n-attr="aria-label:nathalie.photoLabel" aria-label="Photo en noir et blanc : deux mains qui se tiennent, une montre au poignet">
     <img src="assets/photos/mains-tenues.jpg" alt="" loading="lazy" decoding="async">
-    <figcaption data-i18n="nathalie.natPhotoFigcaption">Deux mains, un même fil.</figcaption>
+    <figcaption data-i18n="nathalie.photoCaption">Deux mains, un même fil.</figcaption>
   </figure>
 
   <div class="nat-hands" data-fade>
     <ul>
-      <li data-i18n-html="nathalie.natEcoute"><span>L'écoute</span> Au fil de mon parcours professionnel et de mon parcours de vie, fait de changements, de ruptures et de tournants, j'ai appris ce que je pense être l'essentiel&nbsp;: écouter sans juger, croire que les ressources sont déjà là, et laisser chacun avancer à son propre rythme, un pas après l'autre.</li>
-      <li data-i18n-html="nathalie.natMains"><span>Les mains</span> Quand les mots ne suffisent plus, les mains peuvent prendre le relais. Donner vie à un objet est une façon simple, presque magique, de mettre une forme sur ce qui est difficile à dire. Les miennes dessinent, crochètent, assemblent des vitraux, relient des carnets, et décorent la maison de jolis objets.</li>
+      <li data-i18n-html="nathalie.ecoute"><span>Écoute</span> Au fil de ma carrière et de ma vie, faites de changements, de ruptures et de tournants, j'ai appris ce que je crois être l'essentiel : écouter sans juger, croire que les ressources sont déjà là, en chacun de nous, et avancer à son propre rythme, un pas après l'autre.</li>
+      <li data-i18n-html="nathalie.mains"><span>Mains</span> Quand le cœur déborde, que les mots ne suffisent plus, les mains peuvent prendre le relais. Donner vie à un objet, c'est une façon simple, presque magique, de mettre une forme sur ce qui est difficile à dire. Les miennes dessinent, crochètent, assemblent des vitraux, relient des carnets, et habillent la maison de jolies choses.</li>
     </ul>
   </div>
 
+  <p data-i18n-html="nathalie.after" class="nat-after" data-fade>Avec <span translate="no">Fil de vie</span>, je propose de créer un nouvel élan à travers la création, le partage et de petits rituels : transformer sa peine, honorer la mémoire de ce qui a été, et donner une forme à ses souvenirs.</p>
   <blockquote class="nat-quote" data-fade>
-    <p data-i18n-html="nathalie.natQuoteLead" class="nat-quote-lead"><span translate="no">Fil de vie</span> est né de la rencontre de ces deux mondes&nbsp;: l'écoute et la création.</p>
-    <p data-i18n="nathalie.natQuoteP">Non pas pour tourner la page, ni remplacer ce qui a été perdu, mais pour tisser un autre fil et retrouver un chemin vers la vie.</p>
+    <p data-i18n-html="nathalie.quoteLead" class="nat-quote-lead"><span translate="no">Fil de vie</span> est né de la rencontre de ces deux mondes : l'écoute et la création.</p>
+    <p data-i18n="nathalie.quote">Non pas pour tourner la page, ni pour remplacer ce qui a été perdu, mais pour tisser un autre fil, et redessiner, doucement, son chemin, et reprendre le fil de sa vie.</p>
   </blockquote>
-  <p data-i18n-html="nathalie.natAfter" class="nat-after" data-fade>Avec <span translate="no">Fil de vie</span>, je propose de créer un nouvel élan à travers la création, le partage, et de petits rituels, pour transformer sa peine, honorer la mémoire de ce qui a été et donner une jolie forme à ses souvenirs.</p>
 </section>
 <!-- /ws:nathalie -->
 
@@ -157,30 +166,31 @@
   <header class="sec-head" data-fade>
     <p data-i18n="nav.pillars" class="sec-label">Les 3 piliers</p>
     <h2 data-i18n="piliers.secTitle" id="pil-title" class="sec-title">Accueillir, honorer, transformer.</h2>
-    <p data-i18n="piliers.secIntro" class="sec-intro" data-fill>Le deuil ne se résout pas, il se traverse. Fil de vie repose sur trois mouvements, qui ne se suivent pas toujours dans l'ordre&nbsp;: on y revient, on les mêle, on avance à son pas.</p>
+    <p data-i18n="piliers.secIntro" class="sec-intro">Le deuil, d'un être cher ou d'une situation, ne se résout pas, il se traverse. Fil de vie repose sur trois mouvements, qui ne se suivent pas toujours dans l'ordre : on les mêle, on y revient, on avance à son rythme, comme cela nous convient.</p>
   </header>
 
   <ol class="pil-list" data-thread="around" data-thread-side="enclose" data-thread-clear="40">
     <li class="pil" id="accueillir" data-fade>
       <p class="pil-n" aria-hidden="true">01</p>
       <h3 data-i18n="piliers.pilTitle.accueillir" class="pil-title">Accueillir</h3>
-      <p data-i18n="piliers.pilP1" data-fill>Recevoir la peine telle qu'elle est. Lui faire une place, la déposer, sans avoir à aller mieux tout de suite.</p>
+      <p data-i18n="piliers.p1">Donner à sa peine la place dont elle a besoin, mettre des mots sur ses émotions, reconnaître et comprendre ce que l'on traverse, et identifier ses besoins.</p>
     </li>
     <li class="pil" id="honorer" data-fade>
       <p class="pil-n" aria-hidden="true">02</p>
       <h3 data-i18n="piliers.pilTitle.honorer" class="pil-title">Honorer</h3>
-      <p data-i18n="piliers.pilP2" data-fill>Rendre hommage à la personne et à ce qui vous lie. Réaliser un souhait, garder un lien symbolique.</p>
+      <p data-i18n="piliers.p2">Préserver la mémoire, célébrer les souvenirs précieux, réaliser un souhait ou exprimer ce qui n'a pas été dit, et créer de petits rituels pour continuer à faire vivre le lien, autrement.</p>
     </li>
     <li class="pil" id="transformer" data-fade>
       <p class="pil-n" aria-hidden="true">03</p>
       <h3 data-i18n="piliers.pilTitle.transformer" class="pil-title">Transformer</h3>
-      <p data-i18n="piliers.pilP3" data-fill>Faire de ce qu'on ressent quelque chose de porteur de sens&nbsp;: un objet, un geste, un rituel.</p>
+      <p data-i18n="piliers.p3">Quand le cœur déborde, trouver des moyens personnels et créatifs de canaliser ses émotions. Leur donner une forme, et faire de ce que l'on ressent quelque chose de porteur de sens : un objet, un geste, un rituel.</p>
     </li>
   </ol>
 
-  <blockquote class="pil-manifeste" data-fade>
-    <p data-i18n="piliers.pilManifesteP" data-fill>«&nbsp;Ce qui nous relie ne s'arrête pas avec le départ. Il change de forme.&nbsp;»</p>
-  </blockquote>
+  <p data-i18n="piliers.after1" class="pil-text" data-fade>À travers des séances individuelles, des ateliers de partage, des activités créatives et des rituels symboliques, chacun est invité à trouver sa propre manière de traverser sa perte.</p>
+  <blockquote class="pil-manifeste" data-fade><p data-i18n="piliers.quote1">« Il ne s'agit pas d'oublier, de tourner la page ou de remplacer ce qui a été perdu. Il s'agit de lui donner une place différente et de retrouver progressivement un chemin vers la vie. »</p></blockquote>
+  <p data-i18n="piliers.after2" class="pil-text" data-fade>Fil de vie, c'est aussi l'idée que certains liens ne disparaissent jamais vraiment : ils se transforment, se tissent autrement et continuent de nous accompagner.</p>
+  <blockquote class="pil-manifeste" data-fade><p data-i18n="piliers.quote2">« Ce qui nous relie ne s'arrête pas avec la séparation. Il change de forme. »</p></blockquote>
 </section>
 <!-- /ws:piliers -->
 
@@ -195,24 +205,36 @@
 
   <header class="acc-head" data-fade>
     <p data-i18n="nav.support" class="acc-label">L'accompagnement</p>
-    <h2 data-i18n="accompagnement.accTitle" id="accompagnement-title" class="acc-title">On ne traverse pas ça en une seule fois.</h2>
-    <p data-i18n="accompagnement.accIntro" class="acc-intro">Je ne viens pas pour une séance avant de repartir. Je reste, le temps qu'il faut, souvent plusieurs mois. On avance à votre pas, et entre deux rendez-vous, je suis toujours là.</p>
+    <h2 data-i18n="accompagnement.title" id="accompagnement-title" class="acc-title">On ne traverse pas ça seul, ni en une fois.</h2>
+    <p data-i18n="accompagnement.intro1" class="acc-intro">Chaque deuil est singulier, et l'accompagnement l'est aussi. Nous commençons par une séance découverte, puis nous dessinons la suite ensemble : le rythme, la durée et les outils qui vous conviennent. Le trajet qui vous convient.</p>
+    <p data-i18n="accompagnement.intro2" class="acc-intro acc-intro-2">Je reste à vos côtés aussi longtemps que nécessaire. Entre deux rendez-vous, un petit rituel ou une phrase ressource vous accompagne.</p>
   </header>
 
   <!-- The séance découverte: the first door -->
   <div class="acc-first" id="seance-decouverte" data-fade>
-    <p data-i18n="accompagnement.accFirstTag" class="acc-first-tag">Pour commencer</p>
-    <h3 data-i18n="accompagnement.accFirstTitle" class="acc-first-title">La séance découverte</h3>
+    <p data-i18n="accompagnement.firstTag" class="acc-first-tag">Pour commencer</p>
+    <h3 data-i18n="accompagnement.firstTitle" class="acc-first-title">La séance découverte</h3>
+    <p data-i18n="accompagnement.firstP">Une heure pour se rencontrer, pour déposer son émotion, dire sa peine. Je vous explique comment je travaille. On regarde ensemble ce dont vous avez besoin maintenant : alléger sa peine, honorer la personne, comprendre les mécanismes du deuil, trouver des ressources, commencer à transformer… Vous repartez sans engagement, avec quelques pistes concrètes ; si vous le souhaitez, on dessine la suite ensemble.</p>
     <dl class="acc-first-meta">
-      <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="accompagnement.accFirstMetaDd.60Minutes">60 minutes</dd></div>
-      <div><dt data-i18n="accompagnement.accFirstMetaDt.tarif">Tarif</dt><dd data-i18n="accompagnement.accFirstMetaDd.tarifPreciser" data-fill>[tarif à préciser]</dd></div>
-      <div><dt data-i18n="accompagnement.accFirstMetaDt.ou">Où</dt><dd data-i18n="accompagnement.accFirstMetaDd1" data-fill>À Bruxelles, chez moi ou chez vous</dd></div>
+      <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="accompagnement.firstDuree">60 minutes</dd></div>
+      <div><dt data-i18n="accompagnement.accFirstMetaDt.tarif">Tarif</dt><dd data-i18n="accompagnement.firstTarif">60 €</dd></div>
+      <div><dt data-i18n="accompagnement.accFirstMetaDt.ou">Où</dt><dd data-i18n="accompagnement.firstOu">À Bruxelles, chez moi ou chez vous</dd></div>
     </dl>
-    <p data-i18n="accompagnement.accFirstP" data-fill>Une heure pour se rencontrer. Vous me racontez ce qui vous amène, à votre rythme, et je vous explique comment je travaille. On regarde ensemble ce dont vous avez besoin maintenant&nbsp;: déposer ce qui pèse, honorer la personne, ou commencer à transformer. À la fin, vous repartez sans engagement&nbsp;; si vous le souhaitez, on dessine la suite.</p>
-    <a data-i18n="accompagnement.accFirstBtn" class="acc-first-btn" href="#reserver">Réserver la séance découverte</a>
+    <a data-i18n="accompagnement.firstBtn" class="acc-first-btn" href="#reserver">Prendre contact pour une séance découverte</a>
   </div>
 
-  <h3 data-i18n="accompagnement.accSub.trajetPropose" class="acc-sub" id="trajet" data-fade>Le trajet proposé</h3>
+  <div class="acc-more" id="accompagnements" data-fade>
+    <h3 data-i18n="accompagnement.moreTitle" class="acc-sub">Les accompagnements complémentaires</h3>
+    <p data-i18n="accompagnement.moreIntro" class="acc-more-intro">Des rendez-vous réguliers, plus ou moins espacés, selon vos besoins, pour traverser le deuil et la perte sans être seul. Ces rendez-vous peuvent prendre plusieurs formes, individuelles ou de groupe, basées sur la parole et l'écoute, la création, la réalisation de rituels ou de souhaits, selon vos besoins et votre demande.</p>
+    <ul class="acc-more-list">
+      <li><h4><a data-i18n="accompagnement.wishLink" href="#souhaits">Son dernier souhait</a></h4><p data-i18n="accompagnement.more1">Partir de ce qu'il ou elle aimait, de ce qu'il ou elle voulait faire « un jour », et le faire exister. Pas une urne de plus sur un meuble. Ce qu'il ou elle aurait voulu. Un objet qu'on peut tenir, porter, accrocher à une fenêtre.</p></li>
+      <li><h4 data-i18n="accompagnement.more2T">Honorer sa mémoire</h4><p data-i18n="accompagnement.more2">Au travers d'un joli coin souvenir, un objet, un geste, un rendez-vous, qui le ou la garde présent(e), autrement.</p></li>
+      <li><h4 data-i18n="accompagnement.more3T">Transformer son chagrin</h4><p data-i18n="accompagnement.more3">Trouver les moyens de transformer ce qu'on ressent en quelque chose de porteur de sens, souvent par les mains.</p></li>
+    </ul>
+  </div>
+
+  <h3 data-i18n="accompagnement.trajetTitle" class="acc-sub" id="trajet" data-fade>Exemple de trajet d'accompagnement</h3>
+  <p data-i18n="accompagnement.trajetIntro" class="acc-trajet-intro" data-fade>Chaque deuil est singulier, ce trajet n'est donc qu'un exemple, pas un programme.</p>
 
   <ol class="acc-steps" id="etapes">
     <li class="acc-step">
@@ -220,119 +242,108 @@
         <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g>
       </svg>
       <div class="acc-body" data-fade>
-        <h3 data-i18n="accompagnement.accWhen.premieresSemaines" class="acc-when">Les premières semaines</h3>
-        <p data-i18n="accompagnement.accBodyP1">On se rencontre, chez vous ou à l'atelier. Vous me parlez de lui, d'elle, de ce qui manque à table le soir, de ce qu'il ou elle disait vouloir faire «&nbsp;un jour&nbsp;». Ce jour-là, il n'y a rien à décider.</p>
+        <h4 data-i18n="accompagnement.w1" class="acc-when">Les premières semaines : (dé)-poser</h4>
+        <p data-i18n="accompagnement.s1a">On se rencontre, chez moi, chez vous ou ailleurs. Vous me parlez de lui, d'elle, de ce qui manque à table le soir, de ce qu'il ou elle disait vouloir faire « un jour ». Il n'y a rien à décider. Il n'y a pas à être fort. Simplement exprimer ce qui pèse, laisser la place aux souvenirs, à ce qui émerge, à vos besoins, sans conseils qu'on n'a pas demandés, ni chercher à aller mieux tout de suite.</p>
+        <p data-i18n="accompagnement.s1b">Ensemble, nous identifions ce dont vous avez besoin, et nous construisons la suite.</p>
+        <p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
+        <ul class="acc-ideas">
+      <li data-i18n="accompagnement.s1i1">ancrer un souvenir</li>
+      <li data-i18n="accompagnement.s1i2">trouver une phrase ressource à emporter chez soi</li>
+      <li data-i18n="accompagnement.s1i3">créer un petit rituel</li>
+      <li data-i18n="accompagnement.s1i4">écrire une lettre, à envoyer ou non, pour dire ce qui n'a pas été dit</li>
+      <li data-i18n="accompagnement.s1i5">créer et ouvrir un petit carnet de deuil, où dessiner ou déposer les mots quand ils viennent</li>
+      <li data-i18n="accompagnement.s1i6">dessiner, sans objectif esthétique</li>
+        </ul>
       </div>
     </li>
-
     <li class="acc-step">
       <svg class="acc-knot" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false" data-thread="knot" data-thread-hold>
         <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g>
       </svg>
       <div class="acc-body" data-fade>
-        <h3 data-i18n="accompagnement.accWhen.premierMois" class="acc-when">Le premier mois</h3>
-        <p data-i18n="accompagnement.accBodyP2">On se voit chaque semaine, si vous le voulez. Le coaching, chez moi, c'est simple&nbsp;: trouver des mots pour ce qui n'en a pas encore, retrouver quelques repères, tenir les jours où tout pèse plus lourd que prévu.</p>
+        <h4 data-i18n="accompagnement.w2" class="acc-when">Les premiers mois : (re-)trouver des repères</h4>
+        <p data-i18n="accompagnement.s2a">On se voit à votre rythme, une ou deux fois par mois, ou plus espacé, si vous préférez. L'accompagnement prend la forme qui vous convient : trouver des mots pour ce qui n'en a pas encore, retrouver quelques repères, tenir les jours où tout pèse plus lourd que prévu. Avec des ressources que nous trouvons, activons ou créons ensemble.</p>
+        <p data-i18n="accompagnement.eg" class="acc-eg">Par exemple :</p>
+        <ul class="acc-ideas">
+      <li data-i18n="accompagnement.s2i1">un petit rituel du soir ou du matin, tout simple</li>
+      <li data-i18n="accompagnement.s2i2">une boîte ou un coin mémoire, à personnaliser, pour garder les objets qui comptent</li>
+      <li data-i18n="accompagnement.s2i3">un rituel de jardinage : planter une graine souvenir</li>
+      <li data-i18n="accompagnement.s2i4">confectionner un tableau pêle-mêle ou un album souvenir</li>
+      <li data-i18n="accompagnement.s2i5">se donner des repères sur le deuil, sans parcours type à suivre</li>
+        </ul>
       </div>
     </li>
-
     <li class="acc-step">
       <svg class="acc-knot" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false" data-thread="knot" data-thread-hold>
         <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g>
       </svg>
       <div class="acc-body" data-fade>
-        <h3 data-i18n="accompagnement.accWhen.moisSuivent" class="acc-when">Les mois qui suivent</h3>
-        <p data-i18n="accompagnement.accBodyP3">On choisit ensemble ce que vous allez fabriquer, en partant de son dernier souhait. Puis on travaille côte à côte&nbsp;: le verre, le cuivre, la terre, le papier. Les mains occupées, la parole vient autrement. On façonne et on parle dans le même geste, sans avoir à se regarder en face.</p>
-        <figure data-i18n-attr="aria-label:accompagnement.accPhotoLabel" class="acc-photo" data-slot="photo" role="img"
-          aria-label="Deux paires de mains qui tressent ensemble les mêmes brins.">
+        <h4 data-i18n="accompagnement.w3" class="acc-when">Les mois qui suivent : donner forme</h4>
+        <p data-i18n="accompagnement.s3a">On choisit ensemble comment vous souhaitez transformer votre peine, quelle forme vous voulez lui donner : un objet à fabriquer, un souhait à réaliser… Puis on travaille côte à côte, à deux, ou en petit groupe : le papier, le fil, le verre, la terre… Les mains occupées, on dépose, on crée, on transforme.</p>
+        <p data-i18n="accompagnement.s3eg" class="acc-eg">Quelques exemples :</p>
+        <ul class="acc-ideas">
+      <li data-i18n="accompagnement.s3i1">un carnet de deuil ou de souvenirs en reliure japonaise</li>
+      <li data-i18n="accompagnement.s3i2">un petit vitrail à suspendre</li>
+      <li data-i18n="accompagnement.s3i3">un livre-vase</li>
+      <li data-i18n="accompagnement.s3i4">un album de souvenirs</li>
+      <li data-i18n="accompagnement.s3i5">un autel hommage, à personnaliser</li>
+      <li data-i18n="accompagnement.s3i6">la réalisation d'un souhait, d'un projet symbolique en lien avec la personne</li>
+        </ul>
+        <figure class="acc-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:accompagnement.photoLabel" aria-label="Deux paires de mains qui tressent ensemble les mêmes brins.">
           <img src="assets/photos/mains.jpg" alt="" loading="lazy" decoding="async">
-          <figcaption data-i18n="accompagnement.accPhotoFigcaption">Deux paires de mains, le même établi.</figcaption>
+          <figcaption data-i18n="accompagnement.photoCaption">Deux paires de mains, le même établi.</figcaption>
         </figure>
+
+        <!-- Son dernier souhait: what they said, then what we made of it -->
+        <div class="sw" id="souhaits">
+          <ul class="sw-list">
+          <li class="sw-wish">
+            <div class="sw-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:souhaits.alt1" aria-label="Photo : le bord de mer au crépuscule, des papillons de lumière au-dessus du sable"><img src="assets/photos/souhait-1.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div><p data-i18n="souhaits.said1" class="sw-said">« Elle disait toujours qu'elle reverrait la mer. »</p><p data-i18n="souhaits.made1" class="sw-made">Un pendentif de verre bleu, serti de cuivre • une mini bouteille avec quelques grains du sable de sa plage.</p></div>
+          </li>
+          <li class="sw-wish">
+            <div class="sw-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:souhaits.alt2" aria-label="Photo : une fleur blanche couverte de gouttes d&#x27;eau"><img src="assets/photos/souhait-2.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div><p data-i18n="souhaits.said2" class="sw-said">« Son jardin, c'était toute sa vie. »</p><p data-i18n="souhaits.made2" class="sw-made">Une fleur ou une feuille en vitrail pour la fenêtre de la cuisine, verte comme ses tomates pas encore mûres • une graine d'arbre à planter dans le coin du jardin, ou des fleurs des champs dans un joli pot pour la terrasse.</p></div>
+          </li>
+          <li class="sw-wish">
+            <div class="sw-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:souhaits.alt3" aria-label="Photo : un album ouvert au milieu de photos étalées sur une table"><img src="assets/photos/souhait-3.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div><p data-i18n="souhaits.said3" class="sw-said">« Il voulait finir l'album des vacances. Il n'a jamais eu le temps. »</p><p data-i18n="souhaits.made3" class="sw-made">On le finit ensemble, page après page, avec ses photos, ses billets et son écriture.</p></div>
+          </li>
+          </ul>
+          <h4 data-i18n="souhaits.furtherTitle" class="sw-further-title">Et parfois, on va plus loin…</h4>
+          <ul class="sw-list">
+          <li class="sw-wish">
+            <div class="sw-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:souhaits.alt4" aria-label="Photo : deux verres sur une terrasse, face à un grand ciel"><img src="assets/photos/souhait-4.jpg" alt="" loading="lazy" decoding="async"></div>
+            <div><p data-i18n="souhaits.said4" class="sw-said">« Un jour, j'irai boire un pisco au Pérou. »</p><p data-i18n="souhaits.made4" class="sw-made">Alors on y va.</p></div>
+          </li>
+          </ul>
+          <p data-i18n="souhaits.furtherP">Quand le souhait est un voyage, on peut aussi l'exaucer. S'il rêvait de boire un pisco au Pérou, je vous aide à préparer ce voyage. Là-bas, vous levez votre verre pour lui. Vous rapportez une bouteille, une pierre, une étiquette, un bout de tissu, une photo. Au retour, on la met en valeur.</p>
+          <p data-i18n="souhaits.aside" class="sw-aside">L'objet reste petit. Ce qu'il porte ne l'est pas.</p>
+        </div>
       </div>
     </li>
-
     <li class="acc-step" id="objet-fini">
       <svg class="acc-knot acc-knot-last" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false" data-thread="knot">
-        <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g>
-        <g class="acc-piece"><path class="acc-piece-cord" vector-effect="non-scaling-stroke" d="M1 3 C 6 8, 13 10, 15 17" /><path class="acc-piece-drop" vector-effect="non-scaling-stroke" d="M15 17 C 23 23, 24 32, 15 40 C 6 32, 7 23, 15 17 Z" /></g>
+        <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g><g class="acc-piece"><path class="acc-piece-cord" vector-effect="non-scaling-stroke" d="M1 3 C 6 8, 13 10, 15 17" /><path class="acc-piece-drop" vector-effect="non-scaling-stroke" d="M15 17 C 23 23, 24 32, 15 40 C 6 32, 7 23, 15 17 Z" /></g>
       </svg>
       <div class="acc-body" data-fade>
-        <h3 data-i18n="accompagnement.accWhen.jourObjetFini" class="acc-when">Le jour où l'objet est fini</h3>
-        <p data-i18n="accompagnement.accBodyP4">Vous repartez avec lui, et avec ce qu'on s'est dit en le faisant. Si vous avez envie qu'on se revoie après, la porte reste ouverte.</p>
+        <h4 data-i18n="accompagnement.w4" class="acc-when">Le jour où l'objet est fini</h4>
+        <p data-i18n="accompagnement.s4">Vous repartez avec lui, et avec ce qu'on s'est dit, avant, et en le faisant. Si vous avez envie qu'on se revoie, la porte reste ouverte.</p>
       </div>
     </li>
   </ol>
 
-  <div class="acc-close" data-fade>
-    <p data-i18n="accompagnement.accPromise" class="acc-promise">Vous ne ferez pas ce chemin sans moi.</p>
-    <p data-i18n="accompagnement.accNote" class="acc-note" data-fill>Entre deux séances, un message suffit. Je réponds le jour même, sauf le dimanche.</p>
-  </div>
-
-  <div class="acc-more" id="accompagnements" data-fade>
-    <h3 data-i18n="accompagnement.accSub1" class="acc-sub">Cinq accompagnements complémentaires</h3>
-    <ol class="acc-more-list">
-      <li><span data-i18n="piliers.pilTitle.accueillir" class="acc-more-pilier">Accueillir</span><h4 data-i18n="accompagnement.accMoreListH4.parcoursAccompagnement">Le parcours d'accompagnement</h4><p data-i18n="accompagnement.accMoreListP1" data-fill>Des rendez-vous réguliers, sur plusieurs mois, pour traverser les premiers temps du deuil sans être seul.</p></li>
-      <li><span data-i18n="piliers.pilTitle.accueillir" class="acc-more-pilier">Accueillir</span><h4 data-i18n="accompagnement.accMoreListH4.deposerPeine">Déposer sa peine</h4><p data-i18n="accompagnement.accMoreListP2" data-fill>Un espace pour dire ce qui pèse, sans avoir à être fort, sans jugement et sans conseil qu'on n'a pas demandé.</p></li>
-      <li><span data-i18n="piliers.pilTitle.honorer" class="acc-more-pilier">Honorer</span><h4 data-i18n="accompagnement.accMoreListH4.realiserSouhait">Réaliser un souhait</h4><p data-i18n="accompagnement.accMoreListP3" data-fill>Partir de ce qu'il ou elle aimait, de ce qu'il voulait faire «&nbsp;un jour&nbsp;», et le faire exister.</p><a data-i18n="accompagnement.wishLink" class="text-link" href="#souhaits">Son dernier souhait</a></li>
-      <li><span data-i18n="piliers.pilTitle.honorer" class="acc-more-pilier">Honorer</span><h4 data-i18n="accompagnement.accMoreListH4.maintenirLienSymbolique">Maintenir un lien symbolique</h4><p data-i18n="accompagnement.accMoreListP4" data-fill>Un objet, un geste, un rendez-vous qui garde la personne présente, autrement.</p></li>
-      <li><span data-i18n="piliers.pilTitle.transformer" class="acc-more-pilier">Transformer</span><h4 data-i18n="accompagnement.accMoreListH4.donnerSensEmotions">Donner un sens à ses émotions</h4><p data-i18n="accompagnement.accMoreListP5" data-fill>Trouver les moyens de transformer ce qu'on ressent en quelque chose de porteur de sens, souvent par les mains.</p></li>
-    </ol>
-  </div>
-
   <div class="acc-frame" id="cadre" data-fade>
-    <h3 data-i18n="accompagnement.accSub.cadreClair" class="acc-sub">Mon cadre</h3>
-    <p data-i18n="accompagnement.accFrameP" class="acc-frame-p">Je suis coach, pas thérapeute. Je ne pose pas de diagnostic et je n'impose aucun parcours. Si votre situation demande un accompagnement spécialisé, je vous oriente vers un professionnel de santé.</p>
-    <ul data-fill>
-      <li data-i18n="accompagnement.accFrameLi1">Ce que vous me confiez reste entre nous.</li>
-      <li data-i18n="accompagnement.accFrameLi3">Les séances, leur rythme et leur tarif sont posés ensemble dès le départ.</li>
-      <li data-i18n="accompagnement.accFrameLi4">Vous pouvez arrêter quand vous le souhaitez.</li>
+    <h3 data-i18n="accompagnement.frameTitle" class="acc-sub">Mon cadre</h3>
+    <p data-i18n="accompagnement.frameP" class="acc-frame-p">Je suis coach, pas thérapeute. Je ne pose pas de diagnostic et je n'impose aucun parcours. Si votre situation demande un accompagnement spécialisé, je vous oriente vers un professionnel de santé.</p>
+    <ul>
+      <li data-i18n-html="accompagnement.frame1">Ce que vous me confiez est <a href="confidentialite.html">confidentiel</a></li>
+      <li data-i18n="accompagnement.frame2">Les séances, leur rythme et leur tarif sont posés ensemble dès le départ</li>
+      <li data-i18n="accompagnement.frame3">Vous pouvez arrêter quand vous le souhaitez</li>
     </ul>
   </div>
 </section>
 <!-- /ws:accompagnement -->
-
-<!-- ws:souhaits -->
-<section id="souhaits" class="sec" aria-labelledby="sw-title" data-ws="souhaits">
-  <svg class="rail-thread" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-    <path vector-effect="non-scaling-stroke" d="M20 0 C 13 180, 27 360, 20 520 S 14 820, 20 1000" />
-  </svg>
-  <svg class="knot" viewBox="-20 -20 40 40" aria-hidden="true" focusable="false" data-thread="knot" data-thread-bead>
-    <g><path vector-effect="non-scaling-stroke" d="M0 -20 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 20" /><circle r="2.6" /></g>
-  </svg>
-
-  <header class="sec-head" data-fade>
-    <p data-i18n="accompagnement.wishLink" class="sec-label">Son dernier souhait</p>
-    <h2 data-i18n-html="souhaits.secTitle" id="sw-title" class="sec-title">Pas une urne de plus sur un meuble. <em>Ce qu'il aurait voulu.</em></h2>
-    <p data-i18n="souhaits.secIntro" class="sec-intro">Une urne classique finit souvent posée quelque part, et on ne sait plus quoi en faire. Je vous propose autre chose&nbsp;: partir de ce qu'il ou elle aimait, de ce qu'il ou elle disait vouloir faire un jour, et en faire une petite pièce. Un objet qu'on peut tenir, porter, accrocher à une fenêtre.</p>
-  </header>
-
-  <ol class="sw-list">
-    <li class="sw-wish" data-fade>
-      <p data-i18n="souhaits.swSaid1" class="sw-said">«&nbsp;Elle disait toujours qu'elle reverrait la mer.&nbsp;»</p>
-      <p data-i18n="souhaits.swMade1" class="sw-made">Un pendentif de verre bleu, serti de cuivre, avec quelques grains du sable de sa plage.</p>
-    </li>
-    <li class="sw-wish" data-fade>
-      <p data-i18n="souhaits.swSaid2" class="sw-said">«&nbsp;Son jardin, c'était toute sa vie.&nbsp;»</p>
-      <p data-i18n="souhaits.swMade2" class="sw-made">Une feuille de vitrail pour la fenêtre de la cuisine, verte comme ses tomates pas encore mûres.</p>
-    </li>
-    <li class="sw-wish" data-fade>
-      <p data-i18n="souhaits.swSaid3" class="sw-said">«&nbsp;Il voulait finir l'album des vacances. Il n'a jamais eu le temps.&nbsp;»</p>
-      <p data-i18n="souhaits.swMade3" class="sw-made">On le finit ensemble, page après page, avec ses photos, ses billets et son écriture.</p>
-    </li>
-    <li class="sw-wish" data-fade>
-      <p data-i18n="souhaits.swSaid4" class="sw-said">«&nbsp;Un jour, j'irai boire un pisco au Pérou.&nbsp;»</p>
-      <p data-i18n="souhaits.swMade.alorsVa" class="sw-made">Alors on y va.</p>
-    </li>
-  </ol>
-
-  <div class="sw-further" data-fade>
-    <h3 data-i18n="souhaits.swFurtherTitle" class="sw-further-title">Et parfois, on va plus loin.</h3>
-    <p data-i18n-html="souhaits.swFurtherP">Quand le souhait est un voyage, on peut aussi l'exaucer. S'il rêvait de boire un pisco quelque part en Amérique latine, je vous aide à préparer ce voyage, et <span data-fill>si vous le souhaitez, je pars avec vous</span>. Là-bas, on lève un verre pour lui. On rapporte un caillou, une étiquette, un bout de tissu, une photo. Au retour, on en fait la pièce.</p>
-    <p data-i18n="souhaits.swAside" class="sw-aside">L'objet reste petit. Ce qu'il porte ne l'est pas.</p>
-  </div>
-
-  <p data-i18n-html="souhaits.swLaw" class="sw-law" data-fade>Une précision honnête&nbsp;: <span data-fill>en Belgique, ce que l'on peut faire des cendres est encadré par la loi, et les règles varient d'une région à l'autre. Les pièces que l'on fabrique n'en contiennent pas</span>&nbsp;; elles gardent autre chose&nbsp;: sa couleur, ses objets, son écriture, ce qu'il voulait vivre.</p>
-</section>
-<!-- /ws:souhaits -->
 
 <!-- ws:ateliers -->
 <section id="ateliers" aria-labelledby="ateliers-title" data-ws="ateliers">
@@ -349,110 +360,156 @@
 
   <header class="at-head" data-fade>
     <p data-i18n="nav.workshops" class="at-label">Les ateliers</p>
-    <h2 data-i18n="ateliers.atTitle" id="ateliers-title" class="at-title">Ce qu'on fabrique, à quatre mains.</h2>
-    <p data-i18n="ateliers.atIntro" class="at-intro">Un éclat de verre, une sculpture, un album, un dessin, ou quelque chose qui n'a pas encore de nom. Vous choisissez la matière, je vous montre les gestes, et on avance ensemble jusqu'à ce que la pièce tienne debout. Personne ne vous demande de savoir faire.</p>
+    <h2 data-i18n="ateliers.title" id="ateliers-title" class="at-title">Ce qu'on fabrique, à quatre mains.</h2>
+    <p data-i18n="ateliers.intro" class="at-intro">Si vous optez pour un atelier, qu'il soit individuel ou en petit groupe, vous repartez avec une création personnelle, qui raconte quelque chose de son histoire.</p>
   </header>
 
   <div class="at-kinds" data-fade>
     <div class="at-kind">
-      <h3 data-i18n="ateliers.atKindH3.ateliersPartage">Les ateliers de partage</h3>
-      <p data-i18n="ateliers.atKindP1" data-fill>Un cercle de parole, à petit nombre, pour dire ce qu'on traverse et entendre que d'autres le traversent aussi.</p>
+      <h3 data-i18n="ateliers.shareT">Ateliers de partage</h3>
+      <p data-i18n="ateliers.shareS" class="at-kind-sub">Mettre des mots, écouter, se sentir moins seul</p>
+      <p data-i18n="ateliers.shareP">En petit groupe, à petit nombre, pour dire ce qu'on traverse et entendre que d'autres le traversent aussi.</p>
+      <ul class="at-list">
+      <li data-i18n="ateliers.sh1">Cercles de parole</li>
+      <li data-i18n="ateliers.sh2">Lectures de textes et de poèmes</li>
+      <li data-i18n="ateliers.sh3">Réalisation collective d'un dessin suspendu, sans objectif esthétique</li>
+      <li data-i18n="ateliers.sh4">Partage de souvenirs</li>
+      </ul>
+      <p data-i18n="ateliers.dates" class="at-formats">Prochaines dates : à venir</p>
     </div>
     <div class="at-kind">
-      <h3 data-i18n="ateliers.atKindH3.ateliersCreation">Les ateliers de création</h3>
-      <p data-i18n="ateliers.atKindP2" data-fill>Les mains au travail&nbsp;: le verre, la terre, le papier. On fabrique, et la parole vient autrement.</p>
+      <h3 data-i18n="ateliers.makeT">Ateliers de création</h3>
+      <p data-i18n="ateliers.makeS" class="at-kind-sub">Laisser ses mains parler quand le cœur déborde</p>
+      <p data-i18n="ateliers.makeP">En collectif ou en individuel, nous mettons nos mains au travail : avec le verre, la terre, la laine, le papier. On crée et on fabrique, et la parole vient autrement. Un petit vitrail, une sculpture, un album, un dessin, ou quelque chose qui n'a pas encore de nom. Vous choisissez la matière, je vous guide, on vous montre les gestes, et on avance ensemble jusqu'à ce que la pièce tienne debout. Personne ne vous demande de savoir faire.</p>
+      <ul class="at-list at-list-2">
+      <li data-i18n="ateliers.m1">Carnet de deuil</li>
+      <li data-i18n="ateliers.m2">Livret accordéon</li>
+      <li data-i18n="ateliers.m3">Enveloppes pour mots doux</li>
+      <li data-i18n="ateliers.m4">Album photo souvenirs</li>
+      <li data-i18n="ateliers.m5">Livre-vase / flower book</li>
+      <li data-i18n="ateliers.m6">Vision board</li>
+      <li data-i18n="ateliers.m7">Boîte à souvenirs</li>
+      <li data-i18n="ateliers.m8">Autel hommage à créer et à customiser</li>
+      <li data-i18n="ateliers.m9">Petits vitraux</li>
+      <li data-i18n="ateliers.m10">Sculpture en céramique (à venir)</li>
+      <li data-i18n="ateliers.m11">Crochet</li>
+      <li data-i18n="ateliers.m12">Galets personnalisés</li>
+      </ul>
+      <p data-i18n="ateliers.dates" class="at-formats">Prochaines dates : à venir</p>
     </div>
-    <p data-i18n-html="ateliers.atFormats" class="at-formats">En collectif ou en individuel. <span data-fill>Prochaines dates&nbsp;: à venir.</span></p>
+    <div class="at-keep">
+      <p data-i18n="ateliers.keep1">À la fin de l'atelier, vous repartez avec ce que vous avez fait. Pas un objet parfait : le vôtre, avec la marque de vos doigts, la soudure un peu épaisse, le morceau de verre qu'on a recoupé deux fois.</p>
+      <p data-i18n="ateliers.keep2">Il garde deux mémoires à la fois. Celle de la personne, qu'on retrouve un peu dans sa forme, sa couleur, ce qu'elle aimait. Et celle des heures passées à le faire, à parler d'elle, à se taire aussi.</p>
+      <p data-i18n="ateliers.keepAside" class="at-keep-aside">On ne le range pas. On le pose là où l'on passe.</p>
+      <p data-i18n="ateliers.keepBond" class="at-keep-bond">Le lien continue, autrement.</p>
+    </div>
   </div>
 
   <!-- The one horizontal row on the page: objects laid along the workbench, running off the right edge -->
   <div class="at-bench" data-fade>
-    <ul data-i18n-attr="aria-label:ateliers.atRowLabel" class="at-row" tabindex="0" aria-label="Les ateliers, à faire défiler de côté">
-      <li class="at-work" style="--w: 24rem; --ratio: 4 / 5; --drop: 0rem; --size: 54%; --x: 22%; --tone: 4%; --table: 22%">
-        <div data-i18n-attr="aria-label:ateliers.atPhotoLabel1" class="at-photo" data-slot="photo" role="img" aria-label="Photo : une main accroche un attrape-soleil en verre coloré">
-          <img src="assets/photos/vitrail.jpg" alt="" loading="lazy" decoding="async">
+    <ul class="at-row" tabindex="0" data-i18n-attr="aria-label:ateliers.rowLabel" aria-label="Les ateliers, à faire défiler de côté">
+      <li class="at-work" style="--w: 22rem; --ratio: 3 / 4; --drop: 0rem">
+        <div class="at-photo" data-slot="photo" role="group" data-gallery data-i18n-attr="aria-label:ateliers.carnetA" aria-label="Photos : des carnets reliés à la main, ouverts sur des dessins à l&#x27;encre">
+          <img src="assets/photos/carnet-1.jpg" alt="" loading="lazy" decoding="async" class="is-on">
+          <img src="assets/photos/carnet-2.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/carnet-3.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/carnet-4.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/carnet-5.jpg" alt="" loading="lazy" decoding="async">
+          <div class="at-gal"><button type="button" data-gal="-1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoPrecedente" aria-label="Photo précédente"><span aria-hidden="true">←</span></button><span class="at-gal-n" aria-live="polite">1 / 5</span><button type="button" data-gal="1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoSuivante" aria-label="Photo suivante"><span aria-hidden="true">→</span></button></div>
         </div>
-        <h3 data-i18n="ateliers.atWorkH3.verreCuivre">Le verre et le cuivre</h3>
-        <p data-i18n="ateliers.atWorkP1">On choisit les couleurs, on découpe, on entoure chaque morceau d'un ruban de cuivre, puis on soude. Un vitrail à suspendre, un pendentif à porter&nbsp;: la lumière passe à travers, comme il faut.</p>
+        <h3 data-i18n="ateliers.carnetT">Le carnet en reliure japonaise</h3>
+        <p data-i18n="ateliers.carnetP">Ses photos, ses billets, ses recettes, des dessins, ses mots préférés. On découpe, on assemble, on colle, on raconte. Un album qui n'existe qu'en un seul exemplaire, et qu'on a fini pour lui.</p>
         <dl class="at-meta">
-          <div><dt data-i18n="ateliers.atMetaDt.matiere">Matière</dt><dd data-i18n="ateliers.atMetaDd.verreColoreCuivre">Verre coloré, cuivre, étain</dd></div>
-          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.4Seances3" data-fill>4 séances de 3 heures</dd></div>
-          <div><dt data-i18n="ateliers.atMetaDt.repartez">Vous repartez avec</dt><dd data-i18n="ateliers.atMetaDd1">Un vitrail ou un bijou, à sa couleur préférée</dd></div>
+          <div><dt data-i18n="ateliers.dtMatiere">Matière</dt><dd data-i18n="ateliers.carnetM">Papiers, photos, tissus, ses objets</dd></div>
+          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.tbd">À définir</dd></div>
+          <div><dt data-i18n="ateliers.dtRepartez">Vous repartez avec</dt><dd data-i18n="ateliers.carnetR">Un carnet relié, à feuilleter ou à compléter</dd></div>
         </dl>
       </li>
-
-      <li class="at-work" style="--w: 20rem; --ratio: 3 / 4; --drop: 5rem; --size: 76%; --x: 12%; --tone: 12%; --table: 20%">
-        <div data-i18n-attr="aria-label:ateliers.atPhotoLabel2" class="at-photo" data-slot="photo" role="img" aria-label="Photo : des mains guident une gouge dans le bois, des copeaux autour">
-          <img src="assets/photos/sculpture.jpg" alt="" loading="lazy" decoding="async">
+      <li class="at-work" style="--w: 24rem; --ratio: 1 / 1; --drop: 4rem">
+        <div class="at-photo" data-slot="photo" role="group" data-gallery data-i18n-attr="aria-label:ateliers.dessinA" aria-label="Photos : des dessins au pastel, au crayon et à l&#x27;encre">
+          <img src="assets/photos/dessin-1.jpg" alt="" loading="lazy" decoding="async" class="is-on">
+          <img src="assets/photos/dessin-2.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/dessin-3.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/dessin-4.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/dessin-5.jpg" alt="" loading="lazy" decoding="async">
+          <div class="at-gal"><button type="button" data-gal="-1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoPrecedente" aria-label="Photo précédente"><span aria-hidden="true">←</span></button><span class="at-gal-n" aria-live="polite">1 / 5</span><button type="button" data-gal="1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoSuivante" aria-label="Photo suivante"><span aria-hidden="true">→</span></button></div>
         </div>
-        <h3 data-i18n="ateliers.atWorkH3.sculpture">La sculpture</h3>
-        <p data-i18n="ateliers.atWorkP2">Un morceau de tilleul ou une motte de terre, et le souvenir de ses mains qui travaillaient le dimanche. Un copeau, puis un autre. La forme vient lentement, comme le reste.</p>
+        <h3 data-i18n="ateliers.dessinT">Le dessin</h3>
+        <p data-i18n="ateliers.dessinP">Abstrait, ou plus concret. Au pastel, au crayon, ou à l'aquarelle. On laisse libre cours à la création, avec ce qu'il ou elle nous inspire. On le fait pour soi, pas pour un musée.</p>
         <dl class="at-meta">
-          <div><dt data-i18n="ateliers.atMetaDt.matiere">Matière</dt><dd data-i18n="ateliers.atMetaDd.terreTilleulNoyer">Terre, tilleul ou noyer</dd></div>
-          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.68Seances" data-fill>6 à 8 séances</dd></div>
-          <div><dt data-i18n="ateliers.atMetaDt.repartez">Vous repartez avec</dt><dd data-i18n="ateliers.atMetaDd2">Une pièce sculptée, signée de vos initiales</dd></div>
+          <div><dt data-i18n="ateliers.dtMatiere">Matière</dt><dd data-i18n="ateliers.dessinM">Papier ou toile, couleurs</dd></div>
+          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.tbd">À définir</dd></div>
+          <div><dt data-i18n="ateliers.dtRepartez">Vous repartez avec</dt><dd data-i18n="ateliers.dessinR">Un dessin à encadrer</dd></div>
         </dl>
       </li>
-
-      <li class="at-work" style="--w: 22rem; --ratio: 5 / 4; --drop: 1.5rem; --size: 78%; --x: 8%; --tone: 7%; --table: 26%">
-        <div data-i18n-attr="aria-label:ateliers.atPhotoLabel3" class="at-photo" data-slot="photo" role="img" aria-label="Photo : un album de scrapbooking ouvert, des photos collées et des tulipes">
-          <img src="assets/photos/album.jpg" alt="" loading="lazy" decoding="async">
+      <li class="at-work" style="--w: 22rem; --ratio: 3 / 4; --drop: 1.5rem">
+        <div class="at-photo" data-slot="photo" role="group" data-gallery data-i18n-attr="aria-label:ateliers.verreA" aria-label="Photos : des fleurs et des vitraux en verre coloré, faits par Nathalie">
+          <img src="assets/photos/verre-1.jpg" alt="" loading="lazy" decoding="async" class="is-on">
+          <img src="assets/photos/verre-2.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/verre-3.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/verre-4.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/verre-5.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/verre-6.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/verre-7.jpg" alt="" loading="lazy" decoding="async">
+          <div class="at-gal"><button type="button" data-gal="-1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoPrecedente" aria-label="Photo précédente"><span aria-hidden="true">←</span></button><span class="at-gal-n" aria-live="polite">1 / 7</span><button type="button" data-gal="1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoSuivante" aria-label="Photo suivante"><span aria-hidden="true">→</span></button></div>
         </div>
-        <h3 data-i18n="ateliers.atWorkH3.album">L'album</h3>
-        <p data-i18n="ateliers.atWorkP3">Ses photos, ses billets, ses recettes, son écriture. On découpe, on colle, on raconte. Un album qui n'existe qu'en un seul exemplaire, et qu'on a fini pour lui.</p>
+        <h3 data-i18n="ateliers.verreT">Le verre et le cuivre</h3>
+        <p data-i18n="ateliers.verreP">On choisit les couleurs, on découpe, on entoure chaque morceau d'un ruban de cuivre, puis on soude. Un petit vitrail à suspendre, une fleur à piquer ou à poser… la lumière passe à travers, magique !</p>
         <dl class="at-meta">
-          <div><dt data-i18n="ateliers.atMetaDt.matiere">Matière</dt><dd data-i18n="ateliers.atMetaDd3">Papiers, photos, tissus, ses objets</dd></div>
-          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.35Seances" data-fill>3 à 5 séances</dd></div>
-          <div><dt data-i18n="ateliers.atMetaDt.repartez">Vous repartez avec</dt><dd data-i18n="ateliers.atMetaDd4">Un album relié, à feuilleter ou à compléter</dd></div>
+          <div><dt data-i18n="ateliers.dtMatiere">Matière</dt><dd data-i18n="ateliers.verreM">Verre coloré, ruban de cuivre, métal à souder</dd></div>
+          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.verreD">Variable, en fonction de l'objet à confectionner : 1 à 4 séances de 3 heures</dd></div>
+          <div><dt data-i18n="ateliers.dtRepartez">Vous repartez avec</dt><dd data-i18n="ateliers.verreR">Un petit vitrail, à sa couleur préférée</dd></div>
         </dl>
       </li>
-
-      <li class="at-work" style="--w: 18rem; --ratio: 1 / 1; --drop: 6rem; --size: 72%; --x: 12%; --tone: 10%; --table: 24%">
-        <div data-i18n-attr="aria-label:ateliers.atPhotoLabel4" class="at-photo" data-slot="photo" role="img" aria-label="Photo : un carnet ouvert sur le dessin au crayon d'une maison, un crayon et un café à côté">
-          <img src="assets/photos/dessin.jpg" alt="" loading="lazy" decoding="async">
+      <li class="at-work" style="--w: 22rem; --ratio: 4 / 5; --drop: 5rem">
+        <div class="at-photo" data-slot="photo" role="group" data-gallery data-i18n-attr="aria-label:ateliers.laineA" aria-label="Photos : des petits cœurs au crochet, blancs, beiges et ocre">
+          <img src="assets/photos/laine-1.jpg" alt="" loading="lazy" decoding="async" class="is-on">
+          <img src="assets/photos/laine-2.jpg" alt="" loading="lazy" decoding="async">
+          <img src="assets/photos/laine-3.jpg" alt="" loading="lazy" decoding="async">
+          <div class="at-gal"><button type="button" data-gal="-1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoPrecedente" aria-label="Photo précédente"><span aria-hidden="true">←</span></button><span class="at-gal-n" aria-live="polite">1 / 3</span><button type="button" data-gal="1" data-i18n-attr="aria-label:shop.pieceStepLabel.photoSuivante" aria-label="Photo suivante"><span aria-hidden="true">→</span></button></div>
         </div>
-        <h3 data-i18n="ateliers.atWorkH3.dessin">Le dessin</h3>
-        <p data-i18n="ateliers.atWorkP4">Sa maison, son visage, son paysage. On apprend à regarder avant de tracer, au crayon, à l'encre ou à l'aquarelle. On le fait pour soi, pas pour un musée.</p>
+        <h3 data-i18n="ateliers.laineT">La laine et le crochet</h3>
+        <p data-i18n="ateliers.laineP">On choisit ses couleurs, sa matière, sa forme. Une maille après l'autre, le crochet invite à ralentir. Le geste est doux, répétitif, apaisant : il occupe les mains pendant que le cœur se dépose. Pas besoin d'expérience, chacune et chacun avance à son rythme, accompagné pas à pas. On repart avec une jolie création qui raconte un peu de son histoire.</p>
         <dl class="at-meta">
-          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.4Seances" data-fill>4 séances</dd></div>
-          <div><dt data-i18n="ateliers.atMetaDt.repartez">Vous repartez avec</dt><dd data-i18n="ateliers.atMetaDd5">Un dessin encadré, ou un carnet entier</dd></div>
+          <div><dt data-i18n="ateliers.dtMatiere">Matière</dt><dd data-i18n="ateliers.laineM">Fil de coton, laine, corde macramé, selon votre choix</dd></div>
+          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.tbd">À définir</dd></div>
+          <div><dt data-i18n="ateliers.dtRepartez">Vous repartez avec</dt><dd data-i18n="ateliers.laineR">De petits objets chargés de sens : un petit cœur de laine, à garder près de soi ou à poser dans son coin mémoire. Une pochette ou un petit sac, pour y glisser une pierre, une lettre ou un objet précieux…</dd></div>
         </dl>
       </li>
-
-      <li class="at-work" style="--w: 22rem; --ratio: 5 / 4; --drop: 2rem; --size: 74%; --x: 3%; --tone: 15%; --table: 22%">
-        <div data-i18n-attr="aria-label:ateliers.atPhotoLabel5" class="at-photo" data-slot="photo" role="img" aria-label="Photo : un plaid en patchwork aux tissus fleuris, cousu à la main">
-          <img src="assets/photos/plaid.jpg" alt="" loading="lazy" decoding="async">
-        </div>
-        <h3 data-i18n="ateliers.atWorkH3.vetementsRecousus">Ses vêtements, recousus</h3>
-        <p data-i18n="ateliers.atWorkP5">Sa chemise du dimanche, son pull trop grand. On découpe, on assemble, et ça devient un plaid ou un coussin où l'on peut encore se blottir.</p>
-        <dl class="at-meta">
-          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.4Seances" data-fill>4 séances</dd></div>
-          <div><dt data-i18n="ateliers.atMetaDt.repartez">Vous repartez avec</dt><dd data-i18n="ateliers.atMetaDd6">Un plaid ou un coussin cousu de ses habits</dd></div>
-        </dl>
-      </li>
-
-      <li class="at-work at-work--open" style="--w: 19rem; --drop: 4rem">
+      <li class="at-work at-work--open" style="--w: 19rem; --drop: 2rem">
         <div class="at-open">
-          <h3 data-i18n="ateliers.atOpenH3">Votre idée</h3>
-          <p data-i18n="ateliers.atOpenP">Une boîte pour ses lettres, un mobile pour la chambre d'un enfant, une urne façonnée pour le columbarium. Vous me racontez, on dessine ensemble, et je cherche les gestes qu'il faut.</p>
+          <h3 data-i18n="ateliers.ceramT">La céramique (à venir)</h3>
+          <p data-i18n="ateliers.ceramP">Une motte de terre, et le souvenir de ses mains qui travaillaient le dimanche. La forme vient lentement, comme le reste.</p>
           <dl class="at-meta">
-            <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.atMetaDd.tempsFaut">Le temps qu'il faut</dd></div>
+            <div><dt data-i18n="ateliers.dtMatiere">Matière</dt><dd data-i18n="ateliers.ceramM">Terre</dd></div>
+            <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.tbd">À définir</dd></div>
+            <div><dt data-i18n="ateliers.dtRepartez">Vous repartez avec</dt><dd data-i18n="ateliers.ceramR">Une pièce sculptée, signée par vous, ou portant ses initiales</dd></div>
           </dl>
         </div>
+      </li>
+
+      <li class="at-work" style="--w: 19rem; --ratio: 1 / 1; --drop: 4rem">
+        <div class="at-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:ateliers.ideeA" aria-label="Dessin : un fil qui trace deux visages l&#x27;un contre l&#x27;autre">
+          <img src="assets/photos/idee.jpg" alt="" loading="lazy" decoding="async" class="is-on">
+        </div>
+        <h3 data-i18n="ateliers.ideeT">Votre idée</h3>
+        <p data-i18n="ateliers.ideeP">Une boîte pour ses lettres, un objet décoratif, une petite pièce crochetée de vos mains : vous me racontez, on dessine ensemble, et je cherche les gestes qu'il faut.</p>
+        <dl class="at-meta">
+          <div><dt data-i18n="accompagnement.accFirstMetaDt.duree">Durée</dt><dd data-i18n="ateliers.ideeD">Le temps qu'il faut</dd></div>
+        </dl>
       </li>
     </ul>
 
     <div class="at-nav">
-      <button data-i18n="ateliers.atStep.atelierPrecedent" type="button" class="at-step" data-dir="-1">Atelier précédent</button>
-      <button data-i18n="ateliers.atStep.atelierSuivant" type="button" class="at-step" data-dir="1">Atelier suivant</button>
+      <button data-i18n="ateliers.prev" type="button" class="at-step" data-dir="-1">Atelier précédent</button>
+      <button data-i18n="ateliers.next" type="button" class="at-step" data-dir="1">Atelier suivant</button>
     </div>
   </div>
 
   <aside class="at-note" aria-labelledby="ateliers-learn" data-fade>
-    <h3 data-i18n="ateliers.atNoteH3" id="ateliers-learn">Vous n'avez perdu personne&nbsp;? Venez aussi.</h3>
-    <p data-i18n="ateliers.atNoteP">Les ateliers sont ouverts à qui veut apprendre le verre et le cuivre, le scrapbooking, le dessin ou la sculpture. On travaille côte à côte, à petit nombre, chacun à son rythme. Le chagrin n'est pas une condition d'entrée.</p>
-    <p data-i18n="ateliers.atWhen" class="at-when" data-fill>Trois places par atelier, le mardi et le samedi</p>
-    <a data-i18n="ateliers.atAsk" class="at-ask" href="#ecrire">Demander une place à l'atelier</a>
+    <h3 data-i18n="ateliers.noteT" id="ateliers-learn">Vous n'avez perdu personne ? Venez aussi !</h3>
+    <p data-i18n="ateliers.noteP">Les ateliers sont ouverts à qui veut apprendre le verre et le cuivre, le scrapbooking, le dessin ou la sculpture. On travaille côte à côte, en petit nombre, chacun à son rythme. Le chagrin n'est pas une condition d'entrée.</p>
+    <a data-i18n="ateliers.ask" class="at-ask" href="#ecrire">Demander une place à l'atelier</a>
   </aside>
 </section>
 <!-- /ws:ateliers -->
@@ -483,14 +540,6 @@
     aria-label="Photo : un vitrail aux feuilles vertes, la lumière du jour passe à travers">
           <img src="assets/photos/fenetre.jpg" alt="" loading="lazy" decoding="async">
   </div>
-
-  <div class="cqr-text" data-fade>
-    <p data-i18n="ceQuiReste.cqrTextP1">À la fin de l'atelier, vous repartez avec ce que vous avez fait. Pas un objet parfait&nbsp;: le vôtre, avec la marque de vos doigts, la soudure un peu épaisse, le morceau de verre qu'on a recoupé deux fois.</p>
-    <p data-i18n="ceQuiReste.cqrTextP2">Il garde deux mémoires à la fois. Celle de la personne, qu'on retrouve un peu dans sa forme, sa couleur, ce qu'elle aimait. Et celle des heures passées à le faire, à parler d'elle, à se taire aussi.</p>
-    <p data-i18n="ceQuiReste.cqrAside" class="cqr-aside">On ne le range pas. On le pose là où l'on passe.</p>
-    <p data-i18n="ceQuiReste.cqrBond" class="cqr-bond">Le lien continue, autrement.</p>
-    <a data-i18n="ceQuiReste.cqrNext" class="cqr-next" href="#ecrire">Lui écrire, quand ce sera le moment</a>
-  </div>
 </section>
 <!-- /ws:ce-qui-reste -->
 
@@ -505,34 +554,45 @@
 
   <header class="sec-head" data-fade>
     <p data-i18n="nav.rituals" class="sec-label">Les rituels</p>
-    <h2 data-i18n="rituels.secTitle" id="rit-title" class="sec-title">Des gestes simples, pour marquer ce qui compte.</h2>
-    <p data-i18n="rituels.secIntro" class="sec-intro" data-fill>Un rituel, c'est un moment qu'on choisit de vivre pleinement. Une bougie, une lettre, un objet posé quelque part. On les crée ensemble, à votre image.</p>
+    <h2 data-i18n="rituels.secTitle" id="rit-title" class="sec-title">Des gestes simples, symboliques, pour marquer ce qui compte.</h2>
+    <p data-i18n="rituels.lead" class="sec-intro rit-lead">Pour dire au revoir, merci, ou simplement je t'aime encore.</p>
+    <p data-i18n="rituels.secIntro" class="sec-intro">Un rituel, c'est un moment qu'on choisit de vivre pleinement. Une bougie, une lettre, un objet posé quelque part. On les crée ensemble, à votre image.</p>
   </header>
 
+  <h3 data-i18n="rituels.sub" class="rit-sub" data-fade>Petits rituels et expériences symboliques</h3>
   <ul class="rit-list">
     <li class="rit" data-fade>
-      <h3 data-i18n="rituels.ritH3.revoir">L'au revoir</h3>
-      <p data-i18n="rituels.ritP1" data-fill>Dire ce qui n'a pas été dit, et laisser partir doucement.</p>
+      <h4 data-i18n="rituels.h1">L'au revoir</h4>
+      <p data-i18n="rituels.p1">Dire ce qui n'a pas été dit, et laisser partir doucement.</p>
     </li>
     <li class="rit" data-fade>
-      <h3 data-i18n="rituels.ritH3.gratitude">La gratitude</h3>
-      <p data-i18n="rituels.ritP2" data-fill>Remercier pour ce qui a été vécu, pour ce qui reste.</p>
+      <h4 data-i18n="rituels.h2">La gratitude</h4>
+      <p data-i18n="rituels.p2">Remercier pour ce qui a été vécu, pour ce qui reste.</p>
     </li>
     <li class="rit" data-fade>
-      <h3 data-i18n="rituels.ritH3.intentions">Les intentions</h3>
-      <p data-i18n="rituels.ritP3" data-fill>Poser ce que l'on souhaite pour la suite, pour soi et pour le lien.</p>
+      <h4 data-i18n="rituels.h3">Les intentions</h4>
+      <p data-i18n="rituels.p3">Poser ce que l'on souhaite pour la suite, pour soi et pour le lien.</p>
     </li>
   </ul>
 
   <figure class="rit-figure" data-fade>
-    <div data-i18n-attr="aria-label:rituels.ritPhotoLabel" class="rit-photo" data-slot="photo" role="img"
-      aria-label="Photo : un cœur de galets sur le sable, un petit cairn posé devant">
+    <div class="rit-photo" data-slot="photo" role="img" data-i18n-attr="aria-label:rituels.photoLabel" aria-label="Photo : un cœur de galets sur le sable, un petit cairn posé devant">
       <img src="assets/photos/coeur-galets.jpg" alt="" loading="lazy" decoding="async">
     </div>
-    <figcaption data-i18n="rituels.ritCaption" class="rit-caption">Un cœur de galets, posé là pour quelqu'un.</figcaption>
+    <figcaption data-i18n="rituels.caption" class="rit-caption">Un cœur de galets, posé là pour quelqu'un.</figcaption>
   </figure>
 
-  <p data-i18n="rituels.ritNote" class="rit-note" data-fade data-fill>Les rituels peuvent s'inscrire dans une séance d'accompagnement ou clore un atelier. Ils se vivent seul, en famille ou à plusieurs.</p>
+  <div class="rit-note" data-fade>
+    <ul class="rit-ex">
+      <li data-i18n="rituels.l1">Ancrer le souvenir d'un moment important</li>
+      <li data-i18n="rituels.l2">Écrire une lettre au défunt</li>
+      <li data-i18n="rituels.l3">Écrire ou dessiner dans un carnet de deuil</li>
+      <li data-i18n="rituels.l4">Rituel de jardinage : planter une graine souvenir, symbole d'héritage et de transmission</li>
+      <li data-i18n="rituels.l5">Rituel cacao : dire merci pour ce qui a été, dire sa gratitude pour ce qui est, choisir une intention pour la suite, à emporter avec soi</li>
+    </ul>
+    <p data-i18n="rituels.note1">Les rituels peuvent s'inscrire dans une séance d'accompagnement ou clore un atelier. Ils se vivent seul, en famille ou à plusieurs.</p>
+    <p data-i18n="rituels.note2">Chaque rituel est librement choisi et adapté aux convictions et à la sensibilité de chacun.</p>
+  </div>
 </section>
 <!-- /ws:rituels -->
 
@@ -546,10 +606,54 @@
   </svg>
 
   <header class="sec-head" data-fade>
-    <p data-i18n="nav.shop" class="sec-label">La boutique</p>
-    <h2 data-i18n="boutique.secTitle" id="bq-title" class="sec-title">Ce que je fabrique, entre deux ateliers.</h2>
-    <p data-i18n="boutique.secIntro" class="sec-intro" data-shop-intro>Entre deux accompagnements, je fabrique pour le plaisir&nbsp;: des bijoux, des pièces de verre serties de cuivre. Chaque pièce est faite à la main, à l'atelier.</p>
+    <p data-i18n="boutique.label" class="sec-label">La boutique · Les petits fils de mémoire</p>
+    <h2 data-i18n="boutique.secTitle" id="bq-title" class="sec-title" translate="no">Small comforts for heavy hearts</h2>
+    <p data-i18n="boutique.secIntro" class="sec-intro" data-shop-intro>Les petits fils de mémoire : des articles de douceur et de réconfort, faits main, pour poursuivre le travail de mémoire chez soi, chacun accompagné d'une carte expliquant sa symbolique.</p>
   </header>
+
+  <div class="cat" data-fade>
+    <section class="cat-g cat-wide"><h3 data-i18n="boutique.papier">Papier</h3>
+      <ul>
+        <li class="has-pic"><span class="cat-pic"><img src="assets/photos/carnet-1.jpg" alt="" loading="lazy" decoding="async"></span><span data-i18n="boutique.i1">Carnets de deuil ou de souvenirs en reliure japonaise</span></li>
+        <li><span data-i18n="boutique.i2">Livret accordéon</span></li>
+        <li><span data-i18n="boutique.i3">Cartes de phrases ressources</span></li>
+        <li><span data-i18n="boutique.i4">Petites enveloppes pour mots doux</span></li>
+        <li><span data-i18n="boutique.i5">Boîte à souvenirs</span></li>
+        <li><span data-i18n="boutique.i6">Livre-vase / flower book</span></li>
+        <li><span data-i18n="boutique.i7">Livres sur le deuil</span></li>
+        <li><span data-i18n="boutique.i8">Oracles et cartes de réflexion</span></li>
+      </ul></section>
+    <section class="cat-g"><h3 data-i18n="boutique.bois">Bois</h3>
+      <ul>
+        <li><span data-i18n="boutique.i9">Autel hommage à personnaliser</span></li>
+      </ul></section>
+    <section class="cat-g"><h3 data-i18n="boutique.verre">Verre</h3>
+      <ul>
+        <li class="has-pic"><span class="cat-pic"><img src="assets/photos/verre-2.jpg" alt="" loading="lazy" decoding="async"></span><span data-i18n="boutique.i10">Petits vitraux à suspendre ou à poser</span></li>
+        <li class="has-pic"><span class="cat-pic"><img src="assets/photos/verre-1.jpg" alt="" loading="lazy" decoding="async"></span><span data-i18n="boutique.i11">Fleurs en verre</span></li>
+        <li><span data-i18n="boutique.i12">Mini bouteilles souvenir</span></li>
+      </ul></section>
+    <section class="cat-g cat-wide"><h3 data-i18n="boutique.ceramique">Céramique</h3>
+      <ul>
+        <li><span data-i18n="boutique.i13">Mini urne</span></li>
+        <li><span data-i18n="boutique.i14">Mini vase</span></li>
+        <li><span data-i18n="boutique.i15">Mini porte-photo</span></li>
+        <li><span data-i18n="boutique.i16">Galets empreinte</span></li>
+        <li><span data-i18n="boutique.i17">Petits bougeoirs</span></li>
+      </ul></section>
+    <section class="cat-g"><h3 data-i18n="boutique.laine">Laine</h3>
+      <ul>
+        <li class="has-pic"><span class="cat-pic"><img src="assets/photos/laine-1.jpg" alt="" loading="lazy" decoding="async"></span><span data-i18n="boutique.i18">Petites pièces en crochet</span></li>
+      </ul></section>
+    <section class="cat-g"><h3 data-i18n="boutique.pierres">Pierres et cristaux</h3>
+      <ul>
+        <li><span data-i18n="boutique.i19">Cristaux et pierres semi-précieuses</span></li>
+      </ul></section>
+    <section class="cat-g"><h3 data-i18n="boutique.terre">Terre</h3>
+      <ul>
+        <li><span data-i18n="boutique.i20">Graines à semer</span></li>
+      </ul></section>
+  </div>
 
   <ul class="bq-list" data-shop-featured></ul>
 
@@ -575,11 +679,11 @@
   </div>
   <p data-i18n="contact.ctCaption" class="ct-caption" data-fade>Une main tendue, et tout le temps qu'il faut.</p>
 
-  <h2 data-i18n="contact.ctTitle" id="reserver" class="ct-title" data-fade>Réserver, ou simplement écrire.</h2>
+  <p data-i18n="nav.contact" class="sec-label ct-label" data-fade>Contact</p>
+  <h2 data-i18n="contact.ctTitle" id="reserver" class="ct-title" data-fade>Une question, réserver une première séance ou un atelier ? Écrivez-moi.</h2>
 
   <div class="ct-letter" data-fade>
-    <p data-i18n-html="contact.ctLetterP1">Pour réserver la séance découverte, laissez-moi votre prénom et un moyen de vous joindre&nbsp;: je vous propose un moment qui vous convient. <span data-fill>[outil de réservation à choisir]</span></p>
-    <p data-i18n="contact.ctLetterP2">Et si vous voulez seulement parler, vous n'avez pas à savoir quoi dire. Son prénom, ce qui vous occupe, ou seulement «&nbsp;je ne sais pas par où commencer&nbsp;»&nbsp;: c'est assez pour que je vous réponde.</p>
+    <p data-i18n="contact.ctLetterP2">Si écrire est « de trop », si vous ne savez pas quoi dire ou par où commencer, laissez-moi simplement ci-dessous votre prénom et un moyen de vous joindre, c'est assez pour que je vous réponde.</p>
     <p data-i18n="contact.ctLetterP3">C'est moi qui lis, et c'est moi qui écris en retour. Ensuite on se parle, au téléphone ou autour d'une table, et rien ne vous engage.</p>
   </div>
 
@@ -636,8 +740,7 @@
   </form>
 
   <div class="ct-note" data-fade>
-    <p data-i18n="contact.ctNoteP1" data-fill>Je réponds moi-même, dans les trois jours.</p>
-    <p data-i18n-html="contact.ctNoteP2">Vous préférez écrire depuis votre messagerie&nbsp;? <a href="mailto:nath.fildevie@gmail.com" data-contact-email data-fill>nath.fildevie@gmail.com</a>. Si écrire est trop, laissez seulement un prénom et un numéro&nbsp;: je vous rappelle.</p>
+    <p data-i18n-html="contact.ctNoteP2">Vous préférez écrire depuis votre messagerie ? <a href="mailto:nath.fildevie@gmail.com" data-contact-email>nath.fildevie@gmail.com</a>.</p>
   </div>
 </section>
 <!-- /ws:contact -->
@@ -656,7 +759,7 @@
   </div>
 
   <div class="ft-close" data-fade>
-    <p data-i18n="footer.ftCloseP1">Vous n'avez rien à décider aujourd'hui. Ce site restera là, et moi aussi&nbsp;: dans trois semaines, dans six mois, le jour où l'envie de faire quelque chose de vos mains reviendra.</p>
+    <p data-i18n="footer.ftCloseP1">Vous n'avez rien à décider aujourd'hui. Cette page restera là, et moi aussi : dans trois semaines, dans six mois, le jour où l'envie de faire quelque chose de vos mains reviendra.</p>
   </div>
 
   <div class="ft-sign" data-fade>
@@ -665,34 +768,27 @@
     <svg class="ft-stroke" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <path vector-effect="non-scaling-stroke" d="M2 9 C 40 4, 70 12, 110 7 S 170 3, 198 6" />
     </svg>
-    <p data-i18n-html="footer.ftRole" class="ft-role"><span translate="no">Fil de vie</span>, accompagnement du deuil, pièces souvenirs et ateliers de création</p>
-    <p data-i18n="footer.ftPlace" class="ft-place" data-fill>Bruxelles, Belgique</p>
+    <p data-i18n-html="footer.ftRole" class="ft-role"><span translate="no">Fil de vie</span>, accompagnement du deuil, coaching, ateliers créatifs</p>
+    <p data-i18n="footer.ftPlace" class="ft-place">Bruxelles, Belgique</p>
   </div>
 
   <div class="ft-ps" data-fade>
-    <p data-i18n-html="footer.ftPsP"><span class="ft-ps-mark">P.-S.</span> Si écrire vous coûte, deux lignes suffisent. <span data-fill>Je réponds moi&#8209;même, sous trois jours.</span></p>
     <ul class="ft-links">
-      <li><a data-i18n="nav.book" href="#reserver">Réserver</a></li>
+      <li><a data-i18n="nav.book" href="#reserver">Prendre contact</a></li>
       <li><a data-i18n="footer.ftLinksA.ecrireNathalie" href="#ecrire">Écrire à Nathalie</a></li>
       <li><a href="https://www.instagram.com/" data-fill>Instagram</a></li>
       <li><a data-i18n="nav.shop" href="boutique.html">La boutique</a></li>
-      <li><a href="mailto:nath.fildevie@gmail.com" data-contact-email data-fill>nath.fildevie@gmail.com</a></li>
+      <li><a href="mailto:nath.fildevie@gmail.com" data-contact-email>nath.fildevie@gmail.com</a></li>
     </ul>
+    <p data-i18n="footer.ftLast" class="ft-last">Parfois, lorsque le cœur déborde, les mains peuvent prendre le relais. Une création peut devenir un hommage, un rituel permettre de dire au revoir, merci, ou simplement je t'aime encore.</p>
+    <p data-i18n="hero.heroLede" class="ft-motto">Honorer hier. Accueillir aujourd’hui. Créer demain.</p>
   </div>
 
   <div class="ft-base">
     <div class="ft-base-inner">
       <p class="ft-mark" translate="no">Fil de vie</p>
 
-      <details class="ft-legal">
-        <summary data-i18n="footer.ftLegalSummary">Mentions légales et confidentialité</summary>
-        <div class="ft-legal-body" data-fill>
-          <p data-i18n="footer.ftLegalBodyP1">Éditrice du site&nbsp;: Nathalie [Nom], entrepreneuse individuelle, [adresse postale], 1000 Bruxelles, Belgique.</p>
-          <p data-i18n="footer.ftLegalBodyP2">Numéro d'entreprise (BCE)&nbsp;: [0000.000.000]. Directrice de la publication&nbsp;: Nathalie [Nom].</p>
-          <p data-i18n="footer.ftLegalBodyP3">Hébergement&nbsp;: [nom de l'hébergeur], [adresse de l'hébergeur].</p>
-          <p data-i18n="footer.ftLegalBodyP4">Ce que vous m'écrivez reste entre nous. Vos messages et vos commandes servent uniquement à vous répondre et à vous livrer&nbsp;; ils ne sont ni partagés ni utilisés à d'autres fins. Ce site ne dépose aucun cookie de suivi. Pour consulter ou effacer vos données, écrivez-moi.</p>
-        </div>
-      </details>
+      <p class="ft-legal"><a data-i18n="footer.ftLegal" href="confidentialite.html">Mentions légales et confidentialité</a></p>
 
       <p class="ft-meta">
         <a data-i18n="footer.ftTop" class="ft-top" href="#hero">Revenir au début du fil</a>
@@ -703,19 +799,19 @@
 </footer>
 <!-- /ws:footer -->
 <aside data-i18n-attr="aria-label:contact.contactBarLabel" class="contact-bar" aria-label="Contacter Nathalie">
-  <p class="cb-who"><span class="cb-name">Nathalie</span><span class="cb-sep" aria-hidden="true"> · </span><span data-i18n="footer.ftPlace" class="cb-place" data-fill>Bruxelles, Belgique</span></p>
+  <p class="cb-who"><span class="cb-name">Nathalie</span><span class="cb-sep" aria-hidden="true"> · </span><span data-i18n="footer.ftPlace" class="cb-place">Bruxelles, Belgique</span></p>
   <ul class="cb-links">
-    <li><a class="cb-mail" href="mailto:nath.fildevie@gmail.com" data-contact-email data-fill>nath.fildevie@gmail.com</a></li>
-    <li><a data-i18n="nav.book" class="cb-write" href="#reserver">Réserver</a></li>
+    <li><a class="cb-mail" href="mailto:nath.fildevie@gmail.com" data-contact-email>nath.fildevie@gmail.com</a></li>
+    <li><a data-i18n="nav.book" class="cb-write" href="#reserver">Prendre contact</a></li>
   </ul>
 </aside>
-<script src="scripts/i18n.js?v=20261225f"></script>
-<script src="scripts/site.js?v=20261225f"></script>
-<script src="scripts/thread.js?v=20261225f"></script>
-<script src="scripts/ateliers.js?v=20261225f"></script>
-<script src="scripts/shop.js?v=20261225f"></script>
-<script src="scripts/contact-ritual.js?v=20261225f"></script>
-<script src="scripts/contact.js?v=20261225f"></script>
-<script src="scripts/footer.js?v=20261225f"></script>
+<script src="scripts/i18n.js?v=20261225v5"></script>
+<script src="scripts/site.js?v=20261225v5"></script>
+<script src="scripts/thread.js?v=20261225v5"></script>
+<script src="scripts/ateliers.js?v=20261225v5"></script>
+<script src="scripts/shop.js?v=20261225v5"></script>
+<script src="scripts/contact-ritual.js?v=20261225v5"></script>
+<script src="scripts/contact.js?v=20261225v5"></script>
+<script src="scripts/footer.js?v=20261225v5"></script>
 </body>
 </html>

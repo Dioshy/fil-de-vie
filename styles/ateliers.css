@@ -277,3 +277,28 @@ html.js #ateliers .at-nav { display: flex; gap: var(--space-4); margin-top: var(
 @media (min-width: 64rem) {
   #ateliers .at-kinds { grid-column: 3 / 11; grid-template-columns: 1fr 1fr; column-gap: var(--cols-gap); }
 }
+
+/* V5: each kind has its line, its examples and its dates; what you leave with comes before the bench */
+#ateliers .at-kind { max-width: 52ch; }
+#ateliers .at-kind .at-kind-sub { margin-bottom: var(--space-2); font-weight: 500; color: var(--accent-2); }
+#ateliers .at-list { margin-top: var(--space-2); font-weight: 300; font-size: var(--t-card); line-height: 1.5; color: var(--muted); }
+#ateliers .at-list li { position: relative; padding: .15rem 0 .15rem 1.1rem; break-inside: avoid; }
+#ateliers .at-list li::before { content: ""; position: absolute; left: 0; top: .85em; width: .5rem; height: 1px; background: var(--accent-2); }
+#ateliers .at-list-2 { columns: 2; column-gap: var(--space-3); }
+#ateliers .at-kind .at-formats { margin-top: var(--space-2); font-size: var(--t-small); font-weight: 400; color: var(--accent-2); }
+#ateliers .at-keep { grid-column: 1 / -1; max-width: 52ch; margin-top: var(--space-5); font-weight: 300; font-size: var(--t-body); line-height: var(--lh-body); }
+#ateliers .at-keep p + p { margin-top: 1.1em; }
+#ateliers .at-keep .at-keep-aside, #ateliers .at-keep .at-keep-bond { font-family: var(--font-display); font-weight: 400; font-size: var(--t-item); line-height: var(--lh-item); color: var(--muted); }
+#ateliers .at-keep .at-keep-bond { margin-top: var(--space-1); font-style: italic; color: var(--accent); }
+@media (min-width: 64rem) { #ateliers .at-keep { margin-left: calc(25% + var(--cols-gap)); } }
+
+/* Several photos on one card: one shows at a time, turned with two small buttons */
+#ateliers [data-gallery] > img { opacity: 0; transition: opacity var(--dur-2) var(--ease-out); }
+#ateliers [data-gallery] > img.is-on { opacity: 1; }
+#ateliers .at-photo::after { z-index: 1; }
+#ateliers .at-gal { display: none; }
+html.js #ateliers .at-gal { position: absolute; right: .5rem; bottom: .5rem; z-index: 2; display: flex; align-items: center; background: color-mix(in srgb, var(--bg) 90%, transparent); font-size: .8125rem; color: var(--ink); }
+#ateliers .at-gal button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; background: none; font-size: 1.125rem; cursor: pointer; }
+#ateliers .at-gal button:hover { color: var(--accent); }
+#ateliers .at-gal button:focus-visible { outline-offset: -3px; }
+#ateliers .at-gal-n { min-width: 2.5rem; text-align: center; font-variant-numeric: lining-nums tabular-nums; }

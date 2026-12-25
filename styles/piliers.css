@@ -30,3 +30,6 @@
   #piliers .pil-list { grid-column: 3 / 12; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--cols-gap); }
   #piliers .pil-manifeste { grid-column: 4 / 10; }
 }
+#piliers .pil-text { margin-top: clamp(3rem, 8vh, 5rem); max-width: 52ch; font-weight: 300; font-size: var(--t-body); line-height: var(--lh-body); }
+#piliers .pil-text + .pil-manifeste { margin-top: var(--space-4); }
+#piliers .pil-manifeste { max-width: 40ch; }

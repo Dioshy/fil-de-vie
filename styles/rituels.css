@@ -37,3 +37,17 @@
   #rituels .rit-note { grid-column: 7 / 12; grid-row: 3; align-self: end; margin-top: 0; margin-bottom: var(--space-5); }
   #rituels .rit-list { grid-column: 3 / 12; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--cols-gap); }
 }
+#rituels .sec-title { max-width: 20ch; }
+#rituels .rit-lead { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--t-item); line-height: var(--lh-quote); }
+#rituels .rit-lead + .sec-intro { margin-top: var(--space-3); }
+#rituels .rit-sub { margin-top: var(--space-6); font-size: var(--t-sub); line-height: var(--lh-sub); }
+#rituels .rit-list { margin-top: var(--space-4); }
+#rituels .rit h4 { margin-bottom: var(--space-1); font-style: italic; font-size: var(--t-item); line-height: var(--lh-item); color: var(--accent); }
+#rituels .rit-ex { color: var(--ink); margin-bottom: var(--space-3); }
+#rituels .rit-ex li { padding: .6rem 0; border-top: 1px solid var(--line); font-size: var(--t-card); line-height: 1.5; }
+#rituels .rit-note p { font-size: var(--t-card); line-height: var(--lh-card); font-style: italic; }
+#rituels .rit-note p + p { margin-top: .8em; }
+@media (min-width: 64rem) {
+  #rituels .rit-sub { grid-column: 3 / 10; }
+  #rituels .rit-figure, #rituels .rit-note { grid-row: 4; }
+}

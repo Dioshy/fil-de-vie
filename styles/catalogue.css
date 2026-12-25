@@ -1,0 +1,30 @@
+/* Les petits fils de mémoire, by material: on the home page and on the shop page */
+.cat { display: grid; gap: var(--space-5) var(--cols-gap); margin-top: var(--space-5); }
+.cat-g h3 { padding-bottom: var(--space-1); border-bottom: 1px solid var(--line); font-style: italic; font-size: var(--t-item); line-height: var(--lh-item); }
+.cat-g li { padding: .7rem 0; border-bottom: 1px solid var(--line); font-weight: 300; font-size: var(--t-card); line-height: 1.4; }
+.cat-g li.has-pic { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: var(--space-2); align-items: center; }
+.cat-pic { display: block; aspect-ratio: 1; overflow: hidden; background: var(--surface); }
+.cat-pic img { width: 100%; height: 100%; object-fit: cover; }
+.cat-title { font-size: var(--t-sub); line-height: var(--lh-sub); }
+.cat-soon { margin-top: var(--space-3); color: var(--muted); }
+@media (min-width: 40rem) {
+  .cat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cat-wide { grid-column: 1 / -1; }
+  .cat-wide ul { columns: 2; column-gap: var(--cols-gap); }
+  .cat-wide li { break-inside: avoid; }
+}
+@media (min-width: 64rem) {
+  #boutique > .cat, .shop-cat { grid-column: 3 / 12; }
+}
+#boutique .bq-list { margin-top: var(--space-5); }
+
+/* The shop page: after the pieces, before how an order goes */
+.shop-page #shop > .shop-cat { grid-row: 6; margin-top: var(--space-5); }
+.shop-page #shop > .cat-band { grid-row: 7; margin-top: var(--space-6); }
+.shop-page #shop > .shop-note { grid-row: 8; }
+.cat-band { max-width: 52ch; padding-left: var(--space-3); border-left: 1px solid var(--accent-2); }
+.cat-band h2 { font-size: var(--t-sub); line-height: var(--lh-sub); }
+.cat-band p { margin-top: var(--space-2); font-weight: 300; font-size: var(--t-body); line-height: var(--lh-body); }
+.cat-band .cat-band-q { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: var(--t-item); line-height: var(--lh-quote); }
+.cat-band .cat-band-ask { font-size: var(--t-small); color: var(--muted); }
+.cat-band a { color: var(--ink); text-underline-offset: .3em; }
