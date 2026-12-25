@@ -240,3 +240,25 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #ce-qui-reste .cqr-photo { grid-column: 2 / -1; justify-self: stretch; width: auto; aspect-ratio: 5 / 2; margin-top: clamp(3rem, 9vh, 6rem); }
 @media (min-width: 48rem) { #ce-qui-reste .cqr-photo { aspect-ratio: 18 / 5; justify-self: center; width: min(100%, 52rem); } }
 @media (min-width: 64rem) { #ce-qui-reste .cqr-photo { grid-column: 3 / -1; } }
+/* Rituals: the heart of pebbles beside the examples, at the same height; below, the words and two more
+   photographs. Soft edges, like the pictures of the wishes */
+#rituels .rit-mosaic { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); margin-top: var(--space-5); }
+#rituels .rit-mosaic > * { grid-column: auto; grid-row: auto; margin: 0; }
+#rituels .rit-mosaic .rit-photo { width: 100%; max-width: 24rem; margin-inline: auto; aspect-ratio: 4 / 3; background: none; }
+#rituels .rit-mosaic .rit-heart .rit-photo { aspect-ratio: 1; }
+#rituels .rit-mosaic .rit-photo img {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+  mask-composite: intersect;
+}
+#rituels .rit-mosaic .rit-caption { text-align: center; }
+@media (min-width: 64rem) {
+  #rituels .rit-mosaic { grid-column: 3 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto; gap: 0 var(--space-3); }
+  #rituels .rit-heart { display: grid; grid-row: 1 / span 2; grid-template-rows: subgrid; }
+  #rituels .rit-mosaic .rit-photo { max-width: none; }
+  #rituels .rit-mosaic .rit-heart .rit-photo { position: relative; aspect-ratio: auto; height: 100%; }
+  #rituels .rit-heart .rit-photo img { position: absolute; top: 0; left: 50%; width: auto; max-width: 100%; height: 100%; aspect-ratio: 1; transform: translateX(-50%); }
+  #rituels .rit-mosaic > .ex { grid-column: 2 / -1; grid-row: 1; }
+  #rituels .rit-mosaic > :is(.rit-note, .rit-figure:not(.rit-heart)) { grid-row: 3; margin-top: var(--space-4); }
+}
