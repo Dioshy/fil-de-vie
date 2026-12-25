@@ -15,8 +15,8 @@
   font-size: var(--t-item);
   line-height: var(--lh-item);
 }
-#rituels .rit p { font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
-#rituels .rit-note { margin-top: var(--space-5); max-width: 52ch; font-weight: 300; font-size: var(--t-body); line-height: var(--lh-body); color: var(--muted); }
+#rituels .rit p { font-weight: 400; font-size: var(--t-card); line-height: var(--lh-card); }
+#rituels .rit-note { margin-top: var(--space-5); max-width: 52ch; font-weight: 400; font-size: var(--t-body); line-height: var(--lh-body); color: var(--muted); }
 /* A heart of pebbles on the sand, beside the closing note */
 #rituels .rit-figure { margin: var(--space-6) 0 0; }
 #rituels .rit-photo {
@@ -27,7 +27,7 @@
 #rituels .rit-caption {
   margin-top: var(--space-1);
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--t-small);
   color: var(--muted);
 }

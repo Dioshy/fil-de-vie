@@ -3,7 +3,7 @@
 .legal-text { max-width: 62ch; }
 .legal-text h2 { margin-top: var(--space-5); font-size: var(--t-sub); line-height: var(--lh-sub); }
 .legal-text h3 { margin-top: var(--space-4); font-style: italic; font-size: var(--t-minor); line-height: var(--lh-minor); }
-.legal-text p, .legal-text li { margin-top: var(--space-2); font-weight: 300; font-size: var(--t-card); line-height: var(--lh-card); }
+.legal-text p, .legal-text li { margin-top: var(--space-2); font-weight: 400; font-size: var(--t-card); line-height: var(--lh-card); }
 .legal-text h3 + p { margin-top: var(--space-1); }
 .legal-text li { padding-left: var(--space-2); border-left: 1px solid var(--line); }
 .legal-text strong { font-weight: 500; }

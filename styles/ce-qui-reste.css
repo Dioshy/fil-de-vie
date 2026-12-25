@@ -106,7 +106,7 @@ html.js #ce-qui-reste .cqr-tie { --cqr-knot-x: 44%; }
   max-width: 52ch;
   margin-top: clamp(3rem, 9vh, 6rem);
 }
-#ce-qui-reste .cqr-text p { font-size: var(--t-body); font-weight: 300; line-height: var(--lh-body); }
+#ce-qui-reste .cqr-text p { font-size: var(--t-body); font-weight: 400; line-height: var(--lh-body); }
 #ce-qui-reste .cqr-text p + p { margin-top: 1.1em; }
 #ce-qui-reste .cqr-text .cqr-aside {
   margin-top: var(--space-4);
@@ -145,13 +145,14 @@ html.js #ce-qui-reste .cqr-tie { --cqr-knot-x: 44%; }
 
 /* Wide: the full 12 columns. The heading breaks out of the letter column, the rest descends diagonally. */
 @media (min-width: 64rem) {
-  #ce-qui-reste { --cqr-gap: var(--cols-gap); grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  #ce-qui-reste .cqr-thread { left: calc(var(--gutter) + var(--col) + var(--cqr-gap)); width: var(--col); }
+  #ce-qui-reste { --cqr-gap: var(--cols-gap); grid-template-columns: var(--grid); }
+  #ce-qui-reste > * { --col: calc((100cqi - 11 * var(--cqr-gap) - var(--rail)) / 10); }
+  #ce-qui-reste .cqr-thread { left: calc(var(--gutter) + var(--cqr-gap)); width: var(--rail); }
   #ce-qui-reste .cqr-rail { grid-column: 2; }
   #ce-qui-reste .cqr-label { grid-column: 3 / 9; }
   #ce-qui-reste .cqr-title { grid-column: 3 / 13; }
   #ce-qui-reste .cqr-b { padding-left: calc(3 * (var(--col) + var(--cqr-gap))); }
-  #ce-qui-reste .cqr-tie { --cqr-knot-x: calc(-1 * (var(--cqr-gap) + var(--col) / 2)); }
+  #ce-qui-reste .cqr-tie { --cqr-knot-x: calc(-1 * (var(--cqr-gap) + var(--rail) / 2)); }
   html.js #ce-qui-reste .cqr-tie { --cqr-knot-x: calc(4.5 * (var(--col) + var(--cqr-gap))); }
   #ce-qui-reste .cqr-knot { width: 4.5rem; height: 4.5rem; margin: -2.25rem 0 0 -2.25rem; }
   #ce-qui-reste .cqr-photo { grid-column: 3 / 7; justify-self: stretch; width: auto; }

@@ -1,0 +1,106 @@
+/* The one model for text, loaded last, the same on every page.
+   Titles: Instrument Serif, upright, red (section, sub-title, item: three sizes).
+   Text:   Hanken Grotesk 400, one size, one colour. Bold is the only emphasis.
+   Quotes: Instrument Serif italic, and nothing else is italic.
+   Links to go further: .go, plain underlined words, never a box.
+   Width:  the text fills the page; long letters run in two columns on wide screens. */
+
+/* ---- Titles ---- */
+.sec-title em, #accompagnement .acc-when, #accompagnement .acc-more-list h4, #accompagnement .acc-first-meta dd,
+#ateliers .at-work h3, #ateliers .at-kind h3, #piliers .pil-title, #nathalie .nat-hands li span,
+#rituels .rit h4, .cat-g h3, .legal-text h3, #ce-qui-reste .cqr-b { font-style: normal; }
+
+/* ---- Text ---- */
+p, li, dd, dt, figcaption, label { font-weight: 400; }
+#hero .hero-letter, #hero .hero-place, .sec-intro,
+#nathalie .nat-hands li, #nathalie .nat-quote .nat-quote-lead,
+#accompagnement .acc-ideas li, #accompagnement .acc-eg, #accompagnement #souhaits .sw-made, #accompagnement .acc-first-meta dd,
+#ateliers .at-list, #ateliers .at-meta, #ateliers .at-meta dt, #ateliers .at-meta dd, #ateliers .at-kind .at-kind-sub, #ateliers .at-kind .at-formats,
+#ateliers .at-keep .at-keep-aside, #accompagnement #souhaits .sw-aside,
+#rituels .rit-lead, #rituels .rit-ex li, #rituels .rit-note, #rituels .rit-note p,
+.cat-g li, .cat-soon, .cat-band .cat-band-ask, .shop-hand, .shop-state, .shop-how p, .shop-custom,
+#contact .ct-note, #contact .ct-field label, #contact .ct-field label span,
+#footer .ft-regards, #footer .ft-role, #footer .ft-place, #footer .ft-last {
+  font-family: var(--font-body);
+  font-style: normal;
+  font-weight: 400;
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  letter-spacing: 0;
+  color: var(--ink);
+}
+#accompagnement .acc-body > .acc-two .acc-eg, #accompagnement .acc-first-meta dt, #ateliers .at-meta dt, #ateliers .at-kind .at-kind-sub { font-weight: 700; font-size: var(--t-body); color: var(--ink); }
+#accompagnement .acc-first-tag, #piliers .pil-n { font: 400 var(--t-body)/var(--lh-body) var(--font-body); letter-spacing: 0; text-transform: none; color: var(--ink); }
+#nathalie .nat-photo figcaption, #accompagnement .acc-photo figcaption, #rituels .rit-caption, #contact .ct-caption { font-style: normal; }
+
+/* ---- Links to go further ---- */
+.go, #ateliers .at-ask, #boutique .bq-more {
+  display: inline-flex; align-items: center; min-height: 2.75rem;
+  font: 400 var(--t-body)/1.3 var(--font-body); color: var(--ink);
+  text-decoration: underline 1px color-mix(in srgb, var(--ink) 40%, transparent); text-underline-offset: .4em;
+  transition: color var(--dur-1) var(--ease-out), text-decoration-color var(--dur-1) var(--ease-out);
+}
+.go:hover, .go:focus-visible, #ateliers .at-ask:hover, #boutique .bq-more:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+/* ---- Opening ---- */
+#hero .hero-lede, #hero .hero-letter, #hero .hero-foot { max-width: none; }
+#hero .hero-letter > p { text-wrap: wrap; }
+#hero .hero-services { gap: .1rem .6rem; font-weight: 700; font-size: var(--t-body); line-height: var(--lh-body); letter-spacing: 0; text-transform: none; color: var(--ink); }
+#hero .hero-services li { font-weight: 700; }
+#hero .hero-actions { gap: 0 var(--space-4); margin-top: var(--space-1); }
+
+/* ---- Width ---- */
+.sec > .sec-head, .sec-title, .sec-intro, #nathalie .nat-text, #nathalie .nat-why, #nathalie .nat-hands, #nathalie .nat-after, #nathalie .nat-quote,
+#piliers .pil, #piliers .pil-text, #piliers .pil-manifeste, #rituels .rit, #rituels .rit-note, #rituels .sec-title,
+#accompagnement :is(.acc-head, .acc-title, .acc-intro, .acc-first, .acc-first > p:not(.acc-first-tag), .acc-more-intro, .acc-more-list li, .acc-trajet-intro, .acc-body p, .acc-ideas, .acc-frame-p, .acc-frame ul),
+#ateliers :is(.at-head, .at-kind, .at-keep, .at-note),
+#contact .ct-letter, #contact .ct-form, #contact .ct-note, #contact .ct-label + .ct-title,
+#footer .ft-close p, #footer .ft-ps, .cat-band, .shop-note, .shop-state, .legal-text { max-width: none; }
+.sec-intro, #accompagnement p, #ateliers p, #nathalie p, #piliers p, #rituels p, #contact p, #footer p { text-wrap: wrap; }
+
+@media (min-width: 64rem) {
+  #hero .hero-title, #hero .hero-lede, #hero .hero-letter, #hero .hero-foot,
+  .sec > .sec-head, .legal-page .legal-text,
+  #nathalie :is(.nat-text, .nat-why, .nat-hands, .nat-after, .nat-quote),
+  #piliers :is(.pil-list, .pil-text, .pil-manifeste),
+  #accompagnement :is(.acc-head, .acc-first, .acc-more, .acc-frame, .acc-trajet-intro), #accompagnement > .acc-sub,
+  #accompagnement .acc-step:nth-child(n) .acc-body,
+  #ateliers :is(.at-head, .at-kinds, .at-note),
+  #rituels :is(.rit-list, .rit-sub), #boutique > .cat, .shop-cat, .shop-page #shop > :is(.cat-band, .shop-note, .shop-grid),
+  #contact :is(.ct-letter, .ct-form, .ct-note, .ct-label), #footer :is(.ft-close, .ft-ps) { grid-column: 3 / -1; }
+
+  /* Long letters: two columns, so the lines stay easy to read */
+  #nathalie .nat-text, #ateliers .at-keep, #contact .ct-letter, .legal-text { columns: 2; column-gap: var(--space-5); }
+  #nathalie .nat-why { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--space-5); }
+  #nathalie .nat-why h3 { grid-column: 1 / -1; }
+  #nathalie .nat-why p + p { margin-top: 0; }
+  #nathalie .nat-hands ul { column-gap: var(--space-5); }
+  #ateliers .at-keep { margin-left: 0; }
+  #ateliers .at-keep p { break-inside: avoid; }
+  #ateliers .at-kinds { column-gap: var(--space-5); }
+  #contact .ct-letter p { break-inside: avoid; }
+  #contact .ct-letter p + p { margin-top: 0; break-before: column; }
+  .legal-text h2 { column-span: all; }
+  .legal-text h3 { break-after: avoid; }
+  .legal-text p, .legal-text li { break-inside: avoid; }
+
+  /* The journey: every step on the same line, its text on the left, its examples on the right */
+  #accompagnement .acc-step:nth-child(n) > .acc-knot { grid-column: 2; justify-self: center; margin-left: 0; }
+  #accompagnement .acc-two { display: grid; grid-template-columns: 1.15fr 1fr; column-gap: var(--space-5); }
+  #accompagnement .acc-egs .acc-eg { margin-top: 0; }
+  #accompagnement .acc-photo { max-width: none; aspect-ratio: 5 / 2; }
+  #souhaits .sw-list:first-child { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-4); }
+  #souhaits .sw-list:first-child .sw-wish { grid-template-columns: 1fr; gap: var(--space-2); }
+  #souhaits .sw-list:first-child .sw-photo { width: 10rem; }
+
+  #nathalie .nat-photo { grid-column: 5 / 11; aspect-ratio: 16 / 10; }
+  #rituels .rit-figure { grid-column: 3 / 7; }
+  #rituels .rit-note { grid-column: 7 / -1; align-self: start; margin: var(--space-6) 0 0; }
+  #contact .ct-form { grid-template-columns: 1fr 1fr; column-gap: var(--space-5); }
+  #contact .ct-form > :not(.ct-field:nth-child(-n+2)) { grid-column: 1 / -1; }
+}
+#accompagnement .acc-two p + p { margin-top: 1em; }
+#accompagnement .acc-first .go { margin-top: var(--space-2); }
+#hero .hero-actions { column-gap: var(--space-3); }
+#souhaits .sw-wish { align-content: start; }
+@media (max-width: 63.99rem) { #accompagnement .acc-egs { margin-top: var(--space-3); } }
