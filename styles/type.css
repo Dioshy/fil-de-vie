@@ -88,10 +88,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
   #accompagnement .acc-step:nth-child(n) > .acc-knot { grid-column: 2; justify-self: center; margin-left: 0; }
   #accompagnement .acc-two { display: grid; grid-template-columns: 1.15fr 1fr; column-gap: var(--space-5); }
   #accompagnement .acc-egs .acc-eg { margin-top: 0; }
-  #accompagnement .acc-photo { max-width: none; aspect-ratio: 5 / 2; }
   #souhaits .sw-list:first-child { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-4); }
-  #souhaits .sw-list:first-child .sw-wish { grid-template-columns: 1fr; gap: var(--space-2); }
-  #souhaits .sw-list:first-child .sw-photo { width: 10rem; }
 
   #rituels .rit-figure { grid-column: 3 / 7; }
   #rituels .rit-note { grid-column: 7 / -1; align-self: start; margin: var(--space-6) 0 0; }
@@ -101,7 +98,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #accompagnement .acc-two p + p { margin-top: 1em; }
 #accompagnement .acc-first .go { margin-top: var(--space-2); }
 #hero .hero-actions { column-gap: var(--space-3); }
-#souhaits .sw-wish { align-content: start; }
 @media (max-width: 63.99rem) { #accompagnement .acc-egs { margin-top: var(--space-3); } }
 /* The shop's bar also holds the basket: tighter on small laptops, so nothing runs off the edge */
 @media (min-width: 64rem) and (max-width: 78rem) {
@@ -162,3 +158,15 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 @media (min-width: 64rem) { #accompagnement .acc-egs { align-self: start; } }
 #ateliers .at-kinds > * { min-width: 0; }
 @media (max-width: 39.99rem) { #ateliers .at-list-2 { columns: 1; } .ex { padding: var(--space-2); } }
+
+/* A short horizontal thread with its knot: one part ends, another begins */
+.thread-rule { display: block; width: min(19rem, 80%); margin: var(--space-5) auto; overflow: visible; }
+.thread-rule path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; }
+#souhaits { margin-top: 0; }
+
+/* The wishes: the words first, the picture under them (or beside, on the right), there to support them */
+#souhaits .sw-wish { grid-template-columns: 1fr; grid-template-rows: 1fr auto; gap: var(--space-2); }
+#souhaits .sw-photo { width: 10rem; }
+#souhaits .sw-further { display: grid; gap: var(--space-3); }
+@media (min-width: 40rem) { #souhaits .sw-further { grid-template-columns: minmax(0, 1fr) 10rem; gap: var(--space-5); } }
+#accompagnement #souhaits .sw-further .sw-made + p { margin-top: var(--space-2); }
