@@ -7,9 +7,9 @@
       "ogDescription": "Gisteren eren. Vandaag verwelkomen. Morgen creëren."
     },
     "shop": {
-      "title": "De winkel · Fil de vie",
-      "description": "Les petits fils de mémoire: zachte, troostende, handgemaakte spullen om het herinneren thuis voort te zetten.",
-      "ogTitle": "De winkel · Fil de vie"
+      "title": "De winkel “Petits fils de mémoire” · Fil de vie",
+      "description": "“Petits fils de mémoire”: zachte, troostende, handgemaakte spullen om het herinneren thuis voort te zetten.",
+      "ogTitle": "De winkel “Petits fils de mémoire” · Fil de vie"
     },
     "legal": {
       "title": "Privacy en juridische vermeldingen · Fil de vie",
@@ -27,7 +27,7 @@
     "shop": "De winkel",
     "book": "Contact opnemen",
     "languageLabel": "Taal",
-    "shopLong": "De winkel <small translate=\"no\">Petits fils de mémoire</small>",
+    "shopLong": "De winkel <small translate=\"no\">“Petits fils de mémoire”</small>",
     "contact": "Contact"
   },
   "hero": {
@@ -43,7 +43,7 @@
     "heroBtn": "Een kennismakingssessie boeken",
     "heroNext": "De begeleiding ontdekken",
     "heroAteliers": "De ateliers ontdekken",
-    "heroBoutique": "De winkel met petits fils de mémoire ontdekken"
+    "heroBoutique": "De winkel “Petits fils de mémoire” ontdekken"
   },
   "nathalie": {
     "secTitle": "Luisteren en maken.",
@@ -253,10 +253,10 @@
     "note2": "Elk ritueel wordt vrij gekozen en aangepast aan ieders overtuiging en gevoeligheid."
   },
   "boutique": {
-    "label": "De winkel · Les petits fils de mémoire",
+    "label": "De winkel “Petits fils de mémoire”",
     "secTitle": "Small comforts for heavy hearts",
-    "secIntro": "Les petits fils de mémoire: zachte, troostende, handgemaakte spullen om het herinneren thuis voort te zetten, elk met een kaartje dat de symboliek uitlegt.",
-    "bqMore": "Alle stukken in de winkel bekijken",
+    "secIntro": "“Petits fils de mémoire”: zachte, troostende, handgemaakte spullen om het herinneren thuis voort te zetten, elk met een kaartje dat de symboliek uitlegt.",
+    "bqMore": "Alle stukken in de winkel “Petits fils de mémoire” bekijken",
     "catLabel": "De artikelen, per materiaal",
     "soon": "Beschrijvingen en prijzen volgen. Spreekt iets u aan? Schrijf me.",
     "papier": "Papier",
@@ -518,7 +518,7 @@
     "c2h": "Hosting",
     "c2": "Railway Corporation, 548 Market St, Suite 68956, San Francisco, California 94104, Verenigde Staten. De site en de gegevens worden gehost in de regio Amsterdam.",
     "c3h": "Intellectuele eigendom",
-    "c3": "De teksten, foto's, illustraties, creaties en beelden van deze site (inclusief de collectie “Les petits fils de mémoire”) zijn beschermd. Ze mogen niet gereproduceerd of gebruikt worden zonder mijn schriftelijke toestemming. Foto's en ontwerp van de site: Captisanima, Dorian Nicolas; sommige foto's komen van Unsplash.",
+    "c3": "De teksten, foto's, illustraties, creaties en beelden van deze site (inclusief de collectie “Petits fils de mémoire”) zijn beschermd. Ze mogen niet gereproduceerd of gebruikt worden zonder mijn schriftelijke toestemming. Foto's en ontwerp van de site: Captisanima, Dorian Nicolas; sommige foto's komen van Unsplash.",
     "c4h": "Aard van de begeleiding",
     "c4": "Fil de vie biedt coaching, creatieve ateliers en symbolische rituelen aan. Deze diensten vervangen geen therapie en geen medische of psychologische opvolging, en leiden niet tot een diagnose.",
     "c5h": "Toepasselijk recht",
