@@ -173,3 +173,5 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #accompagnement > .thread-rule { grid-column: 2; margin-block: var(--space-6) 0; }
 #accompagnement > .thread-rule + .acc-sub { margin-top: var(--space-5); }
 @media (min-width: 64rem) { #accompagnement > .thread-rule { grid-column: 3 / -1; } }
+/* The same little knot, between two ideas in a sentence */
+.nd { display: inline-block; width: .85rem; height: 1.25rem; margin: 0 .15rem; vertical-align: -.25rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -21 28 42' fill='none' stroke='%239e3b2e' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 -19 C 0 -8, 12 -11, 11 0 C 10 9, -9 10, -10 1 C -11 -8, 3 -9, 0 2 L 0 19'/%3E%3C/svg%3E") center / contain no-repeat; }
