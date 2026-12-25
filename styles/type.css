@@ -170,3 +170,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #souhaits .sw-further { display: grid; gap: var(--space-3); }
 @media (min-width: 40rem) { #souhaits .sw-further { grid-template-columns: minmax(0, 1fr) 10rem; gap: var(--space-5); } }
 #accompagnement #souhaits .sw-further .sw-made + p { margin-top: var(--space-2); }
+#accompagnement > .thread-rule { grid-column: 2; margin-block: var(--space-6) 0; }
+#accompagnement > .thread-rule + .acc-sub { margin-top: var(--space-5); }
+@media (min-width: 64rem) { #accompagnement > .thread-rule { grid-column: 3 / -1; } }
