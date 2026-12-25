@@ -14,6 +14,7 @@
                           at that element, sized by data-thread-knot-size (-narrow); if the knot cannot
                           clear the text it slides along the rail, then falls back to the icon
                           (data-thread-bead). A knot gives one small cinch the first time it is tied.
+   data-thread-tie="heart" (with data-thread-span) the crossing is one soft loop in the shape of a heart.
    Elements with data-fade-after="<knot id>" appear once that knot is tied.
    The line is drawn exactly as far as the reader: to 60% down the screen.
 
@@ -305,7 +306,46 @@
         if (tie && a.dataset.threadTieNarrow === "rail") railKnot(e, tie, rx, b.t + b.h / 2, sizeOf(a, true), Math.max(0, lv - (W >= min ? 1 : 0)));
       } else if (kind === "knot") {
         const cx = (b.l + b.r) / 2, cy = (b.t + b.b) / 2, R = Math.min(b.h / 2, 26);
-        if (span && tie) {
+        if (span && tie === "heart" && lvOf(a) < 6) {
+          // The line leaves the gutter on a wide round bend, loops into a heart between the two titles, and
+          // comes back under itself. No corner anywhere: every segment starts the way the last one ended.
+          const here = env.obst.filter((o) => o.sec === e.sec && !o.pic && !o.el.contains(a) && o.r > cx - 60 && o.l < cx + 60);
+          const gapT = Math.max(span.t, ...here.filter((o) => o.b <= cy + 1).map((o) => o.b));
+          const gapB = Math.min(span.b, ...here.filter((o) => o.t >= cy - 1).map((o) => o.t));
+          const h = Math.max(28, Math.min(74, (gapB - gapT - 32) / 1.8)) * 0.9 ** lvOf(a), w = h * 0.56;
+          const ty = (gapT + gapB) / 2 + h * 0.1; // the heart's tip, where the line crosses itself
+          const P = (x, y) => ({ x: cx + x * w, y: ty + y * h });
+          const yIn = ty - h * 0.1, yOut = ty + h * 0.8;
+          const r = Math.min(56, (cx - w - rx) * 0.4), Q = r * (1 - QUARTER);
+          const x0 = rx + r, x1 = cx - w * 0.4, s0 = Math.max(lastY + 1, yIn - r);
+          rail(lastY, s0);
+          pts.push({ x: rx, y: s0, v: true });
+          const p0 = pts.length - 1;
+          pts.push(
+            { x: x0, y: yIn, fx: [{ x: rx, y: yIn - Q }, { x: rx + Q, y: yIn }] },
+            { ...P(0, 0), fx: [{ x: x0 + (cx - x0) * 0.4, y: yIn }, P(-1.5, 0.93)] },
+          );
+          const g0 = pts.length - 1;
+          pts.push(
+            { ...P(1, -0.7), fx: [P(0.5, -0.31), P(1, -0.46)] },
+            { ...P(0.52, -1), fx: [P(1, -0.88), P(0.8, -1)] },
+            { ...P(0, -0.74), fx: [P(0.2, -1), P(0.1, -0.74)] },
+            { ...P(-0.52, -1), fx: [P(-0.1, -0.74), P(-0.2, -1)] },
+            { ...P(-1, -0.7), fx: [P(-0.8, -1), P(-1, -0.88)] },
+            { ...P(0, 0), fx: [P(-1, -0.46), P(-0.5, -0.31)] },
+          );
+          const g = { p0: g0, p1: pts.length - 1 };
+          pts.push(
+            { ...P(0.72, 0.5), fx: [P(0.4, 0.25), P(0.72, 0.33)] },
+            { x: x1, y: yOut, fx: [P(0.72, 0.72), P(0.25, 0.8)] },
+            { x: x0, y: yOut, fx: [{ x: x1 - (x1 - x0) * 0.35, y: yOut }, { x: x0 + (x1 - x0) * 0.35, y: yOut }] },
+            { x: rx, y: yOut + r, v: true, fx: [{ x: rx + Q, y: yOut }, { x: rx, y: yOut + Q }] },
+          );
+          tieAt.push({ el: a, idx: g.p1, g });
+          feats.push({ a, kind: "knot", sec: e.sec, k: gRange(g), i0: p0 * SUB, i1: (pts.length - 1) * SUB });
+          lastY = yOut + r;
+          baseX = rx;
+        } else if (span && tie) {
           // K3: the crossing, refined: legs run through the gap, the knot is tied between them
           let lv = lvOf(a);
           // The gap is measured between the text itself (the boxes of the lines above and below), not from
