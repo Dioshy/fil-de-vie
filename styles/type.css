@@ -268,9 +268,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 .cat-g { position: relative; }
 .cat-knot { position: absolute; top: .1em; left: calc(-1 * (var(--space-2) + .875rem)); width: 1.75rem; height: 1.75rem; margin-left: -.875rem; overflow: visible; }
 .cat-knot path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; }
-.cat-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); margin-top: var(--space-3); }
-.cat-cards img { width: 100%; height: auto; }
-@media (min-width: 40rem) { .cat-cards { grid-template-columns: repeat(4, minmax(0, 11rem)); } }
 @media (min-width: 64rem) {
   #boutique > .cat-build, .shop-cat > .cat-build { grid-column: 3 / -1; }
   .cat-knot { left: calc(-1 * (var(--cols-gap) + var(--rail) / 2)); }
