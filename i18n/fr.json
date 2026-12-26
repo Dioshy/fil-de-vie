@@ -407,8 +407,8 @@
   },
   "contact": {
     "honeypot": "Ne pas remplir",
-    "ctPhotoLabel": "Photo : deux mains posées l'une dans l'autre, sur un drap gris",
-    "ctCaption": "Une main tendue, et tout le temps qu'il faut.",
+    "ctPhotoLabel": "Photo : le soleil se couche derrière un champ, sous un grand arbre",
+    "ctCaption": "Tout le temps qu'il faut.",
     "ctTitle": "Une question, réserver une première séance ou un atelier ? Écrivez-moi.",
     "ctLetterP2": "Si écrire est « de trop », si vous ne savez pas quoi dire ou par où commencer, laissez-moi simplement ci-dessous votre prénom et un moyen de vous joindre, c'est assez pour que je vous réponde.",
     "ctLetterP3": "C'est moi qui lis, et c'est moi qui écris en retour. Ensuite on se parle, au téléphone ou autour d'une table, et rien ne vous engage.",
@@ -440,7 +440,7 @@
   "footer": {
     "ftCloseP1": "Vous n'avez rien à décider aujourd'hui. Cette page restera là, et moi aussi : dans trois semaines, dans six mois, le jour où l'envie de faire quelque chose de vos mains reviendra.",
     "ftRegards": "Avec douceur,",
-    "ftRole": "<span translate=\"no\">Fil de vie</span>, accompagnement du deuil, coaching, ateliers créatifs",
+    "ftRole": "<span translate=\"no\">Fil de vie</span><span class=\"ft-serv\">Accompagnement du deuil et des transitions de vie</span> <span class=\"ft-serv\">Coaching</span> <span class=\"ft-serv\">Ateliers créatifs et de partage</span> <span class=\"ft-serv\">Rituels</span> <span class=\"ft-serv\">Objets « Petits fils de mémoire »</span>",
     "ftPlace": "Bruxelles, Belgique",
     "ftLinksA": {
       "ecrireNathalie": "Écrire à Nathalie",
