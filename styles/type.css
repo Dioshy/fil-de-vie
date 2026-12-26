@@ -369,5 +369,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #piliers .says { margin-top: var(--space-6); }
 #accompagnement .acc-more-list .say { float: none; width: auto; margin: var(--space-3) 0 0; padding: .5rem 0 .5rem 1.9rem; }
 #accompagnement .acc-more-list .say svg { left: 0; width: 1.4rem; }
-#accompagnement > .thread-rule { grid-column: 2; }
+#accompagnement > .thread-rule { grid-column: 2; margin-block: var(--space-6) 0; }
+#accompagnement > .thread-rule + .acc-sub { margin-top: var(--space-5); }
 @media (min-width: 64rem) { #accompagnement > .thread-rule { grid-column: 3 / -1; } }
