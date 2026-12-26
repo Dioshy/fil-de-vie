@@ -329,7 +329,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-sky { grid-column: 2; justify-self: center; width: min(100%, 17rem); margin: var(--space-5) 0 0; }
 @media (min-width: 40rem) { #nathalie .nat-sky { width: 21rem; } }
 @media (min-width: 64rem) { #nathalie .nat-sky { grid-column: 3 / -1; } }
-#nathalie :is(.nat-me, .nat-sky) img {
+:is(.nat-me, .nat-sky, .at-pic) img {
   position: static; display: block; width: 100%; height: auto; 
   -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-composite: source-in;
@@ -376,3 +376,11 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* The signature: the same five services as at the start of the site, a line each */
 #footer .ft-role { max-width: none; margin-bottom: .6rem; }
 #footer .ft-serv { display: block; font-weight: 700; }
+/* Macrame feathers, beside the creative workshops */
+#ateliers .at-pic { width: 100%; margin-top: var(--space-3); }
+@media (min-width: 64rem) {
+  #ateliers .at-kinds { grid-template-rows: auto 1fr; }
+  #ateliers .at-kind:nth-child(1) { grid-area: 1 / 1; }
+  #ateliers .at-kind:nth-child(2) { grid-area: 1 / 2 / span 2 / auto; }
+  #ateliers .at-pic { grid-area: 2 / 1; align-self: center; margin-top: 0; }
+}
