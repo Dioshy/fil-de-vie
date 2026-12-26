@@ -385,3 +385,5 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-listen { display: flow-root; }
 #nathalie .nat-pic { width: min(100%, 14rem); margin: .5rem auto var(--space-2); }
 @media (min-width: 40rem) { #nathalie .nat-pic { float: left; width: min(46%, 14rem); margin: .25rem var(--space-3) .5rem 0; } }
+/* Thread drawings above the three pillars */
+#piliers .pil-pic { display: block; width: 7rem; height: auto; margin: 0 0 var(--space-1); overflow: visible; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
