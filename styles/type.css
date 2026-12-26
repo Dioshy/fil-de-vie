@@ -372,3 +372,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #accompagnement > .thread-rule { grid-column: 2; margin-block: var(--space-6) 0; }
 #accompagnement > .thread-rule + .acc-sub { margin-top: var(--space-5); }
 @media (min-width: 64rem) { #accompagnement > .thread-rule { grid-column: 3 / -1; } }
+#contact .ct-photo img { object-position: 50% 78%; }
+/* The signature: the same five services as at the start of the site, a line each */
+#footer .ft-role { max-width: none; margin-bottom: .6rem; }
+#footer .ft-serv { display: block; font-weight: 700; }
