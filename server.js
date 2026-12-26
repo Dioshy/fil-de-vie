@@ -63,6 +63,15 @@ if (!db.products) {
   save("products");
 }
 
+// The three example pieces of the first version are not Nathalie's: never for sale while they still carry
+// their example text. They stay in the admin as drafts, where she can delete them.
+{
+  const examples = new Set(["Pendentif goutte, verre ambre", "Petit vitrail à suspendre, feuille", "Boucles d'oreilles, verre bleu nuit"]);
+  const shown = db.products.filter((p) => p.status === "published" && examples.has(p.name) && /Exemple à remplacer/.test(p.description));
+  for (const p of shown) { p.status = "draft"; p.featured = false; }
+  if (shown.length) save("products");
+}
+
 /* ---------- admin password and sessions ---------- */
 
 const sha = (s) => crypto.createHash("sha256").update(String(s)).digest();
