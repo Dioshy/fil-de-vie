@@ -379,8 +379,9 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* Macrame feathers, beside the creative workshops */
 #ateliers .at-pic { width: 100%; margin-top: var(--space-3); }
 @media (min-width: 64rem) {
-  #ateliers .at-kinds { grid-template-rows: auto 1fr; }
+  #ateliers .at-kinds { grid-template-rows: auto 1fr auto; }
   #ateliers .at-kind:nth-child(1) { grid-area: 1 / 1; }
   #ateliers .at-kind:nth-child(2) { grid-area: 1 / 2 / span 2 / auto; }
-  #ateliers .at-pic { grid-area: 2 / 1; align-self: center; margin-top: 0; }
+  #ateliers .at-pic { grid-area: 2 / 1 / span 2 / auto; align-self: center; margin-top: 0; }
+  #ateliers .at-pic--done { grid-area: 3 / 2; margin-top: var(--space-2); }
 }
