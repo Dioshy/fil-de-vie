@@ -271,12 +271,12 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 .cat .cat-g li:not(:last-child)::after { content: "\2002·\2002"; color: var(--accent); font-weight: 700; }
 .cat-knot { position: absolute; top: .75rem; left: calc(-1 * (var(--space-2) + .875rem)); width: 1.75rem; height: 1.75rem; margin-left: -.875rem; overflow: visible; }
 .cat-knot path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; }
-@media (min-width: 40rem) { .cat-made { grid-template-columns: repeat(4, minmax(0, 1fr)); } .cat .cat-g { grid-template-columns: 12rem minmax(0, 1fr); } }
+@media (min-width: 40rem) { .cat-made { grid-template-columns: repeat(3, minmax(0, 1fr)); } .cat .cat-g { grid-template-columns: 12rem minmax(0, 1fr); } }
 @media (min-width: 64rem) {
   #boutique > .cat-build { grid-column: 3 / -1; }
   .cat-knot { left: calc(-1 * (var(--cols-gap) + var(--rail) / 2)); }
 }
-@media (min-width: 80rem) { .cat-made { grid-template-columns: repeat(8, minmax(0, 1fr)); } .cat-made span { font-size: .9375rem; } }
+@media (min-width: 80rem) { .cat-made { grid-template-columns: repeat(9, minmax(0, 1fr)); } .cat-made span { font-size: .9375rem; } }
 /* The workshops all fit in the page: three to a row, the rest below; pictures, titles, words and boxes
    each on the same line across a row */
 #ateliers .at-bench { margin-right: 0; }
@@ -379,9 +379,8 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* Macrame feathers, beside the creative workshops */
 #ateliers .at-pic { width: 100%; margin-top: var(--space-3); }
 @media (min-width: 64rem) {
-  #ateliers .at-kinds { grid-template-rows: auto 1fr auto; }
+  #ateliers .at-kinds { grid-template-rows: auto 1fr; }
   #ateliers .at-kind:nth-child(1) { grid-area: 1 / 1; }
   #ateliers .at-kind:nth-child(2) { grid-area: 1 / 2 / span 2 / auto; }
-  #ateliers .at-pic { grid-area: 2 / 1 / span 2 / auto; align-self: center; margin-top: 0; }
-  #ateliers .at-pic--done { grid-area: 3 / 2; margin-top: var(--space-2); }
+  #ateliers .at-pic { grid-area: 2 / 1; align-self: center; margin-top: 0; }
 }
