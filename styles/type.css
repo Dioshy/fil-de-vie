@@ -326,7 +326,10 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-text { columns: auto; }
 #nathalie .nat-text::after { content: ""; display: block; clear: both; }
 #nathalie .nat-me { width: min(100%, 17rem); margin: 0 auto var(--space-3); }
-#nathalie .nat-me img {
+#nathalie .nat-sky { grid-column: 2; justify-self: center; width: min(100%, 17rem); margin: var(--space-5) 0 0; }
+@media (min-width: 40rem) { #nathalie .nat-sky { width: 21rem; } }
+@media (min-width: 64rem) { #nathalie .nat-sky { grid-column: 3 / -1; } }
+#nathalie :is(.nat-me, .nat-sky) img {
   position: static; display: block; width: 100%; height: auto; 
   -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-composite: source-in;
