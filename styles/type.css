@@ -378,11 +378,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* The signature: the same five services as at the start of the site, a line each */
 #footer .ft-role { max-width: none; margin-bottom: .6rem; }
 #footer .ft-serv { display: block; font-weight: 700; }
-/* Macrame feathers, beside the creative workshops */
+/* One photo under each kind of workshop */
 #ateliers .at-pic { width: 100%; margin-top: var(--space-3); }
-@media (min-width: 64rem) {
-  #ateliers .at-kinds { grid-template-rows: auto 1fr; }
-  #ateliers .at-kind:nth-child(1) { grid-area: 1 / 1; }
-  #ateliers .at-kind:nth-child(2) { grid-area: 1 / 2 / span 2 / auto; }
-  #ateliers .at-pic { grid-area: 2 / 1; align-self: center; margin-top: 0; }
-}
+#ateliers .at-pic--share { width: min(100%, 25rem); margin-inline: auto; }
