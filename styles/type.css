@@ -400,3 +400,8 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* What you leave with belongs to the creative workshops: under them, in their (wider) column */
 #ateliers .at-kind .at-keep { columns: auto; max-width: none; margin: var(--space-3) 0 0; }
 @media (min-width: 64rem) { #ateliers .at-kinds { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+/* Ceramics and "Votre idée": two identical frames, side by side */
+#ateliers .at-work--open > .at-open { box-sizing: border-box; }
+@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 40rem; } }
+@media (min-width: 80rem) { #ateliers .at-work--open > .at-open { min-height: 34.5rem; } }
+@media (min-width: 90rem) { #ateliers .at-work--open > .at-open { min-height: 32rem; } }
