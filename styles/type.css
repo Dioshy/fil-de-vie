@@ -178,16 +178,15 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #accompagnement #souhaits .sw-further.sw-wish { flex-direction: row; align-items: center; gap: var(--space-3); width: fit-content; max-width: 100%; padding-right: var(--space-5); background: color-mix(in srgb, var(--accent) 8%, var(--bg)); }
 #accompagnement #souhaits .sw-further p { margin: 0; }
 #accompagnement #souhaits .sw-further .sw-said + p { margin-top: .4rem; }
-#accompagnement #souhaits .sw-tale { margin-top: var(--space-4); padding-left: var(--space-5); }
+#accompagnement #souhaits .sw-tale { margin-top: var(--space-4); }
 .sw-last.branch, .at-keep-bond.branch { position: relative; width: fit-content; max-width: 100%; margin-top: var(--space-5); padding: 0 6.5rem 1.1rem 0; }
 #accompagnement #souhaits .sw-last p, #ateliers .at-keep .at-keep-bond p { margin: 0; font-weight: 700; }
 .branch svg { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; overflow: visible; pointer-events: none; }
 .branch path { fill: none; stroke: var(--accent); stroke-width: var(--thread-w); stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 @media (max-width: 39.99rem) { .sw-last.branch, .at-keep-bond.branch { padding-right: 3.2rem; } }
 @media (max-width: 39.99rem) {
-  #accompagnement #souhaits .sw-further { padding: var(--space-2); gap: var(--space-2); }
+  #accompagnement #souhaits .sw-further.sw-wish { padding: var(--space-2); gap: var(--space-2); }
   #souhaits .sw-further .sw-photo { width: 5rem; }
-  #accompagnement #souhaits .sw-tale { padding-left: var(--space-2); }
 }
 /* The wishes' pictures: centred, their edges melting into the box */
 #souhaits .sw-photo {
