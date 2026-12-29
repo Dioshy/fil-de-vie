@@ -580,6 +580,9 @@ function serveStatic(req, res, url) {
    While SITE_PASSWORD is set, every page asks for it (any username works).
    Remove the variable on the host to open the site to everyone. */
 const SITE_PASSWORD = process.env.SITE_PASSWORD || "";
+/* While NOINDEX is set, search engines are asked not to list the site (header on every response).
+   Remove the variable on the host when the site is ready to be found. */
+const NOINDEX = Boolean(process.env.NOINDEX);
 function siteUnlocked(req) {
   if (!SITE_PASSWORD) return true;
   const m = /^Basic\s+(.+)$/i.exec(req.headers.authorization || "");
@@ -589,6 +592,7 @@ function siteUnlocked(req) {
 }
 
 const server = http.createServer(async (req, res) => {
+  if (NOINDEX) res.setHeader("X-Robots-Tag", "noindex, nofollow");
   if (!siteUnlocked(req)) {
     res.writeHead(401, {
       "WWW-Authenticate": 'Basic realm="Fil de vie", charset="UTF-8"',
