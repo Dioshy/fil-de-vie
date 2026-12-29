@@ -394,7 +394,7 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 #nathalie .nat-pic { width: min(100%, 14rem); margin: .5rem auto var(--space-2); }
 @media (min-width: 40rem) { #nathalie .nat-pic { float: left; width: min(46%, 14rem); margin: .25rem var(--space-3) .5rem 0; } }
 /* Thread drawings above the three pillars */
-#piliers .pil-pic { display: block; width: 5.25rem; color: var(--accent); height: auto; margin: 0 0 var(--space-1); overflow: visible; fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+:is(#piliers .pil-pic, #rituels .rit-pic) { display: block; width: 5.25rem; color: var(--accent); height: auto; margin: 0 0 var(--space-1); overflow: visible; fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 /* The bench by the lake, before the first session */
 #accompagnement .acc-pic { width: min(100%, 38rem); margin: var(--space-4) auto 0; }
 /* What you leave with belongs to the creative workshops: under them, in their (wider) column */
@@ -405,3 +405,13 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 @media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 40rem; } }
 @media (min-width: 80rem) { #ateliers .at-work--open > .at-open { min-height: 34.5rem; } }
 @media (min-width: 90rem) { #ateliers .at-work--open > .at-open { min-height: 32rem; } }
+/* Shop items with several photos: small arrows under the picture */
+.cat-made .cat-gal { max-width: 8.5rem; }
+.cat-gal > img:not(.is-on) { display: none; }
+.cat-turn { display: none; }
+html.js .cat-turn { display: flex; align-items: center; justify-content: space-between; margin-bottom: -.5rem; font: 400 .875rem/1 var(--font-body); color: var(--ink); }
+.cat-turn button { display: grid; place-items: center; width: 2.75rem; height: 2.5rem; padding: 0; border: 0; background: none; color: inherit; font-size: 1.05rem; cursor: pointer; }
+.cat-turn button:first-child { justify-items: start; }
+.cat-turn button:last-child { justify-items: end; }
+.cat-turn button:hover { color: var(--accent); }
+.cat-turn b { font-weight: 400; } .cat-turn i { font-style: normal; font-variant-numeric: lining-nums tabular-nums; }
