@@ -377,9 +377,17 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 /* The signature: the same five services as at the start of the site, a line each */
 #footer .ft-role { max-width: none; margin-bottom: .6rem; }
 #footer .ft-serv { display: block; font-weight: 700; }
-/* One photo under each kind of workshop */
-#ateliers .at-pic { width: 100%; margin-top: var(--space-3); }
-#ateliers .at-pic--share { width: min(100%, 25rem); margin-inline: auto; }
+/* One photo for each kind of workshop: small and beside the title; on a phone it closes the block */
+@media (max-width: 39.99rem) {
+  #ateliers .at-kind { display: flex; flex-direction: column; }
+  #ateliers .at-pic { order: 9; width: 100%; margin-top: var(--space-3); }
+  #ateliers .at-pic--share { width: 85%; align-self: center; }
+}
+@media (min-width: 40rem) {
+  #ateliers .at-pic { float: right; width: min(42%, 13.5rem); margin: .25rem 0 var(--space-2) var(--space-3); }
+  #ateliers .at-pic--share { width: min(34%, 10rem); }
+  #ateliers .at-kind .ex { clear: right; }
+}
 /* Nathalie listening, beside "L'écoute" */
 #nathalie .nat-listen { display: flow-root; }
 #nathalie .nat-pic { width: min(100%, 14rem); margin: .5rem auto var(--space-2); }
