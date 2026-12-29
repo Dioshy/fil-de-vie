@@ -402,9 +402,6 @@ p, li, dd, dt, figcaption, label { font-weight: 400; }
 @media (min-width: 64rem) { #ateliers .at-kinds { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
 /* Ceramics and "Votre idée": two identical frames, side by side */
 #ateliers .at-work--open > .at-open { box-sizing: border-box; }
-@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 40rem; } }
-@media (min-width: 80rem) { #ateliers .at-work--open > .at-open { min-height: 34.5rem; } }
-@media (min-width: 90rem) { #ateliers .at-work--open > .at-open { min-height: 32rem; } }
 /* Shop items with several photos: small arrows under the picture */
 .cat-made .cat-gal { max-width: 8.5rem; }
 .cat-gal > img:not(.is-on) { display: none; }
@@ -415,3 +412,5 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 .cat-turn button:last-child { justify-items: end; }
 .cat-turn button:hover { color: var(--accent); }
 .cat-turn b { font-weight: 400; } .cat-turn i { font-style: normal; font-variant-numeric: lining-nums tabular-nums; }
+@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 41.5rem; } }
+#ateliers .at-open-pic { display: block; width: 100%; height: auto; max-height: 14rem; object-fit: cover; margin: 0 0 var(--space-3); }
