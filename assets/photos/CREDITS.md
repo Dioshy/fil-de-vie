@@ -1,6 +1,6 @@
 # Photo credits
 
-Nathalie's own photos (her Notion pages and the V5 mock-up document): `carnet-*`, `sc-*`, `sf-*`, `sv-*`, `dessin-*`, `verre-*`, `laine-*`, `idee`, `souhait-*`, `mains-tenues`.
+Nathalie's own photos (her Notion pages and the V5 mock-up document): `carnet-*`, `sc-*`, `sf-*`, `sv-*`, `dessin-*`, `verre-*`, `laine-*`, `idee`, `mandalas`, `souhait-*`, `mains-tenues`.
 
 The others come from Unsplash, under the Unsplash License:
 
