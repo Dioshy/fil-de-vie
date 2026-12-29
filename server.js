@@ -583,6 +583,16 @@ const SITE_PASSWORD = process.env.SITE_PASSWORD || "";
 /* While NOINDEX is set, search engines are asked not to list the site (header on every response).
    Remove the variable on the host when the site is ready to be found. */
 const NOINDEX = Boolean(process.env.NOINDEX);
+/* While LEGAL_PASSWORD is set, the privacy / legal page asks for it (any username works).
+   Remove the variable on the host once the page is final. */
+const LEGAL_PASSWORD = process.env.LEGAL_PASSWORD || "";
+const LEGAL_PATHS = new Set(["/confidentialite.html", "/confidentialite"]);
+function legalUnlocked(req) {
+  const m = /^Basic\s+(.+)$/i.exec(req.headers.authorization || "");
+  if (!m) return false;
+  const decoded = Buffer.from(m[1], "base64").toString("utf8");
+  return safeEq(decoded.slice(decoded.indexOf(":") + 1), LEGAL_PASSWORD);
+}
 function siteUnlocked(req) {
   if (!SITE_PASSWORD) return true;
   const m = /^Basic\s+(.+)$/i.exec(req.headers.authorization || "");
@@ -601,6 +611,15 @@ const server = http.createServer(async (req, res) => {
       "Cache-Control": "no-store",
     });
     return res.end("Site en préparation.");
+  }
+  if (LEGAL_PASSWORD && LEGAL_PATHS.has(new URL(req.url, "http://localhost").pathname) && !legalUnlocked(req)) {
+    res.writeHead(401, {
+      "WWW-Authenticate": 'Basic realm="Fil de vie - page en preparation", charset="UTF-8"',
+      "Content-Type": "text/plain; charset=utf-8",
+      "X-Robots-Tag": "noindex, nofollow",
+      "Cache-Control": "no-store",
+    });
+    return res.end("Cette page est en préparation.");
   }
   try {
     const url = new URL(req.url, "http://localhost");
