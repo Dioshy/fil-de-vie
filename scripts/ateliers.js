@@ -1,10 +1,8 @@
-/* ateliers: the arrows on a card turn its photographs. */
+/* The arrows on a workshop card or a shop item turn its photographs. */
 (() => {
-  const root = document.querySelector('[data-ws="ateliers"]');
-  if (!root) return;
 
 // Several photos on a card: the two arrows turn them, round and round
-root.querySelectorAll("[data-gallery]").forEach((box) => {
+document.querySelectorAll("[data-gallery]").forEach((box) => {
   const imgs = [...box.querySelectorAll(":scope > img")];
   const count = box.querySelector(".at-gal-n");
   let i = 0;
