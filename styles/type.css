@@ -412,8 +412,22 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 .cat-turn button:last-child { justify-items: end; }
 .cat-turn button:hover { color: var(--accent); }
 .cat-turn b { font-weight: 400; } .cat-turn i { font-style: normal; font-variant-numeric: lining-nums tabular-nums; }
-@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 41.5rem; } }
+@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 43rem; } }
 #ateliers .at-open-pic { display: block; width: 100%; height: auto; max-height: 14rem; object-fit: cover; margin: 0 0 var(--space-3); }
 /* The thread makes a small loop beside the title of the shop's objects */
 .cat-top { position: relative; }
 .cat-top .cat-knot { top: calc(var(--t-sub) * .55 - .875rem); }
+/* Fees: the same boxes as the examples */
+.fees ul { list-style: none; padding: 0; }
+#accompagnement .acc-more .fees { width: fit-content; max-width: 100%; margin-top: var(--space-4); }
+
+/* The note an asterisk points to */
+#accompagnement .foot.foot { margin: .35rem 0 0; font: 400 .9375rem/1.45 var(--font-body); color: var(--muted); }
+#accompagnement .acc-first .foot.foot { margin: .6rem 0 var(--space-2); }
+/* Group fee and next dates: one voice, red italic */
+#ateliers .at-kind .ex ~ p.at-formats.at-formats { margin-top: .3rem; font-size: 1rem; line-height: 1.45; font-weight: 400; font-style: italic; color: var(--accent); }
+#ateliers .at-kind .ex + p.at-formats.at-formats { margin-top: .7rem; }
+/* Holds for every formula above it: set apart at the foot of the frame */
+#ateliers .at-work .at-meta .at-inclus { margin-top: .5rem; padding-top: .7rem; border-top: 1px solid var(--line, rgba(133, 80, 63, .25)); }
+#ateliers .at-work .at-meta .at-inclus::before { top: .95rem; }
+#ateliers .at-work .at-meta .at-ast.at-ast { margin: .6rem 0 0 -1.4rem; font-size: .875rem; color: var(--muted); }
