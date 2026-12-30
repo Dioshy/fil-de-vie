@@ -70,12 +70,12 @@
     "quote2": "“What connects us doesn't end with separation. It changes shape.”"
   },
   "accompagnement": {
-    "title": "You don't have to carry this alone—or all at once.",
-    "intro1": "Every grief is unique, and so is the support. The first phone call is free (15 min). I then offer you a first introductory session. You leave with no commitment and a few concrete leads; if you wish, we sketch out what follows together.",
-    "intro2": "I stay by your side for as long as needed. Between two meetings, a small ritual or a phrase to lean on goes with you.",
-    "place": "Support and workshops in Brussels, at my place, at yours* or elsewhere.",
+    "title": "You don't have to carry this alone⁠—or all at once.",
+    "intro1": "Every grief is unique, and so is the support I offer. Our first phone call is free (15 minutes). I then offer an initial introductory session. You leave with no obligation and a few concrete starting points; if you wish, we sketch out the next steps together.",
+    "intro2": "I stay by your side for as long as you need. Between sessions, a small ritual or a phrase to lean on goes with you.",
+    "place": "Individual support and workshops in Brussels—at my place, at yours,* or elsewhere.",
     "bancA": "Photo: two people sitting side by side on a bench, facing a lake in autumn",
-    "travel": "* Travel costs not included",
+    "travel": "*Travel costs not included.",
     "firstTag": "To begin",
     "firstTitle": "The introductory session",
     "accFirstMetaDt": {
@@ -191,7 +191,7 @@
     "dtMatiere": "Material",
     "dtRepartez": "You leave with",
     "dtSolo": "One-on-one, at my place or at a venue to be agreed*",
-    "lieuNote": "* Travel costs and any venue hire not included",
+    "lieuNote": "*Travel costs and any venue hire not included.",
     "dtGroupe": "In a small group",
     "dtChezMoi": "At my place",
     "dtPartenaire": "At a partner's workshop, in Etterbeek",
