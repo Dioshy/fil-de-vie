@@ -473,3 +473,5 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 }
 /* The text stays in its own column, never under the photo */
 @media (min-width: 40rem) { #nathalie .nat-pic + * { display: flow-root; } }
+/* English: the French name in italic and in red, wherever it appears in a text */
+html:lang(en) body span[translate="no"] { font-style: italic; color: var(--accent); }

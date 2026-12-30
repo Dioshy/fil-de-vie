@@ -80,14 +80,33 @@
   const formatDate = (d = new Date(), opts = { year: "numeric", month: "long", day: "numeric" }) =>
     new Intl.DateTimeFormat(FORMAT[locale], opts).format(d instanceof Date ? d : new Date(d));
 
+  // In English the name stands out from the sentence: every "Fil de vie" in a text gets the same span
+  const NAME = "Fil de vie";
+  function wrapName(el) {
+    if (locale !== "en" || el.tagName === "TITLE" || !el.textContent.includes(NAME)) return;
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const found = [];
+    while (walk.nextNode()) if (walk.currentNode.data.includes(NAME) && !walk.currentNode.parentElement.closest("[translate=no]")) found.push(walk.currentNode);
+    found.forEach((node) => {
+      const parts = node.data.split(NAME);
+      node.replaceWith(...parts.flatMap((part, i) => {
+        if (i === 0) return [part];
+        const s = document.createElement("span");
+        s.translate = false;
+        s.textContent = NAME;
+        return [s, part];
+      }));
+    });
+  }
+
   function apply(root = document) {
     root.querySelectorAll("[data-i18n]").forEach((el) => {
       const m = lookup(el.dataset.i18n);
-      if (m != null) el.textContent = m;
+      if (m != null) { el.textContent = m; wrapName(el); }
     });
     root.querySelectorAll("[data-i18n-html]").forEach((el) => {
       const m = lookup(el.dataset.i18nHtml);
-      if (m != null) el.innerHTML = m;
+      if (m != null) { el.innerHTML = m; wrapName(el); }
     });
     root.querySelectorAll("[data-i18n-attr]").forEach((el) => {
       el.dataset.i18nAttr.split(";").forEach((pair) => {
