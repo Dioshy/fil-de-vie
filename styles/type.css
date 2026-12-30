@@ -422,7 +422,6 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 
 /* The note an asterisk points to */
 #accompagnement .foot.foot { margin: .35rem 0 0; font: 400 .9375rem/1.45 var(--font-body); color: var(--muted); }
-#accompagnement .acc-first .foot.foot { margin: .6rem 0 var(--space-2); }
 #ateliers .at-work .at-meta .at-ast.at-ast { margin: .6rem 0 0 -1.4rem; font-size: .875rem; color: var(--muted); }
 /* Fees and dates at the foot of a box of examples, set apart by a little space */
 .ex-fee { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .3rem var(--space-3); margin: 1.1rem 0 0; }
@@ -475,3 +474,10 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 @media (min-width: 40rem) { #nathalie .nat-pic + * { display: flow-root; } }
 /* English: the French name in italic and in red, wherever it appears in a text */
 html:lang(en) body span[translate="no"] { font-style: italic; color: var(--accent); }
+/* The introductory session: the text sits on the page like the rest; only length, fee, place and contact are boxed */
+#accompagnement .acc-first { padding: 0; background: none; border: 0; }
+#accompagnement .acc-first-box { margin-top: var(--space-3); }
+#accompagnement .acc-first-box .ex-fee { margin-top: 0; }
+#accompagnement .acc-first-box .foot.foot { margin: .8rem 0 0; }
+#accompagnement .acc-first-box .go { margin-top: var(--space-2); }
+@media (min-width: 48rem) { #accompagnement .acc-first-box .ex-fee { grid-template-columns: auto auto 1fr; column-gap: var(--space-5); } }
