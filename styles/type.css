@@ -471,3 +471,5 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
   #footer .ft-words { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--space-5); align-items: center; }
   #footer .ft-words .say { float: none; width: auto; margin: 0; }
 }
+/* The text stays in its own column, never under the photo */
+@media (min-width: 40rem) { #nathalie .nat-pic + * { display: flow-root; } }
