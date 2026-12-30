@@ -472,7 +472,7 @@
   "footer": {
     "ftCloseP1": "Vous n'avez rien à décider aujourd'hui. Cette page restera là, et moi aussi : dans trois semaines, dans six mois, le jour où l'envie de faire quelque chose de vos mains reviendra.",
     "ftRegards": "Avec douceur,",
-    "ftRole": "<span translate=\"no\">Fil de vie</span><span class=\"ft-serv\">Accompagnement du deuil et des transitions de vie</span> <span class=\"ft-serv\">Coaching</span> <span class=\"ft-serv\">Ateliers créatifs et de partage</span> <span class=\"ft-serv\">Rituels</span> <span class=\"ft-serv\">Objets « Petits fils de mémoire »</span>",
+    "ftRole": "<span class=\"ft-serv\">Accompagnement du deuil et des transitions de vie</span> <span class=\"ft-serv\">Coaching</span> <span class=\"ft-serv\">Ateliers créatifs et de partage</span> <span class=\"ft-serv\">Rituels</span> <span class=\"ft-serv\">Objets « Petits fils de mémoire »</span>",
     "ftPlace": "Bruxelles, Belgique",
     "ftLinksA": {
       "ecrireNathalie": "Écrire à Nathalie",
