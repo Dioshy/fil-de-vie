@@ -411,7 +411,7 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 .cat-turn button:last-child { justify-items: end; }
 .cat-turn button:hover { color: var(--accent); }
 .cat-turn b { font-weight: 400; } .cat-turn i { font-style: normal; font-variant-numeric: lining-nums tabular-nums; }
-@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 44rem; } }
+@media (min-width: 40rem) { #ateliers .at-work--open > .at-open { min-height: 45.5rem; } }
 #ateliers .at-open-pic { display: block; width: 100%; height: auto; max-height: 14rem; object-fit: cover; margin: 0 0 var(--space-3); }
 /* The thread makes a small loop beside the title of the shop's objects */
 .cat-top { position: relative; }
