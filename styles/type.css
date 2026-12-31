@@ -481,3 +481,4 @@ html:lang(en) body span[translate="no"] { font-style: italic; color: var(--accen
 #accompagnement .acc-first-box .foot.foot { margin: .8rem 0 0; }
 #accompagnement .acc-first-box .go { margin-top: var(--space-2); }
 @media (min-width: 48rem) { #accompagnement .acc-first-box .ex-fee { grid-template-columns: auto auto 1fr; column-gap: var(--space-5); } }
+.shop-state.is-silent { min-height: 0; margin: 0; padding: 0; }
