@@ -80,10 +80,10 @@
   const formatDate = (d = new Date(), opts = { year: "numeric", month: "long", day: "numeric" }) =>
     new Intl.DateTimeFormat(FORMAT[locale], opts).format(d instanceof Date ? d : new Date(d));
 
-  // In English the name stands out from the sentence: every "Fil de vie" in a text gets the same span
+  // In English and Dutch the name stands out from the sentence: every "Fil de vie" in a text gets the same span
   const NAME = "Fil de vie";
   function wrapName(el) {
-    if (locale !== "en" || el.tagName === "TITLE" || !el.textContent.includes(NAME)) return;
+    if (locale === "fr" || el.tagName === "TITLE" || !el.textContent.includes(NAME)) return;
     const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     const found = [];
     while (walk.nextNode()) if (walk.currentNode.data.includes(NAME) && !walk.currentNode.parentElement.closest("[translate=no]")) found.push(walk.currentNode);
