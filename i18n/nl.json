@@ -129,10 +129,10 @@
     "w4": "De dag dat het voorwerp af is",
     "s4": "Je neemt het mee naar huis, samen met wat we elkaar gezegd hebben—ervoor en tijdens het maken. Als je graag nog eens afspreekt, blijft de deur open.",
     "frameTitle": "Mijn kader",
-    "frameP": "Ik ben coach, geen therapeut. Ik stel geen diagnose en ik leg geen traject op. Als je situatie gespecialiseerde begeleiding vraagt, verwijs ik je door naar een zorgverlener.",
-    "frame1": "Wat je me toevertrouwt, is <a href=\"confidentialite.html\">vertrouwelijk</a>",
-    "frame2": "De sessies, hun ritme en hun tarief worden vanaf het begin samen vastgelegd",
-    "frame3": "Je kunt stoppen wanneer je wilt: na een eerste kennismakingssessie, of op elk moment"
+    "frameP": "Ik ben coach, geen therapeut. Ik stel geen diagnose en leg geen vast traject op. Als je situatie gespecialiseerde hulp vraagt, verwijs ik je graag door naar een gepaste zorgverlener.",
+    "frame1": "Wat je me toevertrouwt, is <a href=\"confidentialite.html\">vertrouwelijk</a>.",
+    "frame2": "De sessies, hun ritme en hun tarief worden vanaf het begin samen vastgelegd.",
+    "frame3": "Je kunt stoppen wanneer je wilt: na een eerste kennismakingssessie, of op elk moment."
   },
   "souhaits": {
     "said1": "“Ze zei altijd dat ze de zee nog eens wilde zien.”",
@@ -550,6 +550,6 @@
     "c4": "Fil de vie biedt coaching, creatieve ateliers en symbolische rituelen aan. Deze diensten vervangen geen therapie en geen medische of psychologische opvolging, en leiden niet tot een diagnose.",
     "c5h": "Toepasselijk recht",
     "c5": "Belgisch recht, <mark>[bevoegde rechtbank te bevestigen]</mark>.",
-    "a4": "Ik ben coach, geen therapeut. Als je situatie gespecialiseerde begeleiding vraagt, verwijs ik je door naar een zorgverlener."
+    "a4": "Ik ben coach, geen therapeut. Als je situatie gespecialiseerde hulp vraagt, verwijs ik je graag door naar een gepaste zorgverlener."
   }
 }
