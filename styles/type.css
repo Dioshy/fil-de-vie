@@ -492,5 +492,3 @@ html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; co
   #footer .ft-card .ft-serv { display: flex; align-items: center; white-space: nowrap; }
   #footer .ft-card .ft-serv + .ft-serv::before { flex: none; margin: 0 1.1rem; }
 }
-/* "To begin" opens the title of the introductory session, in the same letters, on its own line */
-#accompagnement .acc-first-title span { display: block; }
