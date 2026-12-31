@@ -282,9 +282,9 @@
     "catLabel": "De artikelen, per materiaal",
     "madeT": "Voorwerpen om de band te bewaren",
     "soonT": "Binnenkort, per materiaal",
-    "build": "De webwinkel is nog in voorbereiding.",
-    "buildP": "U kunt intussen wel een artikel bestellen: ik maak het op aanvraag.",
-    "buildA": "Schrijf me",
+    "build": "De webwinkel krijgt vorm en vult zich langzaam.",
+    "buildP": "Spreekt een stuk u aan en wilt u er graag een laten maken,",
+    "buildA": "schrijf me dan.",
     "soon": "Beschrijvingen en prijzen volgen. Spreekt iets u aan? Schrijf me.",
     "papier": "Papier",
     "bois": "Hout",
@@ -472,7 +472,7 @@
   "footer": {
     "ftCloseP1": "U hoeft vandaag niets te beslissen. Deze pagina blijft er, en ik ook: binnen drie weken, binnen zes maanden, de dag waarop de zin om iets met uw handen te maken terugkomt.",
     "ftRegards": "Met zachtheid,",
-    "ftRole": "<span class=\"ft-serv\">Begeleiding bij rouw en levensovergangen</span> <span class=\"ft-serv\">Coaching</span> <span class=\"ft-serv\">Creatieve en deelateliers</span> <span class=\"ft-serv\">Rituelen</span> <span class=\"ft-serv\">Voorwerpen “Petits fils de mémoire”</span>",
+    "ftRole": "<span class=\"ft-serv\">Begeleiding bij rouw en levensovergangen</span> <span class=\"ft-serv\">Creatieve en deelateliers</span> <span class=\"ft-serv\">Rituelen</span> <span class=\"ft-serv\">Voorwerpen “Petits fils de mémoire”</span>",
     "ftPlace": "Brussel, België",
     "ftLinksA": {
       "ecrireNathalie": "Schrijf Nathalie",

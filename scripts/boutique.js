@@ -112,9 +112,9 @@
   function renderGrid() {
     const shown = products.filter((p) => !filter || p.category === filter);
     state.removeAttribute("data-i18n"); // this line is the page's own to set from here on
-    // In English the notice above already says that the shop is slowly filling up
-    state.textContent = products.length || document.documentElement.lang === "en" ? "" : t("shop.empty");
-    state.classList.toggle("is-silent", !state.textContent);
+    // The notice above already says that the shop is slowly filling up
+    state.textContent = "";
+    state.classList.add("is-silent");
     grid.replaceChildren(...shown.map((p) => {
       const li = el("li", "shop-card");
       if (p.stock <= 0) li.classList.add("is-out");
