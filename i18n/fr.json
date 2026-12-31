@@ -51,7 +51,7 @@
     "mains": "<span>Les mains</span> Quand le cœur déborde, que les mots ne suffisent plus, les mains peuvent prendre le relais. Donner vie à un objet, c'est une façon simple, presque magique, de mettre une forme sur ce qui est difficile à dire. Les miennes dessinent, crochètent, assemblent des vitraux, relient des carnets, et habillent la maison de jolies choses.",
     "after": "Avec <span translate=\"no\">Fil de vie</span>, je propose de créer un nouvel élan à travers la création, le partage et de petits rituels : transformer sa peine, honorer la mémoire de ce qui a été, et donner une forme à ses souvenirs.",
     "quoteLead": "<span translate=\"no\">Fil de vie</span> est né de la rencontre de ces deux mondes : l'écoute et la création.",
-    "quote": "Non pas pour tourner la page, ni pour remplacer ce qui a été perdu, mais pour tisser un autre fil, et redessiner, doucement, son chemin, et reprendre le fil de sa vie."
+    "quote": "« Non pas pour tourner la page, ni pour remplacer ce qui a été perdu, mais pour tisser un autre fil, et redessiner, doucement, son chemin, et reprendre le fil de sa vie. »"
   },
   "piliers": {
     "secTitle": "Accueillir, honorer, transformer.",
@@ -316,7 +316,7 @@
     "i20": "Graines à semer",
     "bandT": "Chaque objet raconte quelque chose",
     "bandP": "Une petite carte accompagne chaque création : elle explique sa symbolique et suggère une façon de l'utiliser.",
-    "bandQ": "Il ne s'agit pas de couper le fil, mais de le tisser autrement.",
+    "bandQ": "« Il ne s'agit pas de couper le fil, mais de le tisser autrement. »",
     "bandAsk": "Une question, une commande ?"
   },
   "shop": {
@@ -482,7 +482,7 @@
     "ftCloseP2": "Il ne s'agit pas de couper le fil, mais de le tisser autrement.",
     "ftPsLabel": "Pour continuer",
     "ftLegal": "Mentions légales et confidentialité",
-    "ftLast": "Parfois, lorsque le cœur déborde, les mains peuvent prendre le relais. Une création peut devenir un hommage, un rituel permettre de dire au revoir, merci, ou simplement je t'aime encore."
+    "ftLast": "« Parfois, lorsque le cœur déborde, les mains peuvent prendre le relais. Une création peut devenir un hommage, un rituel permettre de dire au revoir, merci, ou simplement je t'aime encore. »"
   },
   "shopDefaults": {
     "shopIntro": "Entre deux accompagnements, je fabrique pour le plaisir : des bijoux, des pièces de verre serties de cuivre. Chaque pièce est faite à la main, à l'atelier.",
