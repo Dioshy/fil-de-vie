@@ -494,3 +494,5 @@ html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; co
 }
 /* "The object stays small" is a quote: room between its closing mark and the heart */
 @media (min-width: 40rem) { .sw-last.branch { padding-right: 8.5rem; } }
+/* "The bond stays" is a quote too, in the same handwriting, above its thread and knot */
+#ateliers .at-keep .at-keep-bond p { font: 400 1.4rem/1.5 var(--font-hand) !important; letter-spacing: 0; color: var(--say) !important; max-width: none; text-wrap: pretty !important; }
