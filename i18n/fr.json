@@ -282,9 +282,9 @@
     "catLabel": "Les articles, par matière",
     "madeT": "Des objets pour garder le lien",
     "soonT": "À venir, par matière",
-    "build": "La boutique en ligne est encore en préparation.",
-    "buildP": "Il est cependant possible de commander un article : je le confectionne à la demande.",
-    "buildA": "Écrivez-moi",
+    "build": "La boutique en ligne prend forme et se remplit doucement.",
+    "buildP": "Si une pièce vous fait envie et que vous aimeriez qu'elle soit réalisée pour vous,",
+    "buildA": "écrivez-moi.",
     "soon": "Descriptions et prix à venir. Un article vous fait envie ? Écrivez-moi.",
     "papier": "Papier",
     "bois": "Bois",
@@ -472,7 +472,7 @@
   "footer": {
     "ftCloseP1": "Vous n'avez rien à décider aujourd'hui. Cette page restera là, et moi aussi : dans trois semaines, dans six mois, le jour où l'envie de faire quelque chose de vos mains reviendra.",
     "ftRegards": "Avec douceur,",
-    "ftRole": "<span class=\"ft-serv\">Accompagnement du deuil et des transitions de vie</span> <span class=\"ft-serv\">Coaching</span> <span class=\"ft-serv\">Ateliers créatifs et de partage</span> <span class=\"ft-serv\">Rituels</span> <span class=\"ft-serv\">Objets « Petits fils de mémoire »</span>",
+    "ftRole": "<span class=\"ft-serv\">Accompagnement du deuil et des transitions de vie</span> <span class=\"ft-serv\">Ateliers créatifs et de partage</span> <span class=\"ft-serv\">Rituels</span> <span class=\"ft-serv\">Objets « Petits fils de mémoire »</span>",
     "ftPlace": "Bruxelles, Belgique",
     "ftLinksA": {
       "ecrireNathalie": "Écrire à Nathalie",
