@@ -492,3 +492,5 @@ html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; co
   #footer .ft-card .ft-serv { display: flex; align-items: center; white-space: nowrap; }
   #footer .ft-card .ft-serv + .ft-serv::before { flex: none; margin: 0 1.1rem; }
 }
+/* "The object stays small" is a quote: room between its closing mark and the heart */
+@media (min-width: 40rem) { .sw-last.branch { padding-right: 8.5rem; } }
