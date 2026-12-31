@@ -482,6 +482,13 @@ html:lang(en) body span[translate="no"] { font-style: italic; color: var(--accen
 #accompagnement .acc-first-box .go { margin-top: var(--space-2); }
 @media (min-width: 48rem) { #accompagnement .acc-first-box .ex-fee { grid-template-columns: auto auto 1fr; column-gap: var(--space-5); } }
 .shop-state.is-silent { min-height: 0; margin: 0; padding: 0; }
-/* The services at the end: a tiny knot ties each one, like the lists of the site */
-#footer .ft-card .ft-role .ft-serv { position: relative; padding: .22rem 0 .22rem 1.6rem; line-height: 1.45; text-wrap: balance; }
-#footer .ft-card .ft-role .ft-serv::before { content: ""; position: absolute; left: 0; top: .62rem; width: .85rem; height: .65rem; background: var(--mark) center / contain no-repeat; }
+/* The services at the end: one thread of words, a tiny knot between two; stacked on small screens */
+#footer .ft-card .ft-role { display: flex; flex-direction: column; align-items: center; text-align: center; }
+#footer .ft-card .ft-serv { line-height: 1.45; text-wrap: balance; }
+#footer .ft-card .ft-serv + .ft-serv::before { content: ""; display: block; width: .95rem; height: .7rem; margin: .45rem auto; background: var(--mark) center / contain no-repeat; }
+@media (min-width: 64rem) { #footer .ft-card .ft-role { grid-column: 1 / -1; margin-top: var(--space-2); } }
+@media (min-width: 78rem) {
+  #footer .ft-card .ft-role { flex-direction: row; justify-content: center; }
+  #footer .ft-card .ft-serv { display: flex; align-items: center; white-space: nowrap; }
+  #footer .ft-card .ft-serv + .ft-serv::before { flex: none; margin: 0 1.1rem; }
+}
