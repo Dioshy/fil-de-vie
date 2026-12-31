@@ -473,7 +473,7 @@ html.js .cat-turn { display: flex; align-items: center; justify-content: space-b
 /* The text stays in its own column, never under the photo */
 @media (min-width: 40rem) { #nathalie .nat-pic + * { display: flow-root; } }
 /* English: the French name in italic and in red, wherever it appears in a text */
-html:lang(en) body span[translate="no"] { font-style: italic; color: var(--accent); }
+html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; color: var(--accent); }
 /* The introductory session: the text sits on the page like the rest; only length, fee, place and contact are boxed */
 #accompagnement .acc-first { padding: 0; background: none; border: 0; }
 #accompagnement .acc-first-box { margin-top: var(--space-3); }
