@@ -8,7 +8,7 @@
     },
     "shop": {
       "title": "De winkel “Petits fils de mémoire” · Fil de vie",
-      "description": "“Petits fils de mémoire”: zachte, troostende voorwerpen, zelfgemaakt, met zorg gekozen of met de hand gepersonaliseerd, om het herinneren thuis voort te zetten.",
+      "description": "“Petits fils de mémoire”: zachte, troostende voorwerpen—zelfgemaakt, met zorg gekozen of met de hand gepersonaliseerd—om thuis verder te weven aan de herinnering.",
       "ogTitle": "De winkel “Petits fils de mémoire” · Fil de vie"
     },
     "legal": {
@@ -275,15 +275,15 @@
   },
   "boutique": {
     "label": "De winkel “Petits fils de mémoire”",
-    "secTitle": "Small comforts for heavy hearts",
-    "secIntro": "“Petits fils de mémoire”: zachte, troostende voorwerpen, zelfgemaakt, met zorg gekozen of met de hand gepersonaliseerd, om het herinneren thuis voort te zetten. Bij elk voorwerp hoort een kaartje dat de symboliek uitlegt.",
+    "secTitle": "Kleine troost voor een zwaar hart",
+    "secIntro": "“Petits fils de mémoire”: zachte, troostende voorwerpen—zelfgemaakt, met zorg gekozen of met de hand gepersonaliseerd—om thuis verder te weven aan de herinnering. Bij elk voorwerp hoort een kaartje dat de symboliek uitlegt.",
     "bqMore": "Alle stukken in de winkel “Petits fils de mémoire” bekijken",
     "catLabel": "De artikelen, per materiaal",
     "madeT": "Voorwerpen om de band te bewaren",
     "soonT": "Binnenkort, per materiaal",
     "build": "De webwinkel krijgt vorm en vult zich langzaam.",
-    "buildP": "Spreekt een stuk je aan en wil je er graag een laten maken,",
-    "buildA": "schrijf me dan.",
+    "buildP": "Spreekt een stuk je aan en wil je er graag een op maat laten maken,",
+    "buildA": "schrijf me dan gerust!",
     "soon": "Beschrijvingen en prijzen volgen. Spreekt iets je aan? Schrijf me.",
     "papier": "Papier",
     "bois": "Hout",
