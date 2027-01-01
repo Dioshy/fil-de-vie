@@ -233,7 +233,20 @@
         pts.push({ x: rx, y: L, v: true });
         p0 = pts.length - 1;
         pts.push({ x: rx + (Sx - rx) * 0.4, y: L + (tr - L) * 0.6 }, { x: Sx, y: tr, hz: true });
-        for (let x = Sx + STEP; x < Rx - R - 20; x += STEP) pts.push({ x, y: tr + jitter(n++) * 3 });
+        // a small point on the line above each of the boxes it takes in, level with its drawing (the line turns once on itself)
+        const dots = e.lis.map((q) => q.l + 41).filter((x) => x > Sx + 12 && x < Rx - R - 20);
+        for (let x = Sx + STEP; x < Rx - R - 20; x += STEP) if (!dots.some((o) => Math.abs(o - x) < 60)) dots.push(x);
+        const own = new Set(e.lis.map((q) => q.l + 41));
+        for (const x of dots.sort((p, q) => p - q)) {
+          if (!own.has(x)) { pts.push({ x, y: tr + jitter(n++) * 3 }); continue; }
+          const r = 2.2, h = r * QUARTER;
+          pts.push({ x: x - r, y: tr, hz: true },
+            { x, y: tr - r, fx: [{ x: x - r, y: tr - h }, { x: x - h, y: tr - r }] },
+            { x: x + r, y: tr, fx: [{ x: x + h, y: tr - r }, { x: x + r, y: tr - h }] },
+            { x, y: tr + r, fx: [{ x: x + r, y: tr + h }, { x: x + h, y: tr + r }] },
+            { x: x - r, y: tr, fx: [{ x: x - h, y: tr + r }, { x: x - r, y: tr + h }] },
+            { x: x + r, y: tr, hz: true, fx: [{ x: x - r / 3, y: tr }, { x: x + r / 3, y: tr }] });
+        }
         pts.push({ x: Rx - R, y: tr }, { x: Rx - R + 28.3, y: tr + 11.7 }, { x: Rx, y: tr + R, v: true });
         leg(Rx, tr + R, yb - R);
         pts.push({ x: Rx, y: yb - R, v: true }, { x: Rx - 11.7, y: yb - 11.7 }, { x: Rx - R, y: yb });
@@ -294,7 +307,8 @@
       if (!b.w && !b.h) continue;     // hidden
       if (b.t < lastY - 1) continue;  // never loop back up the page
       // A held line drops straight down past its whole step before it leaves for the next anchor
-      if (holdY !== null) {
+      // (an anchor inside the step itself is tied on the way down: the hold goes on after it)
+      if (holdY !== null && b.t >= holdY - 1) {
         // …and a little past it: the sideways step to the next knot starts 28 px below the step's last line
         holdY = Math.min(holdY + HOLD_DROP, Math.max(holdY, b.t - 12));
         if (holdY > lastY) { rail(lastY, holdY); pts.push({ x: baseX, y: holdY, v: true }); lastY = holdY; fromHold = true; }
@@ -309,7 +323,8 @@
         if (W >= min && lv === 0) continue;
         if (tie && a.dataset.threadTieNarrow === "rail") railKnot(e, tie, rx, b.t + b.h / 2, sizeOf(a, true), Math.max(0, lv - (W >= min ? 1 : 0)));
       } else if (kind === "knot") {
-        const cx = (b.l + b.r) / 2, cy = (b.t + b.b) / 2, R = Math.min(b.h / 2, 26);
+        // data-thread-at="top": level with the element's first line, not its middle
+        const cx = (b.l + b.r) / 2, cy = a.dataset.threadAt === "top" ? b.t + 15 : (b.t + b.b) / 2, R = Math.min(b.h / 2, 26);
         if (span && tie === "heart" && lvOf(a) < 6) {
           // The line leaves the gutter on a wide round bend, loops into a heart between the two titles, and
           // comes back under itself. No corner anywhere: every segment starts the way the last one ended.
@@ -625,13 +640,21 @@
     const W = root.clientWidth;
     const H = Math.max(root.scrollHeight, document.body.scrollHeight);
     const rx = probe.getBoundingClientRect().left + sx;
+    // An anchor that is still arriving (see `rise` below) is tied where it will rest
+    const restBox = (a) => {
+      const q = pageBox(a), f = a.closest("[data-fade],[data-fade-after]");
+      const tr = f && !a.ownerSVGElement ? getComputedStyle(f).translate : "none";
+      const rise = tr && tr !== "none" ? parseFloat(tr.split(" ")[1]) || 0 : 0;
+      q.t -= rise; q.b -= rise;
+      return q;
+    };
     const boxes = anchors.map((a) => {
       const kind = a.dataset.thread;
       const span = kind === "knot" && a.dataset.threadSpan ? a.closest(a.dataset.threadSpan) : null;
       return {
         a, kind,
         sec: secOf(a),
-        b: pageBox(a),
+        b: restBox(a),
         span: span ? pageBox(span) : null,
         btn: kind === "wrap" ? pageBox(a.querySelector("button, a") || a) : null,
         holdB: "threadHold" in a.dataset ? pageBox(a.closest(a.dataset.threadHold || "li") || a).b : null,
