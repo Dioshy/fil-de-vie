@@ -496,5 +496,5 @@ html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; co
 @media (min-width: 40rem) { .sw-last.branch { padding-right: 8.5rem; } }
 /* "The bond stays" is a quote too, in the same handwriting, above its thread and knot */
 #ateliers .at-keep .at-keep-bond p { font: 400 1.4rem/1.5 var(--font-hand) !important; letter-spacing: 0; color: var(--say) !important; max-width: none; text-wrap: pretty !important; }
-/* Three paragraphs on two columns: the last one, how it all began, runs across both */
-#nathalie .nat-why > p:last-child { grid-column: 1 / -1; margin-top: 1.1em; }
+/* Four paragraphs, two by two: some air between the rows */
+#nathalie .nat-why > p:nth-of-type(n+3) { margin-top: 1.1em; }
