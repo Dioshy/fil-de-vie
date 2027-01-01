@@ -499,3 +499,5 @@ html:is(:lang(en), :lang(nl)) body span[translate="no"] { font-style: italic; co
 /* Four paragraphs, two by two: some air between the rows */
 #nathalie .nat-why > p:nth-of-type(n+3) { margin-top: 1.1em; }
 .at-gal-n { white-space: nowrap; }
+/* A wide photo in the square frame: shown whole, both flowers and the plant between them */
+.cat-made img[src*="-large."] { object-fit: contain; }
