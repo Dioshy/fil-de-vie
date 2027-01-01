@@ -10,7 +10,7 @@
    data-thread="around" the line leaves the gutter and curves round the element's box (side left|right,
                           data-thread-clear for the clearance, data-thread-enclose to take in its children),
                           checked in build() so no sample falls in text; otherwise it stays in the gutter.
-   data-thread-tie="overhand|figure8|rail" draws a real knot (generated points, part of the same path)
+   data-thread-tie="overhand|figure8|loop|rail" draws a real knot (generated points, part of the same path)
                           at that element, sized by data-thread-knot-size (-narrow); if the knot cannot
                           clear the text it slides along the rail, then falls back to the icon
                           (data-thread-bead). A knot gives one small cinch the first time it is tied.
@@ -131,6 +131,8 @@
   // centre, entry (0,-28) and exit (0,28) with vertical tangents; each segment is [c1x,c1y,c2x,c2y,x,y].
   const GLYPH = {
     overhand: { w: 24.2, hw: 12.2, segs: [[0, -19, -12, -17, -12, -6], [-12, 6, 4, 11, 10, 4], [15, -2, 11, -14, 1, -13], [-7, -12, -8, -3, -3, 3], [0, 8, 0, 15, 0, 28]] },
+    // one small open curl to the left, like the loop of a handwritten letter
+    loop: { w: 20, hw: 14, segs: [[0, -12, 4, 11, -5, 11], [-11, 11, -14, 6, -14, 1], [-14, -5, -10, -9, -4, -9], [3, -9, 6, -4, 6, 3], [6, 12, 0, 16, 0, 28]] },
     figure8: { w: 26, hw: 13, segs: [[0, -20, 13, -21, 13, -12], [13, -3, -13, -2, -13, 8], [-13, 18, 13, 18, 13, 8], [13, -2, -12, -4, -12, -12], [-12, -20, -2, -20, 0, -12], [2, -2, 0, 12, 0, 28]] },
   };
   const TEXT_SEL = "h1,h2,h3,p,li,blockquote,figcaption,label,input,textarea,select,button,a,dt,dd,.cqr-a,.cqr-b";
